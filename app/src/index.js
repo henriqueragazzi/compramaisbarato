@@ -253,7 +253,7 @@ async function mcp(req, env, ctx) {
 const ORIGENS_OK = ["chatgpt", "google", "bing", "telegram", "whatsapp", "direto", "outro", "perplexity", "instagram", "facebook", "pinterest", "tiktok"];
 async function visita(req, env, ctx, url) {
   const ua = req.headers.get("user-agent") || "";
-  if (!/bot|crawl|spider|headless|preview/i.test(ua)) {
+  if (ua && !UA_ROBO.test(ua) && !NUVEM.test(req.cf?.asOrganization || "")) {
     const o = ORIGENS_OK.includes(url.searchParams.get("o")) ? url.searchParams.get("o") : "outro";
     const pg = (url.searchParams.get("p") || "").replace(/[^a-z0-9-]/gi, "").slice(0, 20) || "home";
     await contar(env, ctx, "visita", o, [pg]);
@@ -277,6 +277,22 @@ async function debugVer(env) {
   catch (e) { return json({ erro: String(e) }); }
 }
 
+// ---------------------------------------------------------------- filtro de robôs
+// Um clique só conta como de pessoa se: (1) o navegador não se identifica como robô, (2) não vem de servidor de
+// nuvem (pessoas navegam por operadoras, não por AWS/Google Cloud etc.) e (3) é uma navegação feita por clique de
+// verdade (cabeçalho Sec-Fetch-User, que navegadores mandam sozinhos e robôs que imitam navegador quase nunca mandam).
+// Em 25/11 um robô com cara de navegador abriu ~1.470 links de uma vez; esse é o caso que o item 3 pega.
+const UA_ROBO = /bot|crawl|spider|slurp|preview|fetch|python|curl|wget|httpclient|headless|facebookexternalhit|whatsapp|telegram|semrush|ahrefs|bytespider|gptbot|claude|perplexity|lighthouse|scrapy|axios|node|go-http|java\//i;
+const NUVEM = /amazon|aws|google|microsoft|azure|digitalocean|hetzner|ovh|linode|akamai|oracle|alibaba|tencent|huawei cloud|contabo|vultr|choopa|leaseweb|m247|scaleway|cloudflare|hostinger|datacamp|zenlayer|g-core|psychz|colocrossing/i;
+function ehRobo(req, origem) {
+  const ua = req.headers.get("user-agent") || "";
+  if (!ua || UA_ROBO.test(ua)) return true;
+  if (NUVEM.test(req.cf?.asOrganization || "")) return true;
+  // O app do ChatGPT abre o link em navegadores internos que nem sempre mandam Sec-Fetch-User.
+  if (origem === "chatgpt") return false;
+  return req.headers.get("sec-fetch-user") !== "?1";
+}
+
 // ---------------------------------------------------------------- clique e estatísticas
 async function clique(req, env, ctx, id) {
   const url = new URL(req.url);
@@ -287,9 +303,7 @@ async function clique(req, env, ctx, id) {
     const p = cat.produtos.find((x) => x.id === id);
     if (p) destino = p.link;
   } catch {}
-  const ua = req.headers.get("user-agent") || "";
-  const robo = !ua || /bot|crawl|spider|slurp|preview|fetch|python|curl|wget|httpclient|headless|facebookexternalhit|whatsapp|telegram|semrush|ahrefs|bytespider|gptbot|claude|perplexity/i.test(ua);
-  await contar(env, ctx, robo ? "clique_robo" : "clique", origem, [id]);
+  await contar(env, ctx, ehRobo(req, origem) ? "clique_robo" : "clique", origem, [id]);
   return new Response(null, { status: 302, headers: { Location: destino, "Cache-Control": "no-store", ...CORS } });
 }
 
@@ -318,6 +332,8 @@ export default {
     }
     if (url.pathname.startsWith("/ir/")) return clique(req, env, ctx, decodeURIComponent(url.pathname.slice(4)).replace(/\/$/, ""));
     if (url.pathname === "/stats") return stats(env);
+    if (url.pathname === "/robots.txt")
+      return new Response("User-agent: *\nDisallow: /ir/\nDisallow: /painel\nDisallow: /v\n", { headers: { "Content-Type": "text/plain" } });
     if (url.pathname === "/.well-known/openai-apps-challenge")
       return new Response(env.OPENAI_APPS_CHALLENGE || "", { headers: { "Content-Type": "text/plain" } });
     if (url.pathname === "/") return Response.redirect(env.SITE_URL, 302);
