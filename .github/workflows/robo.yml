@@ -61,6 +61,24 @@ jobs:
         if: steps.check.outputs.ok == 'true'
         run: python agents/publicador.py --indexnow
 
+      - name: Data de hoje (Brasília)
+        if: steps.check.outputs.ok == 'true'
+        id: hoje
+        run: echo "d=$(TZ=America/Sao_Paulo date +%F)" >> $GITHUB_OUTPUT
+
+      - name: Cache dos vídeos do dia
+        if: steps.check.outputs.ok == 'true'
+        uses: actions/cache@v4
+        with:
+          path: cache_videos
+          key: videos-${{ steps.hoje.outputs.d }}
+
+      - name: Vídeos do dia (Shopee Vídeo)
+        if: steps.check.outputs.ok == 'true'
+        run: |
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+          python agents/videos.py || echo "::warning::vídeos falharam"
+
       - name: Telegram
         if: steps.check.outputs.ok == 'true' && env.TELEGRAM_BOT_TOKEN != '' && github.event.schedule != '41 12 * * 1'
         run: python agents/telegram.py --max 4

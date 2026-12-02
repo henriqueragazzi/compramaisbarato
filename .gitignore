@@ -3,3 +3,4 @@ __pycache__/
 *.tmp
 .env
 data/relatorio_comissoes.md
+cache_videos/
