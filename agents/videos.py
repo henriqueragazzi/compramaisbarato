@@ -24,14 +24,16 @@ sys.path.insert(0, os.path.dirname(__file__))
 from comum import DADOS, PRODUTOS, RAIZ, config, ler_json, salvar_json  # noqa: E402
 
 BRT = timezone(timedelta(hours=-3))
-W, H, FPS, DUR = 1080, 1920, 30, 9
+W, H, FPS, DUR = 1080, 1920, 30, 9  # DUR = duração mínima; com narração o vídeo acompanha a voz
+VOZ = "pt-BR-FranciscaNeural"
+TESTE = DADOS / "videos_teste.json"  # registro do teste A/B: narração + música baixa × só música
 FONTES = RAIZ / "assets" / "fontes"
 FEITOS = DADOS / "videos_feitos.json"
 CACHE = RAIZ / "cache_videos"
 DIST = RAIZ / "dist" / "extras" / "videos"
 LARANJA, BRANCO, VERDE = (238, 77, 45), (255, 255, 255), (22, 163, 74)
-# janelas de texto (s): gancho, prova social, chamada
-CENAS = [(0, 3.2), (3.2, 6.2), (6.2, DUR)]
+# janelas de texto em fração da duração: gancho, prova social, chamada
+CENAS = [(0, 0.36), (0.36, 0.69), (0.69, 1.0)]
 
 
 def brl(v):
@@ -77,6 +79,33 @@ def nomes_curtos(prods):
     except Exception as e:  # noqa: BLE001
         print("  nomes curtos: usando corte simples:", e)
         return base
+
+
+def falar_preco(v):
+    reais, cent = f"{v:.2f}".split(".")
+    return f"{reais} reais" + (f" e {int(cent)}" if int(cent) else "")
+
+
+def roteiro(p, nome):
+    """Texto da narração: gancho, prova social e chamada (~8 a 10s em voz rápida)."""
+    nota = str(p["nota"]).replace(".", ",")
+    abre = ("Menor preço dos últimos 30 dias!" if p.get("menor_30d") else "Olha esse achado da Shopee!")
+    return (f"{abre} {nome}, de {falar_preco(p['preco_antigo'])} por {falar_preco(p['preco'])}. "
+            f"Nota {nota}, com {p['vendas']} vendidos. Toca no produto aqui embaixo pra ver o preço de hoje.")
+
+
+def narrar(texto, destino):
+    """Gera a voz com edge-tts (vozes neurais em pt-BR). Devolve a duração em segundos ou None se falhar."""
+    try:
+        rodar([sys.executable, "-m", "edge_tts", "--voice", VOZ, "--rate=+12%", "--text", texto,
+               "--write-media", str(destino)])
+        r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                            str(destino)], capture_output=True, text=True)
+        dur = float(r.stdout.strip())
+        return dur if dur > 1 else None
+    except Exception as e:  # noqa: BLE001
+        print("  ! narração falhou:", str(e)[-200:])
+        return None
 
 
 def quebrar(d, texto, f, largura):
@@ -147,8 +176,13 @@ def rodar(cmd):
         raise RuntimeError(r.stderr[-800:])
 
 
-def renderizar(p, nome, pasta):
+def renderizar(p, nome, pasta, com_voz):
+    """Devolve True se o vídeo saiu com narração."""
     pasta.mkdir(parents=True, exist_ok=True)
+    voz, dur_voz = pasta / "voz.mp3", None
+    if com_voz:
+        dur_voz = narrar(roteiro(p, nome), voz)
+    dur = max(DUR, round((dur_voz or 0) + 0.8, 2))
     foto = pasta / "foto.jpg"
     urllib.request.urlretrieve(p["imagem"], foto)
     img = Image.open(foto).convert("RGB")
@@ -160,26 +194,29 @@ def renderizar(p, nome, pasta):
     fundo.save(pasta / "fundo.png")
     img.resize((W, W), Image.LANCZOS).save(pasta / "q.png")
     t = camadas(p, nome, pasta)
-    n = DUR * FPS
+    n = int(dur * FPS)
     # entrada com "soco" de zoom (1.18 → 1.0 em 0,6s) e depois zoom lento: movimento desde o 1º quadro
     z = "if(lt(on,18),1.18-0.01*on,1.0+0.0011*(on-18))"
     filtro = (f"[1]scale=2160:2160,zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{W}:fps={FPS}[p];"
               f"[0][p]overlay=0:780[a];")
-    for i, (a, b) in enumerate(CENAS):
+    for i, (fa, fb) in enumerate(CENAS):
+        a, b = round(fa * dur, 2), round(fb * dur, 2)
         filtro += (f"[{'a' if i == 0 else f'v{i}'}][{i + 2}]overlay=0:0:enable='between(t,{a},{b - 0.001})'"
                    f"{'[v' + str(i + 1) + ']' if i < 2 else ',format=yuv420p[out]'};")
     tmp, fim = pasta / "video.tmp.mp4", pasta / "video.mp4"
-    rodar(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", str(FPS), "-t", str(DUR), "-i", str(pasta / "fundo.png"),
-           "-loop", "1", "-framerate", str(FPS), "-t", str(DUR), "-i", str(pasta / "q.png"),
-           *sum([["-i", str(x)] for x in t], []),
-           "-f", "lavfi", "-t", str(DUR), "-i", "anullsrc=r=44100:cl=stereo",
-           "-filter_complex", filtro.rstrip(";"), "-map", "[out]", "-map", "5:a",
+    audio = (["-i", str(voz)] if dur_voz else ["-f", "lavfi", "-t", str(dur), "-i", "anullsrc=r=44100:cl=stereo"])
+    if dur_voz:  # voz começa logo no início e o resto fica em silêncio até o fim
+        filtro += "[5]apad,atrim=0:" + str(dur) + "[aud];"
+    rodar(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", str(FPS), "-t", str(dur), "-i", str(pasta / "fundo.png"),
+           "-loop", "1", "-framerate", str(FPS), "-t", str(dur), "-i", str(pasta / "q.png"),
+           *sum([["-i", str(x)] for x in t], []), *audio,
+           "-filter_complex", filtro.rstrip(";"), "-map", "[out]", "-map", "[aud]" if dur_voz else "5:a",
            "-frames:v", str(n), "-c:v", "libx264", "-crf", "21", "-preset", "veryfast", "-pix_fmt", "yuv420p",
-           "-r", str(FPS), "-c:a", "aac", "-shortest", "-movflags", "+faststart", str(tmp)])
+           "-r", str(FPS), "-c:a", "aac", "-b:a", "128k", "-t", str(dur), "-movflags", "+faststart", str(tmp)])
     os.replace(tmp, fim)
-    for x in ["foto.jpg", "fundo.png", "q.png", *[f"t{c}.png" for c in range(3)]]:
+    for x in ["foto.jpg", "fundo.png", "q.png", "voz.mp3", *[f"t{c}.png" for c in range(3)]]:
         (pasta / x).unlink(missing_ok=True)
-    return fim
+    return bool(dur_voz)
 
 
 def legenda(p, nome, tags):
@@ -187,6 +224,10 @@ def legenda(p, nome, tags):
     return (f"{nome} por {brl(p['preco'])} (-{p['desconto']}%) ⭐ {str(p['nota']).replace('.', ',')} com "
             f"{vendas} vendidos. Toque no produto para ver o preço de hoje 👇\n\n" + " ".join(tags))
 
+
+DICA_VOZ = ("🎙️ <b>Com narração.</b> Ao postar, adicione uma música da Shopee e deixe a música <b>baixinha</b> "
+            "(a voz precisa ficar clara).")
+DICA_MUSICA = "🎵 <b>Sem narração.</b> Ao postar, escolha uma música <b>em alta</b> da Shopee, no volume normal."
 
 PAGINA = """<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
@@ -196,10 +237,10 @@ body{{font:16px system-ui,sans-serif;max-width:640px;margin:0 auto;padding:16px;
 video{{width:100%;max-width:300px;display:block;margin:0 auto 10px;border-radius:10px}}
 pre{{white-space:pre-wrap;font:15px system-ui,sans-serif;background:#f5f5f7;padding:10px;border-radius:8px}}
 a.b,button{{display:inline-block;font:inherit;background:#ee4d2d;color:#fff;border:0;border-radius:8px;padding:9px 14px;
-text-decoration:none;cursor:pointer;margin:4px 4px 0 0}} .s{{color:#666;font-size:14px}}</style></head><body>
+text-decoration:none;cursor:pointer;margin:4px 4px 0 0}} .s{{color:#666;font-size:14px}} .t{{background:#fff4e5;border-radius:8px;padding:8px 10px;margin:8px 0;font-size:15px}}</style></head><body>
 <h1>Vídeos do dia · {data}</h1>
 <p class="s">Para cada vídeo: 1) baixe; 2) no app da Shopee, poste em Shopee Vídeo; 3) marque o produto (use "Abrir na
-Shopee" para achar); 4) escolha uma música da biblioteca da Shopee; 5) cole a legenda.</p>{corpo}
+Shopee" para achar); 4) siga a dica de música de cada vídeo; 5) cole a legenda. Poste à noite (19h–22h).</p>{corpo}
 <script>function cp(b){{navigator.clipboard.writeText(b.parentElement.querySelector('pre').innerText).then(()=>{{b.textContent='Copiado ✓';setTimeout(()=>b.textContent='Copiar legenda',1500)}})}}</script>
 </body></html>"""
 
@@ -221,17 +262,22 @@ def main():
         nomes = nomes_curtos(prods)
         tags = config().get("videos", {}).get("hashtags", ["#achadosshopee", "#shopee", "#oferta"])
         lista = []
-        for p in prods:
+        teste = ler_json(TESTE, [])
+        for k, p in enumerate(prods):
+            quer_voz = k < 2  # teste A/B: 2 com narração, 1 só com música
             try:
-                renderizar(p, nomes[p["id"]], pasta_dia / p["id"])
+                com_voz = renderizar(p, nomes[p["id"]], pasta_dia / p["id"], quer_voz)
             except Exception as e:  # noqa: BLE001
                 print(f"  ! vídeo {p['id']} falhou: {e}")
                 continue
             feitos[p["id"]] = hoje
+            variante = "narracao" if com_voz else "musica"
             lista.append({"id": p["id"], "nome": nomes[p["id"]], "legenda": legenda(p, nomes[p["id"]], tags),
-                          "link": p["link"], "nicho": p["nicho"]})
+                          "link": p["link"], "nicho": p["nicho"], "variante": variante})
+            teste.append({"data": hoje, "id": p["id"], "nome": nomes[p["id"]], "variante": variante})
         pasta_dia.mkdir(parents=True, exist_ok=True)
         salvar_json(meta, lista)
+        salvar_json(TESTE, teste[-300:])
         salvar_json(FEITOS, {i: d for i, d in feitos.items()
                              if (datetime.now(BRT).date() - datetime.fromisoformat(d).date()).days < 60})
     lista = ler_json(meta, [])
@@ -240,8 +286,9 @@ def main():
     for v in lista:
         arq = f"{hoje}-{v['id']}.mp4"
         shutil.copy(pasta_dia / v["id"] / "video.mp4", DIST / arq)
+        dica = (DICA_VOZ if v.get("variante") == "narracao" else DICA_MUSICA)
         corpo += (f'<div class="c"><video src="{arq}" controls playsinline preload="metadata"></video>'
-                  f'<b>{html.escape(v["nome"])}</b><pre>{html.escape(v["legenda"])}</pre>'
+                  f'<b>{html.escape(v["nome"])}</b><p class="t">{dica}</p><pre>{html.escape(v["legenda"])}</pre>'
                   f'<a class="b" href="{arq}" download>Baixar vídeo</a>'
                   f'<a class="b" href="{html.escape(v["link"])}" target="_blank" rel="nofollow">Abrir na Shopee</a>'
                   f'<button onclick="cp(this)">Copiar legenda</button></div>')
