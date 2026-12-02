@@ -8,6 +8,7 @@ Uso:  python agents/redator.py              (até 15 guias por rodada)
       python agents/redator.py --max 60 --forcar
 """
 import argparse
+import time
 import unicodedata
 
 import yaml
@@ -88,7 +89,9 @@ def rodar(maximo=15, forcar=False):
             usuario = f"Pergunta do leitor: {item['pergunta']}\n" + (
                 f"Orçamento máximo: R$ {item['ate']}\n" if item.get("ate") else "") + f"\nProdutos disponíveis:\n{lista}"
             try:
-                g = gerar_json(SISTEMA, usuario, max_tokens=5000)
+                hoje = time.strftime("%d/%m/%Y")
+                g = gerar_json(SISTEMA + f"\n- Hoje é {hoje}. Se citar ano no título ou no texto, use {hoje[-4:]}.",
+                               usuario, max_tokens=5000)
             except Exception as e:
                 print(f"  ! erro no guia '{item['pergunta']}': {e}")
                 continue
