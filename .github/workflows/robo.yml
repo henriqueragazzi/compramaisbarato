@@ -71,7 +71,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: cache_videos
-          key: videos-${{ steps.hoje.outputs.d }}
+          key: videos-v2-${{ steps.hoje.outputs.d }}
 
       - name: Vídeos do dia (Shopee Vídeo)
         if: steps.check.outputs.ok == 'true'

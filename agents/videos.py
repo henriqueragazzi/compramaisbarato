@@ -72,7 +72,7 @@ def nomes_curtos(prods):
         r = gerar_json("Você encurta nomes de produtos da Shopee para legenda de vídeo. Responda só JSON.",
                        "Para cada produto, dê um nome curto e natural em português (2 a 4 palavras, sem marca, "
                        "sem medidas, sem a palavra 'kit' se não for essencial). JSON: {\"id\": \"nome\"}.\n"
-                       + json.dumps({p["id"]: p["nome"] for p in prods}, ensure_ascii=False), max_tokens=400)
+                       + json.dumps({p["id"]: p["nome"] for p in prods}, ensure_ascii=False), max_tokens=1500)
         return {i: (r.get(i) or base[i]).strip()[:32] for i in base}
     except Exception as e:  # noqa: BLE001
         print("  nomes curtos: usando corte simples:", e)
