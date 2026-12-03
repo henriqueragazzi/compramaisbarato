@@ -6,6 +6,7 @@ Variáveis: TELEGRAM_BOT_TOKEN, TELEGRAM_CANAL (ex.: @meucanal)
 Uso: python agents/telegram.py --max 5
 """
 import argparse
+import html
 import os
 import time
 
@@ -36,9 +37,9 @@ def rodar(maximo=5):
         selo = "📉 MENOR PREÇO EM 30 DIAS\n" if p.get("menor_30d") else ""
         antigo = f"<s>{brl(p['preco_antigo'])}</s> " if p.get("preco_antigo") else ""
         desc = f"  (-{p['desconto']}%)" if p["desconto"] else ""
-        texto = (f"{selo}<b>{p['nome'][:120]}</b>\n\n{antigo}<b>{brl(p['preco'])}</b>"
+        texto = (f"{selo}<b>{html.escape(p['nome'][:120])}</b>\n\n{antigo}<b>{brl(p['preco'])}</b>"
                  f"{desc}\n⭐ {p['nota']} · {p['vendas']} vendidos\n\n"
-                 f"🛒 {p['link']}\n🔎 Mais opções: {site}/p/{p['slug']}/")
+                 f"🛒 {html.escape(p['link'])}\n🔎 Mais opções: {html.escape(site)}/p/{p['slug']}/")
         r = requests.post(f"https://api.telegram.org/bot{token}/sendPhoto", timeout=30,
                           data={"chat_id": canal, "photo": p["imagem"], "caption": texto[:1024], "parse_mode": "HTML"})
         if r.ok:
