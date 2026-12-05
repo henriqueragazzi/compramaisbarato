@@ -200,7 +200,9 @@
   "https://www.compramaisbarato.com.br/guia/luminaria-com-sensor-de-presenca-para-corredor/": "2026-12-03",
   "https://www.compramaisbarato.com.br/guia/melhor-umidificador-de-ar-para-quarto/": "2026-12-03",
   "https://www.compramaisbarato.com.br/guia/presente-para-namorada-barato-e-bonito/": "2026-12-03",
-  "https://www.compramaisbarato.com.br/guia/presente-para-quem-gosta-de-carro/": "2026-12-03"
+  "https://www.compramaisbarato.com.br/guia/presente-para-quem-gosta-de-carro/": "2026-12-03",
+  "https://www.compramaisbarato.com.br/guia/quais-acessorios-comprar-para-air-fryer/": "2026-12-05",
+  "https://www.compramaisbarato.com.br/guia/melhor-aspirador-automotivo-portatil/": "2026-12-05"
  },
  "resumo": [
   {
@@ -210,6 +212,15 @@
    "enviadas_bing": 97,
    "enviadas_google": 0,
    "enviadas_indexnow": 101
+  },
+  {
+   "data": "2026-12-05",
+   "bing_indexadas": null,
+   "google_indexadas": null,
+   "enviadas_bing": 0,
+   "enviadas_google": 0,
+   "enviadas_indexnow": 2,
+   "obs": "Chrome indisponível para a tarefa (dois navegadores conectados, nenhum selecionado); Bing e Google não consultados"
   }
  ]
 }
