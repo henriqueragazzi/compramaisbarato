@@ -96,9 +96,19 @@
   "https://www.compramaisbarato.com.br/guia/qual-o-melhor-suporte-de-celular-para-carro-que-nao-cai/": "2026-12-03",
   "https://www.compramaisbarato.com.br/guia/cabide-de-veludo-vale-a-pena/": "2026-12-03",
   "https://www.compramaisbarato.com.br/guia/luminaria-com-sensor-de-presenca-para-corredor/": "2026-12-03",
-  "https://www.compramaisbarato.com.br/guia/melhor-umidificador-de-ar-para-quarto/": "2026-12-03"
+  "https://www.compramaisbarato.com.br/guia/melhor-umidificador-de-ar-para-quarto/": "2026-12-03",
+  "https://www.compramaisbarato.com.br/guia/quais-acessorios-comprar-para-air-fryer/": "2026-12-05",
+  "https://www.compramaisbarato.com.br/guia/melhor-aspirador-automotivo-portatil/": "2026-12-05"
  },
- "google": {},
+ "google": {
+  "https://www.compramaisbarato.com.br/n/natal/": "2026-12-05",
+  "https://www.compramaisbarato.com.br/n/presentes/": "2026-12-05",
+  "https://www.compramaisbarato.com.br/guia/presente-de-natal-ate-100-reais/": "2026-12-05",
+  "https://www.compramaisbarato.com.br/guia/amigo-secreto-ate-30-reais/": "2026-12-05",
+  "https://www.compramaisbarato.com.br/guia/amigo-secreto-ate-50-reais/": "2026-12-05",
+  "https://www.compramaisbarato.com.br/guia/qual-arvore-de-natal-comprar-tamanho-e-modelo-ideais/": "2026-12-05",
+  "https://www.compramaisbarato.com.br/guia/melhor-pisca-pisca-de-natal-led-cor-e-tamanho/": "2026-12-05"
+ },
  "indexnow": {
   "https://www.compramaisbarato.com.br/": "2026-12-03",
   "https://www.compramaisbarato.com.br/n/casa/": "2026-12-03",
@@ -215,12 +225,12 @@
   },
   {
    "data": "2026-12-05",
-   "bing_indexadas": null,
-   "google_indexadas": null,
-   "enviadas_bing": 0,
-   "enviadas_google": 0,
+   "bing_indexadas": 3,
+   "google_indexadas": 188,
+   "enviadas_bing": 2,
+   "enviadas_google": 7,
    "enviadas_indexnow": 2,
-   "obs": "Chrome indisponível para a tarefa (dois navegadores conectados, nenhum selecionado); Bing e Google não consultados"
+   "obs": "Bing e Google feitos na 2ª rodada após o Henrique deixar um só Chrome. Google: 8 inspecionadas, 2 já indexadas (presente-de-natal-ate-50-reais, decoracao-de-natal-barata-e-bonita-para-casa), 7 solicitadas"
   }
  ]
 }
