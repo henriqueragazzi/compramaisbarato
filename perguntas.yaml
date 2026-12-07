@@ -107,3 +107,35 @@ carro:
   - {pergunta: "Central multimídia com CarPlay barata vale a pena?", busca: [multimídia, carplay]}
   - {pergunta: "Capa de banco de carro: qual comprar?", busca: [capa de banco]}
   - {pergunta: "Presente para quem gosta de carro", busca: [carro, automotivo], ate: 150}
+
+beleza:
+  - {pergunta: "Qual o melhor body splash barato que fixa?", busca: [body splash]}
+  - {pergunta: "Perfume árabe bom e barato: qual comprar?", busca: [perfume árabe]}
+  - {pergunta: "Qual a melhor escova secadora custo-benefício?", busca: [escova secadora]}
+  - {pergunta: "Prancha de cabelo boa e barata", busca: [prancha]}
+  - {pergunta: "Kit de maquiagem completo barato", busca: [kit maquiagem, maquiagem]}
+  - {pergunta: "Protetor solar facial bom e barato", busca: [protetor solar]}
+  - {pergunta: "Organizador de maquiagem: qual comprar?", busca: [organizador de maquiagem]}
+
+tecnologia:
+  - {pergunta: "Qual o melhor fone bluetooth barato?", busca: [fone bluetooth, fone tws, fone sem fio], ate: 150}
+  - {pergunta: "Qual carregador turbo comprar para celular?", busca: [carregador turbo, carregador]}
+  - {pergunta: "Como melhorar o wifi no quarto?", busca: [repetidor wifi, roteador]}
+  - {pergunta: "Câmera de segurança wifi barata que funciona", busca: [câmera de segurança, câmera wifi]}
+  - {pergunta: "Mouse e teclado sem fio custo-benefício", busca: [mouse sem fio, teclado sem fio]}
+  - {pergunta: "Suporte de notebook vale a pena?", busca: [suporte notebook]}
+  - {pergunta: "TV box: qual comprar para deixar a TV smart?", busca: [tv box, smart tv box]}
+  - {pergunta: "Lâmpada inteligente wifi: qual a melhor?", busca: [lâmpada inteligente]}
+
+esporte:
+  - {pergunta: "O que comprar para treinar em casa?", busca: [halteres, elástico, tapete de yoga, corda de pular]}
+  - {pergunta: "Qual o melhor tapete de yoga barato?", busca: [tapete de yoga, tapete yoga]}
+  - {pergunta: "Garrafa de água para academia: qual comprar?", busca: [garrafa academia, garrafa]}
+  - {pergunta: "Barraca de camping barata para iniciantes", busca: [barraca]}
+  - {pergunta: "Cadeira de praia leve e resistente", busca: [cadeira de praia]}
+
+bebe:
+  - {pergunta: "Brinquedo educativo para bebê de 1 ano", busca: [brinquedo educativo, blocos, montar]}
+  - {pergunta: "Tapete de atividades para bebê vale a pena?", busca: [tapete de atividades, tapete bebê]}
+  - {pergunta: "Mochila escolar infantil resistente e barata", busca: [mochila escolar, mochila infantil]}
+  - {pergunta: "Presente para criança de 5 anos", busca: [brinquedo, blocos, fantasia, educativo], ate: 150}

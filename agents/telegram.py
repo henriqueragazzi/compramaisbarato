@@ -12,7 +12,7 @@ import time
 
 import requests
 
-from comum import DADOS, PRODUTOS, config, ler_json, salvar_json
+from comum import DADOS, HISTORICO, PRODUTOS, config, ler_json, salvar_json
 
 POSTADOS = DADOS / "telegram_postados.json"
 
@@ -28,6 +28,8 @@ def rodar(maximo=5):
     canal = os.environ.get("TELEGRAM_CANAL") or "@" + cfg_site.get("telegram", "").rstrip("/").split("/")[-1]
     site = cfg_site["url"]
     produtos = ler_json(PRODUTOS, {})
+    historico = ler_json(HISTORICO, {})
+    app = (cfg_site.get("app_url") or "").rstrip("/")
     postados = ler_json(POSTADOS, {})
     agora = time.time()
     postados = {k: v for k, v in postados.items() if agora - v < 7 * 86400}
@@ -37,9 +39,13 @@ def rodar(maximo=5):
         selo = "📉 MENOR PREÇO EM 30 DIAS\n" if p.get("menor_30d") else ""
         antigo = f"<s>{brl(p['preco_antigo'])}</s> " if p.get("preco_antigo") else ""
         desc = f"  (-{p['desconto']}%)" if p["desconto"] else ""
-        texto = (f"{selo}<b>{html.escape(p['nome'][:120])}</b>\n\n{antigo}<b>{brl(p['preco'])}</b>"
-                 f"{desc}\n⭐ {p['nota']} · {p['vendas']} vendidos\n\n"
-                 f"🛒 {html.escape(p['link'])}\n🔎 Mais opções: {html.escape(site)}/p/{p['slug']}/")
+        h = sorted(historico.get(p["id"], {}).values())
+        costuma = h[len(h) // 2] if len(h) >= 5 else None
+        costuma_txt = f"\nCostuma custar {brl(costuma)}" if costuma and costuma > p["preco"] * 1.03 else ""
+        link = f"{app}/ir/{p['id']}?o=telegram" if app else p["link"]
+        texto = (f"{selo}<b>{html.escape(p['nome'][:120])}</b>\n\n{antigo}Por <b>{brl(p['preco'])}</b>"
+                 f"{desc}{costuma_txt}\n⭐ {p['nota']} · {p['vendas']} vendidos\n\n"
+                 f"🛒 {html.escape(link)}\n📊 Histórico de preço: {html.escape(site)}/p/{p['slug']}/")
         r = requests.post(f"https://api.telegram.org/bot{token}/sendPhoto", timeout=30,
                           data={"chat_id": canal, "photo": p["imagem"], "caption": texto[:1024], "parse_mode": "HTML"})
         if r.ok:

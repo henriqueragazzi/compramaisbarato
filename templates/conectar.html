@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block corpo %}
+<article>
+<h1>Use o {{ site.nome }} no seu assistente de IA</h1>
+<p>Conecte o nosso catálogo ao ChatGPT, ao Claude ou a outro assistente e peça do seu jeito: <i>"fonte de água para gato até 150 reais"</i>, <i>"presente para sogra que gosta de cozinhar"</i>. Ele responde com produtos da Shopee Brasil bem avaliados, com preço do dia e link da loja.</p>
+<p>É grátis, não pede login e só lê o catálogo: não compra nada e não recebe seus dados. Os links são de afiliado; você paga o mesmo preço.</p>
+
+<h2>ChatGPT</h2>
+<p>Procure o app <b>Achados CMB</b> nos apps do ChatGPT e toque em conectar. Se ele ainda não aparecer para você, dá para adicionar à mão nas configurações de apps/conectores (modo desenvolvedor), com este endereço:</p>
+<pre style="background:#f4f4f6;padding:12px;border-radius:8px;overflow-x:auto">{{ app_url }}/mcp</pre>
+
+<h2>Claude</h2>
+<p>Em Configurações › Conectores, escolha <b>Adicionar conector personalizado</b>, dê o nome "Compra Mais Barato" e cole o endereço abaixo. Não precisa de login.</p>
+<pre style="background:#f4f4f6;padding:12px;border-radius:8px;overflow-x:auto">{{ app_url }}/mcp?c=claude</pre>
+
+<h2>Grok</h2>
+<p>Em Conectores, crie um conector personalizado e cole:</p>
+<pre style="background:#f4f4f6;padding:12px;border-radius:8px;overflow-x:auto">{{ app_url }}/mcp?c=grok</pre>
+
+<h2>Gemini e outros assistentes</h2>
+<p>Qualquer assistente que aceite servidor MCP remoto (HTTP, sem autenticação) funciona com:</p>
+<pre style="background:#f4f4f6;padding:12px;border-radius:8px;overflow-x:auto">{{ app_url }}/mcp?c=ia</pre>
+<p>Assistentes que só leem páginas podem usar a busca em texto simples: <a href="{{ app_url }}/buscar?q=fonte+de+agua+para+gato&amp;ate=150">{{ app_url }}/buscar?q=…</a></p>
+
+<h2>O que ele faz</h2>
+<ul>
+<li><b>buscar_produtos</b>: acha produtos pelo que você descreve, com orçamento opcional.</li>
+<li><b>guias_de_compra</b>: traz nossos guias "qual o melhor…" com a resposta curta e os indicados.</li>
+</ul>
+<p class="aviso">Preços da Shopee conferidos a cada 3 horas; o valor final é o da loja no momento da compra.</p>
+</article>
+{% endblock %}

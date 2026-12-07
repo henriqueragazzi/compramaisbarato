@@ -30,7 +30,7 @@ const TOOLS = [
     title: "Buscar produtos",
     description:
       "Use quando a pessoa quiser sugestões de produtos para comprar no Brasil (casa, cozinha, limpeza, pet, carro, " +
-      "moto, móveis, eletrodomésticos, decoração de Natal e presentes). Retorna até 6 produtos da Shopee Brasil " +
+      "moto, móveis, eletrodomésticos, decoração de Natal, presentes, beleza, tecnologia e celular, esporte e bebê). Retorna até 6 produtos da Shopee Brasil " +
       "bem avaliados, com preço, nota, vendas e link para a loja.",
     inputSchema: {
       type: "object",
@@ -153,13 +153,20 @@ function linkCompra(env, req, id, origem) {
 }
 
 // ---------------------------------------------------------------- ferramentas
+const ASSISTENTES = ["chatgpt", "claude", "grok", "gemini", "perplexity", "copilot", "meta", "ia"];
+function assistente(req) {
+  const c = new URL(req.url).searchParams.get("c");
+  return ASSISTENTES.includes(c) ? c : "chatgpt";
+}
+
 async function chamarFerramenta(nome, args, env, ctx, req) {
   const cat = await catalogo(env);
+  const quem = assistente(req);
   if (nome === "buscar_produtos") {
     const qtd = Math.min(Math.max(parseInt(args.quantidade || 4, 10) || 4, 1), 6);
     const achados = buscar(cat, String(args.consulta || ""), Number(args.preco_maximo) || 0, qtd);
-    await contar(env, ctx, "mencao", "chatgpt", ["buscar_produtos"]);
-    await contar(env, ctx, "resultado", "chatgpt", achados.map((p) => p.id));
+    await contar(env, ctx, "mencao", quem, ["buscar_produtos"]);
+    await contar(env, ctx, "resultado", quem, achados.map((p) => p.id));
     await registrarBusca(env, ctx, "buscar_produtos", args.consulta, achados.length > 0);
     const produtos = achados.map((p) => ({
       id: p.id,
@@ -171,7 +178,7 @@ async function chamarFerramenta(nome, args, env, ctx, req) {
       categoria: (cat.nichos[p.nicho] || {}).nome || p.nicho,
       imagem: p.imagem,
       loja: "Shopee",
-      url_compra: linkCompra(env, req, p.id, "chatgpt"),
+      url_compra: linkCompra(env, req, p.id, quem),
       url_detalhes: `${env.SITE_URL}/p/${p.slug}/`,
     }));
     const texto = produtos.length
@@ -184,7 +191,7 @@ async function chamarFerramenta(nome, args, env, ctx, req) {
     const t = tokens(String(args.pergunta || ""));
     const pontos = (g) => { const x = norm(g.pergunta + " " + g.titulo); return t.reduce((a, w) => a + (x.includes(w) ? 1 : 0), 0); };
     const guias = cat.guias.map((g) => [pontos(g), g]).filter((x) => x[0] > 0).sort((a, b) => b[0] - a[0]).slice(0, 3).map((x) => x[1]);
-    await contar(env, ctx, "mencao", "chatgpt", ["guias_de_compra"]);
+    await contar(env, ctx, "mencao", quem, ["guias_de_compra"]);
     await registrarBusca(env, ctx, "guias_de_compra", args.pergunta, guias.length > 0);
     const porId = Object.fromEntries(cat.produtos.map((p) => [p.id, p]));
     const saida = guias.map((g) => ({
@@ -193,7 +200,7 @@ async function chamarFerramenta(nome, args, env, ctx, req) {
       url: `${env.SITE_URL}/guia/${g.slug}/`,
       indicados: g.escolhas.map((e) => porId[e.id] && {
         rotulo: e.rotulo, nome: porId[e.id].nome, preco: brl(porId[e.id].preco), nota: porId[e.id].nota,
-        url_compra: linkCompra(env, req, e.id, "chatgpt"),
+        url_compra: linkCompra(env, req, e.id, quem),
       }).filter(Boolean),
     }));
     const texto = saida.length
@@ -273,7 +280,7 @@ async function mcp(req, env, ctx) {
 }
 
 // ---------------------------------------------------------------- visitas do site (beacon, sem cookies nem dados pessoais)
-const ORIGENS_OK = ["chatgpt", "google", "bing", "telegram", "whatsapp", "direto", "outro", "perplexity", "instagram", "facebook", "pinterest", "tiktok"];
+const ORIGENS_OK = ["claude", "grok", "gemini", "copilot", "ia", "chatgpt", "google", "bing", "telegram", "whatsapp", "direto", "outro", "perplexity", "instagram", "facebook", "pinterest", "tiktok"];
 async function visita(req, env, ctx, url) {
   const ua = req.headers.get("user-agent") || "";
   if (ua && !UA_ROBO.test(ua) && !NUVEM.test(req.cf?.asOrganization || "")) {
@@ -312,22 +319,58 @@ function ehRobo(req, origem) {
   if (!ua || UA_ROBO.test(ua)) return true;
   if (NUVEM.test(req.cf?.asOrganization || "")) return true;
   // O app do ChatGPT abre o link em navegadores internos que nem sempre mandam Sec-Fetch-User.
-  if (origem === "chatgpt") return false;
+  if (ASSISTENTES.includes(origem)) return false;
   return req.headers.get("sec-fetch-user") !== "?1";
 }
 
 // ---------------------------------------------------------------- clique e estatísticas
 async function clique(req, env, ctx, id) {
   const url = new URL(req.url);
-  const origem = ["chatgpt", "site", "telegram", "whatsapp"].includes(url.searchParams.get("o")) ? url.searchParams.get("o") : "outro";
+  const o = url.searchParams.get("o");
+  const origem = [...ASSISTENTES, "site", "telegram", "whatsapp", "pinterest", "instagram", "tiktok", "facebook", "email"].includes(o) ? o : "outro";
+  // qual parte da página foi clicada (foto, título, preço, nota, botão...), para saber o que vende
+  const e = (url.searchParams.get("e") || "").replace(/[^a-z0-9-]/g, "").slice(0, 20);
   let destino = env.SITE_URL;
   try {
     const cat = await catalogo(env);
     const p = cat.produtos.find((x) => x.id === id);
     if (p) destino = p.link;
   } catch {}
-  await contar(env, ctx, ehRobo(req, origem) ? "clique_robo" : "clique", origem, [id]);
+  const robo = ehRobo(req, origem);
+  await contar(env, ctx, robo ? "clique_robo" : "clique", origem, [id]);
+  if (e && !robo) await contar(env, ctx, "elemento", e, [id]);
   return new Response(null, { status: 302, headers: { Location: destino, "Cache-Control": "no-store", ...CORS } });
+}
+
+// Página de busca em HTML puro (sem JavaScript): assistentes de IA que navegam conseguem ler o resultado.
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+async function buscarPagina(req, env, ctx, url) {
+  const q = (url.searchParams.get("q") || "").slice(0, 200);
+  const ate = Number(url.searchParams.get("ate")) || 0;
+  let itens = [];
+  if (q) {
+    const cat = await catalogo(env);
+    itens = buscar(cat, q, ate, 12);
+    const ua = req.headers.get("user-agent") || "";
+    const quem = /chatgpt|openai/i.test(ua) ? "chatgpt" : /claude|anthropic/i.test(ua) ? "claude" : /perplexity/i.test(ua) ? "perplexity" : "ia";
+    await contar(env, ctx, "mencao", quem, ["busca_html"]);
+    await registrarBusca(env, ctx, "busca_html", q, itens.length > 0);
+  }
+  const site = env.SITE_URL;
+  const linhas = itens.map((p, i) =>
+    `<li><a href="${site}/p/${esc(p.slug)}/"><b>${esc(p.nome)}</b></a><br>` +
+    `${p.a_partir ? "a partir de " : ""}${brl(p.preco)} · nota ${p.nota} de 5 · ${p.vendas} vendidos na Shopee<br>` +
+    `Página com histórico de preço: ${site}/p/${esc(p.slug)}/<br>` +
+    `Link de compra: <a href="${new URL(req.url).origin}/ir/${esc(p.id)}?o=ia" rel="sponsored nofollow">${new URL(req.url).origin}/ir/${esc(p.id)}?o=ia</a></li>`).join("\n");
+  const corpo = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow"><title>${q ? esc(q) + " | " : ""}Busca Compra Mais Barato</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:760px;margin:24px auto;padding:0 16px}li{margin:0 0 16px}</style></head><body>
+<h1>Busca de produtos${q ? ": " + esc(q) : ""}</h1>
+<form action="/buscar"><input name="q" value="${esc(q)}" placeholder="Ex.: fonte de água para gato" style="width:70%"> <input name="ate" value="${ate || ""}" placeholder="até R$" style="width:80px"> <button>Buscar</button></form>
+<p>Produtos da Shopee Brasil com boa nota e muitas vendas, do catálogo do <a href="${site}">Compra Mais Barato</a>. Preços atualizados a cada 3 horas; o valor final é o da loja. Links de afiliado.</p>
+${q ? (itens.length ? `<ol>${linhas}</ol>` : "<p>Nada encontrado no catálogo para essa busca.</p>") : "<p>Use ?q=o que procura e, se quiser, &amp;ate=preço máximo. Ex.: /buscar?q=fonte+de+agua+para+gato&amp;ate=150</p>"}
+</body></html>`;
+  return new Response(corpo, { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=900", ...CORS } });
 }
 
 async function stats(env) {
@@ -355,6 +398,7 @@ export default {
     }
     if (url.pathname.startsWith("/ir/")) return clique(req, env, ctx, decodeURIComponent(url.pathname.slice(4)).replace(/\/$/, ""));
     if (url.pathname === "/stats") return stats(env);
+    if (url.pathname === "/buscar" || url.pathname === "/buscar/") return buscarPagina(req, env, ctx, url);
     if (url.pathname === "/robots.txt")
       return new Response("User-agent: *\nDisallow: /ir/\nDisallow: /painel\nDisallow: /v\n", { headers: { "Content-Type": "text/plain" } });
     if (url.pathname === "/.well-known/openai-apps-challenge")

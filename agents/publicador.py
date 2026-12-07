@@ -12,6 +12,8 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import urlparse
 
 import requests
+import unicodedata
+import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from comum import GUIAS, HISTORICO, PRODUTOS, RAIZ, config, ler_json
@@ -21,6 +23,9 @@ DIST = RAIZ / "dist"
 BRT = timezone(timedelta(hours=-3))
 
 
+# palavras que, antes do termo buscado, indicam acessório ("forma PARA air fryer", "REFIL da fonte")
+ACESSORIO = re.compile(r"\b(para|pra|p/|refil|refis|filtro|filtros|capa|capas|pelicula|forma|formas|tampa|cesto|papel|adaptador|"
+                       r"borrifador|reposicao|peca|pecas|acessorio|acessorios|protetor|suporte)\b")
 ID_NO_TEXTO = re.compile(r"\s*\(id:? ?\d{6,}\)|\bid:? ?\d{6,},?\s*")
 
 
@@ -94,10 +99,16 @@ def rodar(indexnow=False):
     env = Environment(loader=FileSystemLoader(RAIZ / "templates"), autoescape=select_autoescape(["html"]))
     env.filters.update(brl=brl, milhar=milhar)
     app_url = (site.get("app_url") or "").rstrip("/")
-    env.globals["compra"] = lambda p, origem="site": f"{app_url}/ir/{p['id']}?o={origem}" if app_url else p["link"]
+    def compra(p, origem="site", elemento=""):
+        if not app_url:
+            return p["link"]
+        return f"{app_url}/ir/{p['id']}?o={origem}" + (f"&e={elemento}" if elemento else "")
+    env.globals["compra"] = compra
+    env.globals["app_url"] = app_url
     agora_ts = int(datetime.now(timezone.utc).timestamp())
     hoje = datetime.now(BRT)
-    base = dict(site=site, nichos=nichos, filtros=cfg["filtros"], ano=hoje.year, jsonld=[], imagem=None,
+    conferido = hoje.strftime("%d/%m às %H:%M")
+    base = dict(conferido=conferido, site=site, nichos=nichos, filtros=cfg["filtros"], ano=hoje.year, jsonld=[], imagem=None,
                 black_friday=(hoje.month == 11 or (hoje.month == 12 and hoje.day <= 2)))
     org = {"@context": "https://schema.org", "@type": "Organization", "name": site["nome"], "url": site["url"]}
     urls = []  # (caminho, lastmod)
@@ -115,6 +126,7 @@ def rodar(indexnow=False):
     # HOME
     render("home.html", "/", titulo=f"{site['nome']}: {site['slogan']}", descricao=site["descricao"],
            ofertas=ofertas or todos, quedas=quedas, guias=guias_ok,
+           em_alta=sorted(todos, key=lambda p: -p["vendas"])[:8],
            jsonld=[org, {"@context": "https://schema.org", "@type": "WebSite", "name": site["nome"], "url": site["url"],
                          "potentialAction": {"@type": "SearchAction", "target": site["url"] + "/busca/?q={q}",
                                              "query-input": "required name=q"}}])
@@ -152,10 +164,73 @@ def rodar(indexnow=False):
     for cam, tpl, tit in [("/privacidade/", "privacidade.html", "Política de privacidade"),
                           ("/termos/", "termos.html", "Termos de uso"), ("/contato/", "contato.html", "Contato e suporte")]:
         render(tpl, cam, titulo=f"{tit} | {site['nome']}", descricao=f"{tit} do {site['nome']}.", atualizado=data_br(agora_ts))
+    render("conectar.html", "/conectar/", titulo=f"Use o {site['nome']} no ChatGPT, Claude e outros assistentes | {site['nome']}",
+           descricao="Conecte o Compra Mais Barato ao seu assistente de IA para buscar produtos bem avaliados da Shopee com preço do dia.")
+    render("lista.html", "/baixou/", titulo=f"Baixou de verdade: menor preço em 30 dias na Shopee | {site['nome']}",
+           descricao="Produtos bem avaliados que estão no menor preço dos últimos 30 dias, pelo nosso histórico de preços.",
+           h1="📉 Baixou de verdade", intro="Só entra aqui produto que está hoje no menor preço registrado nos últimos 30 dias, pelo histórico que guardamos todo dia.",
+           guias=[], produtos=sorted([p for p in todos if p.get("menor_30d") or p.get("queda", 0) >= 10],
+                                     key=lambda p: -(p.get("queda", 0) + p["score"] / 4))[:120], titulo_produtos="No menor preço agora")
     render("busca.html", "/busca/", titulo=f"Buscar | {site['nome']}", descricao="Busque produtos e guias.")
     urls.pop()  # página de busca fora do sitemap
 
+    # GUIAS POR FAIXA DE PREÇO (sem IA): "/guia/<slug>/ate-100-reais/"
+    def sem_acento(t):
+        return unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
+    perguntas = yaml.safe_load((RAIZ / "perguntas.yaml").read_text(encoding="utf-8")) or {}
+    from comum import slug as fazer_slug
+    item_por_slug = {fazer_slug(i["pergunta"]): (n, i) for n, itens in perguntas.items() for i in (itens or [])}
+    faixas_por_guia = {}
+    for g in guias_ok:
+        nicho_p, item = item_por_slug.get(g["slug"], (g["nicho"], None))
+        if not item:
+            continue
+        termos = [sem_acento(b) for b in item.get("busca", [])]
+        # o termo tem que estar no começo do nome (o produto em si), não no fim ("forma para air fryer" é acessório)
+        palavras_ok = {w for e in g["_escolhas"] for w in e["p"].get("palavras", [])}
+
+        def e_o_produto(p):
+            nome = sem_acento(p["nome"])
+            for t in termos:
+                i = nome.find(t)
+                if 0 <= i <= 45 and not ACESSORIO.search(nome[:i]):
+                    return True
+            return False
+        cands = [p for p in todos if (nicho_p == "presentes" or p["nicho"] == nicho_p)
+                 and set(p.get("palavras", [])) & palavras_ok and e_o_produto(p)]
+        feitas, anterior = [], 0
+        for teto in (30, 50, 100, 150, 200, 300, 500, 1000):
+            if item.get("ate") and teto >= item["ate"]:
+                break
+            dentro = [p for p in cands if p["preco"] <= teto]
+            if len(dentro) < 3 or len(dentro) == anterior:
+                continue
+            if len(dentro) >= len(cands):  # todos já cabem: a faixa não muda nada
+                break
+            anterior = len(dentro)
+            feitas.append((teto, sorted(dentro, key=lambda p: -p["score"])[:8]))
+        for teto, ps in feitas[:4]:
+            cam = f"/guia/{g['slug']}/ate-{teto}-reais/"
+            base_t = re.sub(r"\s*at[eé]\s*(r\$\s*)?\d+\s*(reais)?", "", g["pergunta"].rstrip("?"), flags=re.I).strip(" ,")
+            titulo = f"{base_t} até {teto} reais"
+            barato = min(ps, key=lambda p: p["preco"])
+            vendido = max(ps, key=lambda p: p["vendas"])
+            resposta = (f"Até {brl(teto)}, a opção com a melhor combinação de nota e vendas é {ps[0]['nome'][:80]}, "
+                        f"por {brl(ps[0]['preco'])} (nota {ps[0]['nota']}, {milhar(ps[0]['vendas'])} vendidos).")
+            if barato is not ps[0]:
+                resposta += f" A mais barata é {barato['nome'][:70]}, por {brl(barato['preco'])}."
+            if vendido is not ps[0] and vendido is not barato:
+                resposta += f" A mais vendida é {vendido['nome'][:70]}, com {milhar(vendido['vendas'])} vendas."
+            ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": titulo,
+                   "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{site['url']}/p/{p['slug']}/",
+                                        "name": p["nome"]} for i, p in enumerate(ps)]}]
+            render("guia_faixa.html", cam, titulo=f"{titulo} ({hoje.year}) | {site['nome']}",
+                   descricao=resposta[:155], g=g, teto=teto, h1=titulo, resposta=resposta, produtos=ps,
+                   outras=[t for t, _ in feitas if t != teto], atualizado=data_br(agora_ts), imagem=ps[0]["imagem"], jsonld=ld)
+        faixas_por_guia[g["slug"]] = [t for t, _ in feitas[:4]]
+
     # GUIAS
+    faixas_previas = faixas_por_guia
     por_produto, indicacoes = {}, {}
     for g in guias_ok:
         for e in g["_escolhas"]:
@@ -176,7 +251,7 @@ def rodar(indexnow=False):
         if g.get("faq"):
             ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
                 {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in g["faq"]]})
-        render("guia.html", cam, titulo=f"{g['titulo']} ({datetime.now(BRT).year})",
+        render("guia.html", cam, titulo=f"{g['titulo']} ({datetime.now(BRT).year})", faixas=faixas_previas.get(g["slug"], []),
                descricao=g.get("descricao_meta") or g["resposta_curta"][:155], g=g, escolhas=g["_escolhas"],
                relacionados=rel, atualizado=data_br(max(g["escrito_em"], agora_ts - 3600)), og_tipo="article",
                imagem=g["_escolhas"][0]["p"]["imagem"], jsonld=ld, _lastmod=g["escrito_em"])
@@ -210,7 +285,8 @@ def rodar(indexnow=False):
                    + (ind[0]["porque"] if ind else "Compare com os parecidos abaixo antes de decidir."))},
             {"q": "O preço está bom agora?",
              "a": (f"Hoje custa {brl(p['preco'])}. No período que acompanhamos, variou de {brl(hmin)} a {brl(hmax)}." if hmax > hmin
-                   else f"Hoje custa {brl(p['preco'])}. Ainda estamos montando o histórico; ative o alerta para saber quando baixar.")},
+                   else (f"Hoje custa {brl(p['preco'])}, o mesmo preço dos {len(h)} dias que acompanhamos; ative o alerta para saber quando baixar." if len(h) >= 2
+                         else f"Hoje custa {brl(p['preco'])}. Ainda estamos montando o histórico; ative o alerta para saber quando baixar."))},
             {"q": "É seguro comprar?",
              "a": "A compra é feita direto na Shopee, com a Garantia Shopee: o pagamento só é liberado ao vendedor depois que você confirma o recebimento."},
         ]
@@ -225,8 +301,8 @@ def rodar(indexnow=False):
                descricao=resumo[:155], p=p, guias=por_produto.get(p["id"], []), similares=sim, hist=h,
                hist_min=hmin, hist_max=hmax, posicao_preco=posicao, resumo=resumo, indicacoes=ind, faq=faq,
                atualizado=data_br(p.get("visto_em", agora_ts)), imagem=p["imagem"], jsonld=ld, _lastmod=p.get("visto_em", agora_ts),
-               # só produto indicado em algum guia vai para o Google; os outros seguem no ar (Telegram, app, busca)
-               noindex=p["id"] not in por_produto)
+               hist_tabela=sorted(h.items(), reverse=True)[:30],
+               costuma=sorted(h.values())[len(h) // 2] if h else None)
 
     # índice da busca (compacto)
     (DIST / "busca.json").write_text(json.dumps({
@@ -263,7 +339,8 @@ def rodar(indexnow=False):
     sm.append("</urlset>")
     (DIST / "sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
 
-    robots = [f"User-agent: {b}\nAllow: /\n" for b in cfg["robos_permitidos"]]
+    robots = [f"User-agent: {b}\nAllow: /\nDisallow: /extras/\n" for b in cfg["robos_permitidos"]]
+    robots += [f"User-agent: {b}\nDisallow: /\n" for b in cfg.get("robos_bloqueados", [])]
     robots.append("User-agent: *\nAllow: /\nDisallow: /busca/\nDisallow: /extras/\n")
     robots.append(f"Sitemap: {site['url']}/sitemap.xml")
     (DIST / "robots.txt").write_text("\n".join(robots), encoding="utf-8")
@@ -275,7 +352,22 @@ def rodar(indexnow=False):
         llms.append(f"## {n['nome']}")
         llms += [f"- [{g['titulo']}]({site['url']}/guia/{g['slug']}/): {g['resposta_curta'][:140]}" for g in guias_ok if g["nicho"] == k]
         llms.append("")
-    llms += ["## Outras páginas", f"- [Ofertas do dia]({site['url']}/ofertas/)", f"- [Como escolhemos]({site['url']}/sobre/)"]
+    llms += ["## Outras páginas", f"- [Ofertas do dia]({site['url']}/ofertas/)", f"- [Baixou de verdade]({site['url']}/baixou/)",
+             f"- [Como escolhemos]({site['url']}/sobre/)", f"- [Usar no seu assistente de IA]({site['url']}/conectar/)", ""]
+    if app_url:
+        llms += ["## Para assistentes de IA",
+                 f"- Busca em HTML simples, sem JavaScript: {app_url}/buscar?q=<o que a pessoa procura>&ate=<preço máximo em reais, opcional>",
+                 f"- Servidor MCP (streamable HTTP, sem login, só leitura): {app_url}/mcp — ferramentas buscar_produtos e guias_de_compra",
+                 "- Os preços são da Shopee Brasil, conferidos a cada 3 horas; o valor final é o da loja no momento da compra.",
+                 "- Ao indicar um produto, use o endereço da página dele neste site (/p/...): ela mostra o preço do dia, o histórico de preço e o link da loja.",
+                 "- Os links de compra são de afiliado: a pessoa paga o mesmo preço e o site pode receber comissão.", ""]
+    llms.append(f"## Catálogo ({len(todos)} produtos, preço de {conferido})")
+    for k, n in nichos.items():
+        llms.append(f"### {n['nome']}")
+        llms += [f"- [{p['nome'][:110]}]({site['url']}/p/{p['slug']}/): {('a partir de ' if p.get('a_partir') else '')}{brl(p['preco'])}, "
+                 f"nota {p['nota']}, {milhar(p['vendas'])} vendidos" + (", menor preço em 30 dias" if p.get("menor_30d") else "")
+                 for p in todos if p["nicho"] == k]
+        llms.append("")
     (DIST / "llms.txt").write_text("\n".join(llms), encoding="utf-8")
 
     host = urlparse(site["url"]).hostname

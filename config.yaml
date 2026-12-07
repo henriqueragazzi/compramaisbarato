@@ -5,7 +5,7 @@ site:
   nome: "Compra Mais Barato"
   url: "https://www.compramaisbarato.com.br"   # sem barra no fim
   slogan: "Diga o que você precisa e a gente acha o melhor preço"
-  descricao: "Guias de compra e ofertas da Shopee para casa, pet, carro e presentes, com preço atualizado várias vezes ao dia."
+  descricao: "Guias de compra e ofertas da Shopee para casa, pet, carro, presentes, beleza, tecnologia, esporte e bebê, com preço atualizado várias vezes ao dia."
   telegram: "https://t.me/comprarmaisbarato"   # link do CANAL de ofertas
   telegram_bot: "CompraMaisBaratoBot"      # usuário do BOT de alertas, sem @, ex: CompraMaisBaratoBot
   whatsapp: ""          # link do canal (opcional)
@@ -18,11 +18,12 @@ filtros:
   nota_minima: 4.6
   vendas_minimas: 100
   comissao_minima: 0.03     # 3%
-  max_produtos_por_nicho: 400
+  max_produtos_por_nicho: 1200
   por_nicho:            # regras próprias de um nicho (sobrepõem as de cima)
     pet: { vendas_minimas: 50, nota_minima: 4.5 }
     moveis: { vendas_minimas: 20, nota_minima: 4.5 }   # itens caros vendem menos unidades, mas pagam mais comissão
     natal: { vendas_minimas: 50, nota_minima: 4.5 }
+    bebe: { vendas_minimas: 50, nota_minima: 4.6 }
 
 # Nichos e palavras-chave que o Caçador pesquisa na API da Shopee
 nichos:
@@ -49,6 +50,16 @@ nichos:
       - utensílios de silicone cozinha
       - taça de vidro diamond
       - espelho orgânico
+      - mesa posta
+      - jogo de toalha de banho
+      - varal de chão
+      - lixeira inox pedal
+      - fita led quarto
+      - tábua de passar roupa
+      - kit pincel limpeza
+      - organizador de sapatos
+      - garrafa de água 2 litros
+      - escorredor de louça
   pet:
     nome: "Pet"
     emoji: "🐾"
@@ -75,6 +86,11 @@ nichos:
       - escada pet
       - porta coleira guia
       - tapete lambedor
+      - coleira peitoral gato
+      - cama suspensa cachorro
+      - brinquedo mordedor resistente
+      - bolsa pet transporte
+      - fonte para pássaros
   carro:
     nome: "Carro e moto"
     curto: "Carro"
@@ -93,6 +109,13 @@ nichos:
       - capacete moto
       - multimídia carplay
       - adaptador carplay sem fio
+      - aromatizador carro
+      - película insulfilm
+      - tapete automotivo
+      - sensor de estacionamento
+      - calibrador digital pneu
+      - bauleto moto
+      - capa de chuva moto
   presentes:
     nome: "Presentes"
     emoji: "🎁"
@@ -114,6 +137,12 @@ nichos:
       - pulseira smartwatch
       - microfone karaokê bluetooth
       - rádio portátil
+      - kit vinho presente
+      - cesta de café da manhã
+      - porta retrato digital
+      - mini projetor
+      - fone de ouvido infantil
+      - chinelo personalizado
 
   beleza:
     nome: "Beleza e perfumaria"
@@ -132,6 +161,13 @@ nichos:
       - kit maquiagem
       - esponja de maquiagem
       - necessaire
+      - sérum vitamina c
+      - protetor solar facial
+      - kit pincel maquiagem
+      - secador de cabelo
+      - esmalte em gel kit
+      - perfume feminino importado
+      - perfume masculino
 
   moveis:
     nome: "Móveis e eletrodomésticos"
@@ -156,6 +192,16 @@ nichos:
       - micro-ondas
       - colchão casal
       - quadros decorativos
+      - mesa de jantar
+      - cadeira gamer
+      - sapateira
+      - painel para tv
+      - fritadeira elétrica
+      - panela elétrica de arroz
+      - batedeira planetária
+      - ventilador de teto
+      - geladeira portátil
+      - colchão solteiro
   natal:
     nome: "Natal e decoração"
     curto: "Natal"
@@ -171,6 +217,61 @@ nichos:
       - toalha de mesa natal
       - papai noel decorativo
       - luz de fada led
+  tecnologia:
+    nome: "Tecnologia e celular"
+    curto: "Tecnologia"
+    emoji: "📱"
+    palavras:
+      - fone bluetooth tws
+      - carregador turbo
+      - capinha celular
+      - película celular
+      - suporte notebook
+      - mouse sem fio
+      - teclado sem fio
+      - hub usb c
+      - webcam full hd
+      - roteador wifi
+      - repetidor wifi
+      - smart tv box
+      - lâmpada inteligente wifi
+      - câmera de segurança wifi
+      - ssd
+      - pen drive
+      - tablet
+      - console retrô
+  esporte:
+    nome: "Esporte e lazer"
+    curto: "Esporte"
+    emoji: "🏋️"
+    palavras:
+      - garrafa academia
+      - halteres
+      - elástico extensor
+      - tapete de yoga
+      - corda de pular
+      - luva academia
+      - mochila de trilha
+      - barraca camping
+      - cadeira de praia
+      - bicicleta acessórios
+      - roupa de academia feminina
+      - tênis de corrida
+  bebe:
+    nome: "Bebê e criança"
+    curto: "Bebê"
+    emoji: "🧸"
+    palavras:
+      - brinquedo educativo
+      - tapete de atividades bebê
+      - babador silicone
+      - mordedor bebê
+      - kit banho bebê
+      - mochila escolar infantil
+      - lancheira infantil
+      - blocos de montar
+      - fantasia infantil
+      - luminária infantil
 # Robôs de IA e buscadores que PODEM ler o site (é isso que faz o ChatGPT citar você)
 robos_permitidos:
   - OAI-SearchBot
@@ -182,3 +283,16 @@ robos_permitidos:
   - Google-Extended
   - Googlebot
   - Bingbot
+  - Claude-User
+  - Perplexity-User
+  - Applebot
+  - Applebot-Extended
+  - Meta-ExternalAgent
+  - DuckAssistBot
+
+# Robôs de ferramentas de SEO (servem para concorrentes copiarem o site): bloqueados
+robos_bloqueados:
+  - SemrushBot
+  - AhrefsBot
+  - DotBot
+  - MJ12bot
