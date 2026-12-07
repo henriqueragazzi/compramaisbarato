@@ -1,0 +1,64 @@
+{
+ "titulo": "Carregador turbo para celular em 2026: qual comprar",
+ "resposta_curta": "Para a maioria das pessoas, o carregador turbo de 20W com cabo Lightning (R$ 18,49, nota 4.8 e mais de 11 mil vendas) é a escolha mais segura e barata, sobretudo para iPhone. Quem quer carregar dois aparelhos em casa pode olhar a fonte de 50W com duas saídas, por R$ 28,90. Para usar fora de casa, o power bank de 10000 ou 20000 mAh sai por R$ 55,99.",
+ "intro": "Carregador turbo é o nome dado aos modelos que entregam mais potência para carregar mais rápido. Antes de comprar, confira o tipo de conector do seu celular (USB-C ou Lightning) e se você precisa de carregador de tomada, de carro ou portátil. Os itens abaixo cobrem esses cenários com faixas de preço diferentes.",
+ "escolhas": [
+  {
+   "id": "22397182247",
+   "rotulo": "Melhor custo-benefício para iPhone",
+   "porque": "Tem a maior quantidade de vendas da lista (11.509), nota 4.8 e preço de R$ 18,49. Acompanha cabo Lightning e tem saída Tipo-C de 20W.",
+   "ideal_para": "Quem tem iPhone com entrada Lightning e quer um carregador turbo barato para casa."
+  },
+  {
+   "id": "58258491270",
+   "rotulo": "Duas saídas para casa",
+   "porque": "Fonte de 50W com entradas USB e USB-C, com cabo Lightning incluído, nota 4.9 e R$ 28,90. Permite carregar dois aparelhos ao mesmo tempo.",
+   "ideal_para": "Casas em que duas pessoas ou dois aparelhos precisam carregar na mesma tomada."
+  },
+  {
+   "id": "58209770732",
+   "rotulo": "Opção USB-C de marca conhecida",
+   "porque": "Carregador Motorola de 68W com saída USB-C e cabo original incluso, nota 4.8 e R$ 27,90.",
+   "ideal_para": "Quem tem celular com USB-C e prefere uma marca reconhecida de carregador."
+  },
+  {
+   "id": "20097921215",
+   "rotulo": "Para usar fora de casa",
+   "porque": "Power bank de 10000 ou 20000 mAh com tela LED e saída tipo C, nota 4.9 e 1.228 vendas, por R$ 55,99.",
+   "ideal_para": "Quem passa o dia longe de tomadas, como em viagens ou no trabalho externo."
+  },
+  {
+   "id": "58252016104",
+   "rotulo": "Para o carro",
+   "porque": "Carregador veicular de 87,5W com saídas USB-C e USB-A, nota 4.9 e R$ 38,39.",
+   "ideal_para": "Quem quer carregar o celular no carro e também outro aparelho ao mesmo tempo."
+  }
+ ],
+ "como_escolher": [
+  "Confira o conector do celular: USB-C ou Lightning. Se precisar de cabo diferente, veja se o pacote já inclui o cabo.",
+  "Compare a potência em watts (W). Mais watts costumam significar carga mais rápida, desde que o celular aceite essa potência.",
+  "Veja se a saída é USB-C com suporte a carga rápida (PD), já que o carregador só acelera se o celular for compatível.",
+  "Escolha pelo uso: tomada para casa, carro para o veículo ou power bank para ficar longe de tomadas.",
+  "Prefira produtos com nota alta e muitas vendas, e confira a descrição do vendedor antes de comprar."
+ ],
+ "faq": [
+  {
+   "q": "Carregador turbo estraga a bateria do celular?",
+   "a": "Em geral, não. O celular negocia a potência com o carregador e reduz a carga conforme necessário. Ainda assim, evite deixar o aparelho em locais muito quentes enquanto carrega."
+  },
+  {
+   "q": "Posso usar um carregador de 50W em celular que aceita só 20W?",
+   "a": "Sim. O celular recebe apenas a potência que ele suporta, então o carregador de maior potência não causa dano, mas também não acelera a carga além do limite do aparelho."
+  },
+  {
+   "q": "Power bank de 20000 mAh carrega o celular quantas vezes?",
+   "a": "Depende da capacidade da bateria do seu celular e de perdas na conversão de energia. Como referência, um power bank de 20000 mAh costuma carregar um celular comum mais de uma vez, mas não o dobro da capacidade informada."
+  }
+ ],
+ "descricao_meta": "Qual carregador turbo comprar para celular em 2026? Veja opções de R$ 18,49 a R$ 55,99 para casa, carro e viagens, com dicas de escolha.",
+ "slug": "qual-carregador-turbo-comprar-para-celular",
+ "pergunta": "Qual carregador turbo comprar para celular?",
+ "nicho": "tecnologia",
+ "escrito_em": 1796682557,
+ "criado_em": 1796682557
+}
