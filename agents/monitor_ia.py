@@ -112,6 +112,9 @@ def rodar(maximo=40):
         fontes["chatgpt"] = perguntar_openai
     if os.environ.get("PERPLEXITY_API_KEY"):
         fontes["perplexity"] = perguntar_pplx
+    faltando = [n for n, k in (("chatgpt", "OPENAI_API_KEY"), ("perplexity", "PERPLEXITY_API_KEY")) if not os.environ.get(k)]
+    for n in faltando:
+        print(f"::warning::{n} não medido: o segredo {'OPENAI_API_KEY' if n == 'chatgpt' else 'PERPLEXITY_API_KEY'} chegou vazio")
     if not fontes:
         raise SystemExit("Defina OPENAI_API_KEY e/ou PERPLEXITY_API_KEY")
 
@@ -163,6 +166,8 @@ def rodar(maximo=40):
             continue
         rel.append(f"- **{nome}**: nós citados em {citado[nome]} de {v} respostas válidas ({citado[nome] * 100 // v}%) · "
                    f"{CONCORRENTE} em {lupinha[nome]} ({lupinha[nome] * 100 // v}%)" + (f" · {erros[nome]} com erro" if erros[nome] else ""))
+    for n in faltando:
+        rel.append(f"- **{n}**: não medido (segredo {'OPENAI_API_KEY' if n == 'chatgpt' else 'PERPLEXITY_API_KEY'} vazio no GitHub)")
     for nome in fontes:
         so_eles = [l["pergunta"] for l in resultado if l.get(nome, {}).get("lupinha") and not l.get(nome, {}).get("citado")]
         rel += ["", f"## {nome}: perguntas em que o {CONCORRENTE} aparece e nós não ({len(so_eles)})"]
