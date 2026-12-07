@@ -8,6 +8,7 @@ import json
 import os
 import re
 import shutil
+import time
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urlparse
 
@@ -72,6 +73,28 @@ def escrever(caminho_url, html):
     destino = DIST / caminho_url.strip("/") / "index.html" if caminho_url != "/" else DIST / "index.html"
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(html, encoding="utf-8")
+
+
+URLS_POR_SITEMAP = 50000  # limite do protocolo sitemaps.org
+
+
+def escrever_sitemaps(dist, base_url, urls, por_arquivo=URLS_POR_SITEMAP):
+    """sitemap.xml vira um índice que aponta para sitemap-1.xml, sitemap-2.xml... (até 50 mil URLs cada)."""
+    for velho in dist.glob("sitemap-*.xml"):
+        velho.unlink()
+    dia = lambda ts: datetime.fromtimestamp(ts, timezone.utc).strftime("%Y-%m-%d")
+    partes = [urls[i:i + por_arquivo] for i in range(0, len(urls), por_arquivo)] or [[]]
+    indice = ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for n, parte in enumerate(partes, 1):
+        sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+        sm += [f"<url><loc>{base_url}{cam}</loc><lastmod>{dia(ts)}</lastmod></url>" for cam, ts in parte]
+        sm.append("</urlset>")
+        (dist / f"sitemap-{n}.xml").write_text("\n".join(sm), encoding="utf-8")
+        ultimo = max((ts for _, ts in parte), default=time.time())
+        indice.append(f"<sitemap><loc>{base_url}/sitemap-{n}.xml</loc><lastmod>{dia(ultimo)}</lastmod></sitemap>")
+    indice.append("</sitemapindex>")
+    (dist / "sitemap.xml").write_text("\n".join(indice), encoding="utf-8")
+    return len(partes)
 
 
 def rodar(indexnow=False):
@@ -375,11 +398,7 @@ def rodar(indexnow=False):
     extras(DIST / "extras", site, nichos, guias_ok, todos, env.globals["compra"], agora_ts)
 
     # sitemap, robots, llms.txt
-    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for cam, ts in urls:
-        sm.append(f"<url><loc>{site['url']}{cam}</loc><lastmod>{datetime.fromtimestamp(ts, timezone.utc).strftime('%Y-%m-%d')}</lastmod></url>")
-    sm.append("</urlset>")
-    (DIST / "sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
+    escrever_sitemaps(DIST, site["url"], urls)
 
     robots = [f"User-agent: {b}\nAllow: /\nDisallow: /extras/\n" for b in cfg["robos_permitidos"]]
     robots += [f"User-agent: {b}\nDisallow: /\n" for b in cfg.get("robos_bloqueados", [])]

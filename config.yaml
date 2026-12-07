@@ -18,12 +18,22 @@ filtros:
   nota_minima: 4.6
   vendas_minimas: 100
   comissao_minima: 0.03     # 3%
-  max_produtos_por_nicho: 1200
+  max_produtos_por_nicho: 2500
   por_nicho:            # regras próprias de um nicho (sobrepõem as de cima)
     pet: { vendas_minimas: 50, nota_minima: 4.5 }
     moveis: { vendas_minimas: 20, nota_minima: 4.5 }   # itens caros vendem menos unidades, mas pagam mais comissão
     natal: { vendas_minimas: 50, nota_minima: 4.5 }
     bebe: { vendas_minimas: 50, nota_minima: 4.6 }
+
+# Caçador: busca por palavra e por categoria da Shopee (productCatId), com teto de tempo e de chamadas
+cacador:
+  paginas_por_palavra: 2
+  workers: 3                 # chamadas em paralelo (cada uma leva ~4 s)
+  minutos: 22                # orçamento da coleta; a rodada inteira do robô deve ficar abaixo de ~40 min
+  max_chamadas: 900          # por rodada (a cada 3h)
+  categorias_por_nicho: 8    # categorias-folha mais comuns nos produtos de cada nicho
+  paginas_por_categoria: 3   # por rodada; gira pelas páginas 1 a 15 (cobertura completa a cada 5 rodadas)
+  paginas_max_categoria: 15
 
 # Nichos e palavras-chave que o Caçador pesquisa na API da Shopee
 nichos:

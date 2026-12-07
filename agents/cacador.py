@@ -1,19 +1,26 @@
 """AGENTE 1 — Caçador de ofertas (sem IA, custo zero de tokens).
 
-Pesquisa cada palavra-chave dos nichos na API da Shopee, filtra por qualidade,
+Pesquisa cada palavra-chave dos nichos na API da Shopee e, depois, as categorias da Shopee
+mais comuns em cada nicho (productCatId), girando as páginas a cada rodada. Filtra por qualidade,
 guarda o histórico de preço e marca "menor preço em 30 dias".
 
 Uso:  python agents/cacador.py            (todos os nichos)
       python agents/cacador.py --nicho pet
 """
 import argparse
+import concurrent.futures as cf
+import os
+import threading
 import time
+import unicodedata
+from collections import Counter
 from datetime import datetime, timezone
 
-from comum import HISTORICO, PRODUTOS, agora, config, ler_json, pontuacao, salvar_json, slug
+from comum import DADOS, HISTORICO, PRODUTOS, agora, config, ler_json, pontuacao, salvar_json, slug
 from shopee import Shopee, ShopeeAPIError
 
 DIAS_PARA_EXPIRAR = 7
+ESTADO = DADOS / "cacador_estado.json"
 DESCONTO_MAXIMO = 70
 
 
@@ -48,7 +55,8 @@ def normalizar(n, nicho, palavra):
         "link_produto": n.get("productLink", ""),
         "link": n.get("offerLink") or "",
         "nicho": nicho,
-        "palavras": [palavra],
+        "palavras": [palavra] if palavra else [],
+        "cats": [int(c) for c in (n.get("productCatIds") or [])],
     }
 
 
@@ -63,49 +71,127 @@ def passa_filtro(p, f):
     )
 
 
+def sem_acento(t):
+    return unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
+
+
+class Orcamento:
+    """Limita tempo e número de chamadas da rodada (a rodada inteira do robô deve ficar abaixo de ~40 min)."""
+
+    def __init__(self, minutos, max_chamadas):
+        self.fim = time.time() + minutos * 60
+        self.max = max_chamadas
+        self.chamadas = self.erros = self.puladas = 0
+        self.trava = threading.Lock()
+
+    def pode(self):
+        with self.trava:
+            if time.time() > self.fim or self.chamadas >= self.max:
+                self.puladas += 1
+                return False
+            self.chamadas += 1
+            return True
+
+
+def coletar(api, tarefas, orc, workers):
+    """Executa as buscas em paralelo. tarefa = (tipo, nicho, alvo, pagina). Devolve [(tarefa, nodes)]."""
+    def uma(t):
+        if not orc.pode():
+            return t, None
+        tipo, _, alvo, pagina = t
+        try:
+            if tipo == "palavra":
+                nodes, _ = api.buscar_produtos(alvo, ordem=2, pagina=pagina, limite=50)
+            else:
+                nodes, _ = api.buscar_categoria(alvo, ordem=2, pagina=pagina, limite=50)
+            return t, nodes
+        except ShopeeAPIError as e:
+            with orc.trava:
+                orc.erros += 1
+            print(f"  ! erro em {tipo} '{alvo}' p{pagina}: {str(e)[:160]}")
+            return t, None
+    with cf.ThreadPoolExecutor(max_workers=workers) as ex:
+        return list(ex.map(uma, tarefas))
+
+
+def categorias_dos_nichos(produtos, nichos, por_nicho, minimo=3):
+    """Categorias-folha da Shopee mais comuns nos produtos de cada nicho (cada categoria fica com um nicho só)."""
+    contagem = {}
+    for p in produtos.values():
+        cats = p.get("cats") or []
+        if cats and p["nicho"] in nichos:
+            contagem.setdefault(cats[-1], Counter())[p["nicho"]] += 1
+    dono = {}
+    for cat, c in contagem.items():
+        nicho, n = c.most_common(1)[0]
+        if n >= minimo:
+            dono.setdefault(nicho, []).append((n, cat))
+    return {k: [cat for _, cat in sorted(v, reverse=True)[:por_nicho]] for k, v in dono.items()}
+
+
 def rodar(somente_nicho=None):
+    inicio = time.time()
     cfg = config()
     f = cfg["filtros"]
+    cc = {"paginas_por_palavra": 2, "workers": 3, "minutos": 22, "max_chamadas": 900,
+          "categorias_por_nicho": 8, "paginas_por_categoria": 3, "paginas_max_categoria": 15, **cfg.get("cacador", {})}
     api = Shopee()
     produtos = ler_json(PRODUTOS, {})
     historico = ler_json(HISTORICO, {})
+    estado = ler_json(ESTADO, {"rodada": 0})
     hoje = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     t = agora()
     novos = atualizados = 0
+    nichos = {k: v for k, v in cfg["nichos"].items() if not somente_nicho or k == somente_nicho}
+    orc = Orcamento(cc["minutos"], cc["max_chamadas"])
+    palavras_norm = {k: [(w, sem_acento(w)) for w in n["palavras"]] for k, n in nichos.items()}
 
-    for chave, nicho in cfg["nichos"].items():
-        if somente_nicho and chave != somente_nicho:
-            continue
-        for palavra in nicho["palavras"]:
-            for pagina in (1, 2):
-                try:
-                    nodes, tem_mais = api.buscar_produtos(palavra, ordem=2, pagina=pagina, limite=50)
-                except ShopeeAPIError as e:
-                    print(f"  ! erro em '{palavra}': {e}")
-                    break
-                for n in nodes:
-                    p = normalizar(n, chave, palavra)
-                    if not passa_filtro(p, f):
-                        continue
-                    antigo = produtos.get(p["id"])
-                    if antigo:
-                        p["palavras"] = sorted(set(antigo.get("palavras", [])) | set(p["palavras"]))
-                        p["primeira_vez"] = antigo.get("primeira_vez", t)
-                        p["slug"] = antigo["slug"]
-                        atualizados += 1
-                    else:
-                        p["primeira_vez"] = t
-                        p["slug"] = f"{slug(p['nome'], 70)}-{p['id']}"
-                        novos += 1
-                    p["visto_em"] = t
-                    produtos[p["id"]] = p
-                    # histórico: menor preço do dia
-                    h = historico.setdefault(p["id"], {})
-                    h[hoje] = min(h.get(hoje, p["preco"]), p["preco"])
-                if not tem_mais:
-                    break
-                time.sleep(1)
-            print(f"  ✓ {chave}: {palavra}")
+    def guardar(n, chave, palavra):
+        nonlocal novos, atualizados
+        p = normalizar(n, chave, palavra)
+        if not palavra:  # veio da categoria: liga às palavras do nicho que aparecem no nome
+            nome = sem_acento(p["nome"])
+            p["palavras"] = [w for w, wn in palavras_norm.get(chave, []) if wn in nome]
+            p["fonte"] = "categoria"
+        if not passa_filtro(p, f):
+            return
+        antigo = produtos.get(p["id"])
+        if antigo:
+            p["palavras"] = sorted(set(antigo.get("palavras", [])) | set(p["palavras"]))
+            p["primeira_vez"] = antigo.get("primeira_vez", t)
+            p["slug"] = antigo["slug"]
+            p["nicho"] = antigo.get("nicho", p["nicho"])
+            if antigo.get("fonte") != "categoria" or palavra:
+                p.pop("fonte", None)
+            atualizados += 1
+        else:
+            p["primeira_vez"] = t
+            p["slug"] = f"{slug(p['nome'], 70)}-{p['id']}"
+            novos += 1
+        p["visto_em"] = t
+        produtos[p["id"]] = p
+        h = historico.setdefault(p["id"], {})  # histórico: menor preço do dia
+        h[hoje] = min(h.get(hoje, p["preco"]), p["preco"])
+
+    # 1) palavras-chave dos nichos
+    tarefas = [("palavra", k, w, pg) for k, n in nichos.items() for w in n["palavras"]
+               for pg in range(1, cc["paginas_por_palavra"] + 1)]
+    for (tipo, chave, alvo, _), nodes in coletar(api, tarefas, orc, cc["workers"]):
+        for n in nodes or []:
+            guardar(n, chave, alvo)
+    t_palavras = time.time() - inicio
+    print(f"  palavras: {len(tarefas)} buscas em {t_palavras / 60:.1f} min")
+
+    # 2) categorias da Shopee mais comuns em cada nicho, girando as páginas a cada rodada
+    cats = categorias_dos_nichos(produtos, nichos, cc["categorias_por_nicho"])
+    passo = cc["paginas_por_categoria"]
+    primeira = 1 + (estado["rodada"] * passo) % max(cc["paginas_max_categoria"], passo)
+    tarefas = [("categoria", k, cat, pg) for k, lista in cats.items() for cat in lista
+               for pg in range(primeira, primeira + passo)]
+    for (tipo, chave, alvo, _), nodes in coletar(api, tarefas, orc, cc["workers"]):
+        for n in nodes or []:
+            guardar(n, chave, "")
+    print(f"  categorias: {sum(len(v) for v in cats.values())} categorias, páginas {primeira}-{primeira + passo - 1}, {len(tarefas)} buscas")
 
     # expira produtos que sumiram da API (sem estoque / fora do programa)
     limite = t - DIAS_PARA_EXPIRAR * 86400
@@ -136,7 +222,19 @@ def rodar(somente_nicho=None):
 
     salvar_json(PRODUTOS, produtos)
     salvar_json(HISTORICO, historico)
-    print(f"Caçador: {novos} novos, {atualizados} atualizados, {len(produtos)} no catálogo.")
+    duracao = (time.time() - inicio) / 60
+    estado.update({"rodada": estado["rodada"] + 1, "ultima": t, "minutos": round(duracao, 1), "chamadas": orc.chamadas,
+                   "erros": orc.erros, "puladas": orc.puladas, "categorias": cats})
+    salvar_json(ESTADO, estado)
+    por_nicho = Counter(p["nicho"] for p in produtos.values())
+    resumo = (f"Caçador: {novos} novos, {atualizados} atualizados, {len(produtos)} no catálogo "
+              f"({sum(1 for p in produtos.values() if p.get('fonte') == 'categoria')} vindos de categoria). "
+              f"{orc.chamadas} chamadas, {orc.erros} com erro, {orc.puladas} puladas pelo limite, {duracao:.1f} min.")
+    print(resumo)
+    print("  por nicho:", dict(por_nicho))
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as fh:
+            fh.write(f"### Caçador\n{resumo}\n\nPor nicho: {dict(por_nicho)}\n")
 
 
 if __name__ == "__main__":

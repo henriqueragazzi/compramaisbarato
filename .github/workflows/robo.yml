@@ -18,6 +18,7 @@ concurrency:
 jobs:
   robo:
     runs-on: ubuntu-latest
+    timeout-minutes: 55
     outputs:
       ok: ${{ steps.check.outputs.ok }}
     env:
@@ -47,6 +48,7 @@ jobs:
 
       - name: Caçador de ofertas
         if: steps.check.outputs.ok == 'true'
+        timeout-minutes: 28
         run: python agents/cacador.py
 
       - name: Alertas de preço (Telegram)
@@ -55,7 +57,8 @@ jobs:
 
       - name: Redator de guias
         if: steps.check.outputs.ok == 'true' && env.LLM_API_KEY != ''
-        run: python agents/redator.py --max 20
+        timeout-minutes: 12
+        run: python agents/redator.py --max 20 --minutos 8 || echo "::warning::redator falhou" 
 
       - name: Cache das imagens de compartilhamento
         if: steps.check.outputs.ok == 'true'

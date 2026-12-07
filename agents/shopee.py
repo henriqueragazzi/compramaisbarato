@@ -17,7 +17,7 @@ CAMPOS_PRODUTO = """
   itemId productName shopName shopId
   price priceMin priceMax priceDiscountRate
   sales ratingStar commissionRate commission
-  imageUrl productLink offerLink
+  imageUrl productLink offerLink productCatIds
 """
 
 
@@ -38,8 +38,9 @@ class Shopee:
         if not self.app_id or not self.secret:
             raise ShopeeAPIError("Defina SHOPEE_APP_ID e SHOPEE_SECRET (painel de afiliados > Open API).")
 
-    def _post(self, query, variables=None, tentativas=3):
+    def _post(self, query, variables=None, tentativas=4):
         corpo = json.dumps({"query": query, "variables": variables or {}}, separators=(",", ":"), ensure_ascii=False)
+        motivo = ""
         for i in range(tentativas):
             ts = int(time.time())
             # Assinatura = SHA256(AppId + Timestamp + Payload + Secret) — o payload assinado
@@ -49,19 +50,30 @@ class Shopee:
                 "Content-Type": "application/json",
                 "Authorization": f"SHA256 Credential={self.app_id}, Timestamp={ts}, Signature={assinatura}",
             }
-            r = requests.post(ENDPOINT, data=corpo.encode("utf-8"), headers=headers, timeout=30)
+            try:
+                r = requests.post(ENDPOINT, data=corpo.encode("utf-8"), headers=headers, timeout=30)
+            except (requests.Timeout, requests.ConnectionError) as e:
+                motivo = f"conexão: {e}"[:200]
+                time.sleep(2 * (i + 1))
+                continue
             if r.status_code == 429 or r.status_code >= 500:
+                motivo = f"HTTP {r.status_code}"
                 time.sleep(2 ** i * 3)
                 continue
             dados = r.json()
             if dados.get("errors"):
                 msg = json.dumps(dados["errors"], ensure_ascii=False)
-                if "rate" in msg.lower() and i < tentativas - 1:
+                motivo = msg[:300]
+                if i < tentativas - 1 and "rate" in msg.lower():
                     time.sleep(2 ** i * 5)
+                    continue
+                # "System Error" (10000) é aleatório na Shopee: a mesma consulta funciona logo depois
+                if i < tentativas - 1 and ("10000" in msg or "system error" in msg.lower()):
+                    time.sleep(1.5 * (i + 1))
                     continue
                 raise ShopeeAPIError(msg)
             return dados["data"]
-        raise ShopeeAPIError(f"Falhou após {tentativas} tentativas (HTTP {r.status_code})")
+        raise ShopeeAPIError(f"Falhou após {tentativas} tentativas ({motivo})")
 
     def buscar_produtos(self, palavra, ordem=2, pagina=1, limite=50):
         q = f"""query($kw:String,$sort:Int,$page:Int,$limit:Int){{
@@ -71,6 +83,17 @@ class Shopee:
           }}
         }}"""
         d = self._post(q, {"kw": palavra, "sort": ordem, "page": pagina, "limit": limite})
+        return d["productOfferV2"]["nodes"], d["productOfferV2"]["pageInfo"]["hasNextPage"]
+
+    def buscar_categoria(self, cat_id, ordem=2, pagina=1, limite=50):
+        """Produtos de uma categoria da Shopee (productCatId: o último número de productCatIds)."""
+        q = f"""query($cat:Int,$sort:Int,$page:Int,$limit:Int){{
+          productOfferV2(productCatId:$cat, sortType:$sort, page:$page, limit:$limit){{
+            nodes {{ {CAMPOS_PRODUTO} }}
+            pageInfo {{ page limit hasNextPage }}
+          }}
+        }}"""
+        d = self._post(q, {"cat": int(cat_id), "sort": ordem, "page": pagina, "limit": limite})
         return d["productOfferV2"]["nodes"], d["productOfferV2"]["pageInfo"]["hasNextPage"]
 
     def produto_por_id(self, item_id, shop_id):

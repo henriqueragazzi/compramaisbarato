@@ -63,7 +63,8 @@ def precisa_reescrever(guia, produtos, forcar):
     return len(vivos) < 3
 
 
-def rodar(maximo=15, forcar=False):
+def rodar(maximo=15, forcar=False, minutos=0):
+    fim = time.time() + minutos * 60 if minutos else None
     perguntas = yaml.safe_load((RAIZ / "perguntas.yaml").read_text(encoding="utf-8"))
     produtos = ler_json(PRODUTOS, {})
     feitos = 0
@@ -71,6 +72,9 @@ def rodar(maximo=15, forcar=False):
         for item in itens:
             if feitos >= maximo:
                 print(f"Limite de {maximo} guias nesta rodada.")
+                return
+            if fim and time.time() > fim:
+                print(f"Limite de {minutos} min nesta rodada ({feitos} guias escritos); o resto fica para a próxima.")
                 return
             s = slug(item["pergunta"])
             caminho = GUIAS / f"{s}.json"
@@ -114,5 +118,6 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--max", type=int, default=15)
     ap.add_argument("--forcar", action="store_true")
+    ap.add_argument("--minutos", type=float, default=0, help="para de escrever guias novos depois desse tempo")
     a = ap.parse_args()
-    rodar(a.max, a.forcar)
+    rodar(a.max, a.forcar, a.minutos)
