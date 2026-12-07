@@ -1,0 +1,58 @@
+{
+ "titulo": "Ventilador de coluna: qual o melhor em 2026",
+ "resposta_curta": "Para ventilador de coluna, o destaque da lista é o Ventilador Mondial 30cm, com nota 4.9, mais de 32 mil vendas e preço de R$ 145,99. A lista tem poucas opções desse tipo: as outras de pé são a torre climatizadora Ventisol, por R$ 354,99, e os modelos de teto, a partir de R$ 43,99.",
+ "intro": "A lista tem poucos ventiladores de coluna. A maioria são modelos de teto, e há também uma torre climatizadora e um kit de parede. Abaixo estão as opções mais indicadas para cada necessidade, com base em nota, vendas e no que o nome do produto informa.",
+ "escolhas": [
+  {
+   "id": "20999203046",
+   "rotulo": "Melhor opção de coluna",
+   "porque": "É o ventilador de pé mais vendido desta lista, com nota 4.9 e 30 cm de diâmetro, pelo preço de R$ 145,99. Tem o perfil clássico de coluna para uso em casa.",
+   "ideal_para": "Quem quer um ventilador de pé simples, com boa avaliação e preço acessível, para quartos e salas."
+  },
+  {
+   "id": "47053971674",
+   "rotulo": "Opção torre com reservatório",
+   "porque": "É uma torre climatizadora com reservatório de 3,6 litros, nota 4.9 e 2.453 vendas, por R$ 354,99. O nome indica funções combinadas e operação silenciosa.",
+   "ideal_para": "Quem busca um aparelho mais completo para dias quentes e aceita pagar mais por isso."
+  },
+  {
+   "id": "19697980846",
+   "rotulo": "Mais barato da lista",
+   "porque": "É o item de menor preço, R$ 43,99, com nota 4.8 e mais de 14 mil vendas. Ele é de teto, com lâmpada e três cores de luz, e não de coluna.",
+   "ideal_para": "Quem quer economizar e tem teto disponível para instalação, sem precisar de um ventilador de pé."
+  },
+  {
+   "id": "58201673220",
+   "rotulo": "Melhor para espaços pequenos",
+   "porque": "É um ventilador de teto com luz, silencioso e de instalação fácil, indicado pelo nome para pequenos espaços. Tem nota 4.9 e preço de R$ 59,88.",
+   "ideal_para": "Quem tem quarto ou cômodo pequeno e prefere liberar o chão."
+  }
+ ],
+ "como_escolher": [
+  "Confirme se o ambiente permite ventilador de pé ou se é preciso instalar um modelo de teto ou de parede.",
+  "Considere o tamanho do ambiente: em espaços pequenos, modelos de 30 cm costumam bastar; em áreas maiores, veja o diâmetro das pás.",
+  "Verifique a voltagem (bivolt ou 127/220V) antes de comprar, principalmente se for mudar de cidade ou de tomada.",
+  "Para ventiladores de teto, confira se a instalação é fácil e se o modelo inclui controle remoto, caso isso faça diferença para você.",
+  "Compare o preço com as vendas e a nota: itens muito baratos com pouca avaliação merecem mais cautela."
+ ],
+ "faq": [
+  {
+   "q": "Ventilador de coluna é melhor que ventilador de teto?",
+   "a": "Depende do espaço. O de coluna é fácil de instalar e de mudar de lugar, mas ocupa o chão. O de teto libera o espaço e não precisa de mesas ou móveis por perto, mas exige instalação."
+  },
+  {
+   "q": "Vale a pena pagar mais por uma torre climatizadora?",
+   "a": "Só se você realmente quiser as funções extras que o modelo oferece. Para apenas circular o ar, um ventilador de coluna costuma atender bem e custa menos."
+  },
+  {
+   "q": "Quais cuidados ter ao usar um ventilador?",
+   "a": "Limpe as grades e as pás periodicamente para evitar acúmulo de poeira, mantenha o aparelho longe de água e tomadas com defeito e use extensão apenas se for necessário, de preferência com boa qualidade."
+  }
+ ],
+ "descricao_meta": "Ventilador de coluna: veja as opções desta lista, do Mondial 30cm (R$ 145,99) à torre Ventisol, com preços, notas e para quem cada um serve.",
+ "slug": "ventilador-de-coluna-qual-o-melhor",
+ "pergunta": "Ventilador de coluna: qual o melhor?",
+ "nicho": "moveis",
+ "escrito_em": 1796685833,
+ "criado_em": 1796685833
+}
