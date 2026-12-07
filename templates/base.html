@@ -79,7 +79,7 @@ footer{margin-top:50px;background:#fff;border-top:1px solid var(--bd);padding:28
 (function(){try{if(sessionStorage.getItem("v"))return;sessionStorage.setItem("v","1")}catch(e){}
 var q=new URLSearchParams(location.search),u=(q.get("utm_source")||"").toLowerCase(),r="";try{r=new URL(document.referrer).hostname}catch(e){}
 var o="direto",t=u+" "+r;
-if(/chatgpt|openai/.test(t))o="chatgpt";else if(/perplexity/.test(t))o="perplexity";else if(/google/.test(t))o="google";else if(/bing/.test(t))o="bing";
+if(/chatgpt|openai/.test(t))o="chatgpt";else if(/perplexity/.test(t))o="perplexity";else if(/claude\.ai|anthropic/.test(t))o="claude";else if(/gemini\.google|bard\.google/.test(t))o="gemini";else if(/copilot|bing\.com\/chat/.test(t))o="copilot";else if(/grok\.com|x\.ai/.test(t))o="grok";else if(/meta\.ai|deepseek|mistral|you\.com|poe\.com|kagi/.test(t))o="ia";else if(/google/.test(t))o="google";else if(/bing/.test(t))o="bing";
 else if(/t\.me|telegram/.test(t))o="telegram";else if(/whatsapp|wa\.me/.test(t))o="whatsapp";else if(/instagram/.test(t))o="instagram";else if(/pinterest|pin\.it/.test(t))o="pinterest";else if(/tiktok/.test(t))o="tiktok";else if(/facebook|fb\./.test(t))o="facebook";
 else if(r&&r.indexOf("compramaisbarato")<0)o="outro";
 var p=location.pathname.split("/")[1]||"home";
