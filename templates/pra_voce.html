@@ -1,0 +1,17 @@
+{# "Pra você": sugestões da mesma subcategoria dos produtos vistos. A lista de vistos fica só no navegador (localStorage). #}
+<div id="pravoce" hidden><h2 class="sec">✨ Pra você</h2>
+<p class="meta">Parecidos com o que você viu aqui. A lista do que você viu fica só neste navegador, sem login.</p>
+<div class="grid" id="pravoce-g"></div></div>
+<script>(function(){try{
+var vis=JSON.parse(localStorage.getItem('cmb_vis')||'[]'),fav=JSON.parse(localStorage.getItem('cmb_fav')||'[]');
+var cats=[];vis.forEach(function(p){if(p.c&&cats.indexOf(p.c)<0)cats.push(p.c)});cats=cats.slice(0,3);if(!cats.length)return;
+var ja={};vis.concat(fav).forEach(function(p){ja[p.s]=1});
+var brl=function(v){return v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'})};
+var esc=function(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+Promise.all(cats.map(function(c){return fetch('/c/'+encodeURIComponent(c)+'/top.json').then(function(r){return r.ok?r.json():[]}).catch(function(){return[]})}))
+.then(function(listas){var out=[],i=0;
+  while(out.length<8&&listas.some(function(l){return l.length>i})){listas.forEach(function(l){var p=l[i];if(p&&!ja[p.s]&&out.length<8){ja[p.s]=1;out.push(p)}});i++}
+  if(!out.length)return;
+  document.getElementById('pravoce-g').innerHTML=out.map(function(p){return '<a class="card" href="/p/'+esc(p.s)+'/"><img src="'+esc(p.i)+'" loading="lazy" alt=""><div class="in"><div class="nm">'+esc(p.n)+'</div><div><span class="preco">'+brl(p.pr)+'</span></div></div></a>'}).join('');
+  document.getElementById('pravoce').hidden=false});
+}catch(e){}})();</script>

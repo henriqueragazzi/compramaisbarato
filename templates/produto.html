@@ -49,7 +49,7 @@
 {% if guias %}<h2 class="sec">Aparece nestes guias</h2><div class="guias">{% for g in guias %}{{ guia_link(g) }}{% endfor %}</div>{% endif %}
 {% if similares %}<h2 class="sec">Parecidos</h2><div class="grid">{% for s in similares %}{{ card(s) }}{% endfor %}</div>{% endif %}
 <script>
-(function(){var eu={s:{{ p.slug|tojson }},n:{{ p.nome|tojson }},pr:{{ p.preco }},i:{{ p.imagem|tojson }}};
+(function(){var eu={s:{{ p.slug|tojson }},n:{{ p.nome|tojson }},pr:{{ p.preco }},i:{{ p.imagem|tojson }}{% if subcat %},c:{{ subcat[0]|tojson }}{% endif %}};
 var ler=function(k){try{return JSON.parse(localStorage.getItem(k)||"[]")}catch(e){return[]}};
 var grava=function(k,l){try{localStorage.setItem(k,JSON.stringify(l.slice(0,60)))}catch(e){}};
 grava('cmb_vis',[eu].concat(ler('cmb_vis').filter(function(x){return x.s!==eu.s})).slice(0,24));

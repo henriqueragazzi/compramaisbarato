@@ -165,6 +165,11 @@ def rodar(indexnow=False):
                 continue
             sc = fazer_slug(palavra)
             subcats.setdefault(k, []).append((sc, palavra, len(ps)))
+            # destaques da subcategoria para o "Pra você" (montado no navegador a partir dos vistos)
+            (DIST / "c" / sc).mkdir(parents=True, exist_ok=True)
+            (DIST / "c" / sc / "top.json").write_text(json.dumps(
+                [{"s": p["slug"], "n": p["nome"], "pr": p["preco"], "i": p["imagem"]} for p in ps[:12]],
+                ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
             nome_c = palavra[:1].upper() + palavra[1:]
             render("lista.html", f"/c/{sc}/", titulo=f"{nome_c}: os mais populares e bem avaliados, com preço do dia | {site['nome']}",
                    descricao=f"{len(ps)} opções de {palavra} na Shopee com boa nota e muitas vendas. Veja as {min(len(ps), 48)} mais populares, com preço conferido hoje.",
