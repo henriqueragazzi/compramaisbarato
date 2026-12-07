@@ -1,0 +1,58 @@
+{
+ "titulo": "Fone de ouvido infantil para presente: opções e o que checar antes de comprar",
+ "resposta_curta": "Nenhum dos produtos da lista é anunciado como fone infantil, então vale conferir a descrição antes de comprar. Entre os fones, o Xiaomi Redmi Airdots sem fio é o mais barato (R$ 21,47) e o mais vendido da categoria, com nota 4.8. Se a ideia é um presente mais voltado à brincadeira, o Jogo Musical Cante A Música (R$ 57,98, nota 4.9) é uma alternativa.",
+ "intro": "A lista não traz fones feitos especificamente para crianças, e os nomes dos anúncios não informam recursos como limitador de volume. Por isso, as opções abaixo são fones comuns e um presente de brincadeira, com faixas de preço diferentes. Antes de fechar a compra, confira as informações do anunciante.",
+ "escolhas": [
+  {
+   "id": "58255159172",
+   "rotulo": "Mais barato e mais vendido entre os fones",
+   "porque": "É o fone sem fio de menor preço da lista, por R$ 21,47, com nota 4.8 e 5.006 unidades vendidas. O estojo recarregável facilita guardar e transportar.",
+   "ideal_para": "Quem quer um presente simples e de baixo custo, com bom volume de vendas."
+  },
+  {
+   "id": "23092951296",
+   "rotulo": "Melhor nota entre os fones",
+   "porque": "Tem nota 4.9, 2.098 vendidos e o preço de R$ 39,00. O nome indica Bluetooth 5.3 e resistência à água IPX5, o que pode ser útil para uso ao ar livre.",
+   "ideal_para": "Quem busca um equilíbrio entre preço, avaliação e resistência à respingos."
+  },
+  {
+   "id": "23394523052",
+   "rotulo": "Para estudo e uso prolongado",
+   "porque": "O anúncio destaca conforto para estudar em casa, no escritório e no trabalho. Custa R$ 58,98 e tem nota 4.9.",
+   "ideal_para": "Pré-adolescentes ou adolescentes que vão usar o fone para estudar ou assistir a aulas online."
+  },
+  {
+   "id": "51767226106",
+   "rotulo": "Presente que não é fone",
+   "porque": "É um jogo de tabuleiro com microfone e 125 cartas em português, para toda a família. Custa R$ 57,98 e tem nota 4.9 com 836 vendidos.",
+   "ideal_para": "Quem quer um presente para brincar em grupo e não necessariamente ouvir música."
+  }
+ ],
+ "como_escolher": [
+  "Confira se o anúncio informa limitador de volume, já que os nomes da lista não mostram esse recurso.",
+  "Veja o tamanho e o ajuste do fone. Modelos pequenos podem não se fixar bem em crianças menores.",
+  "Modelos sem fio evitam fios enroscados, mas precisam ser recarregados. Confirme se a criança sabe carregar e guardar o aparelho.",
+  "Peças pequenas, como o fone e o estojo, podem ser engolidas por crianças pequenas. Considere a idade antes de escolher.",
+  "Se a criança ainda é muito pequena, um brinquedo musical costuma ser uma escolha mais segura do que um fone."
+ ],
+ "faq": [
+  {
+   "q": "Fone de ouvido infantil precisa de limitador de volume?",
+   "a": "É recomendado, porque ouvir em volume alto por muito tempo pode prejudicar a audição. Como os nomes dos produtos não informam esse recurso, verifique a descrição completa antes de comprar."
+  },
+  {
+   "q": "Bluetooth é melhor do que fone com fio para criança?",
+   "a": "Depende do uso. O Bluetooth elimina o cabo, mas exige recarga e pode ser mais difícil de manter carregado. O fone com fio não precisa de bateria, mas o cabo pode enroscar ou puxar."
+  },
+  {
+   "q": "Como escolher um presente musical para criança pequena?",
+   "a": "Prefira brinquedos com peças grandes e sem fios soltos. Confira a idade indicada no anúncio, quando houver, e lembre que peças pequenas podem ser perigosas para crianças que ainda levam objetos à boca."
+  }
+ ],
+ "descricao_meta": "Procurando fone de ouvido infantil para presente? Veja opções de preço, o que checar antes de comprar e alternativas de brincadeira.",
+ "slug": "fone-de-ouvido-infantil-para-presente",
+ "pergunta": "Fone de ouvido infantil para presente",
+ "nicho": "presentes",
+ "escrito_em": 1796684210,
+ "criado_em": 1796684210
+}

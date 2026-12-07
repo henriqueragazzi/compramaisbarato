@@ -1,0 +1,57 @@
+{
+ "titulo": "Rádio portátil bom e barato em 2026: 4 opções a partir de R$ 29,99",
+ "resposta_curta": "Para gastar pouco, o Mini Rádio De Bolso Portátil FM/AM a pilha sai por R$ 29,99, tem nota 4.9 e é o mais vendido da lista, com 6.116 unidades. Se quiser mais recursos, como USB, cartão SD e entrada AUX, o Rádio Retrô Vintage AM FM XDG-20 custa R$ 69,96. A faixa das opções está entre R$ 29,99 e R$ 72,90.",
+ "intro": "Rádio barato não precisa ser sinônimo de aparelho ruim, mas o preço costuma refletir os recursos. Antes de escolher, vale decidir se você quer só ouvir FM e AM ou também tocar músicas, carregar o aparelho e usar bluetooth. A seleção abaixo considera nota, número de vendas e o que cada anúncio descreve.",
+ "escolhas": [
+  {
+   "id": "58265338620",
+   "rotulo": "Mais barato e mais vendido",
+   "porque": "Custa R$ 29,99, tem nota 4.9 e 6.116 vendas. Funciona a pilha AA e tem duas bandas, FM e AM, o que cobre o básico.",
+   "ideal_para": "Quem quer um rádio simples para levar no bolso, na cozinha ou em viagens curtas, sem gastar muito."
+  },
+  {
+   "id": "16434664635",
+   "rotulo": "Melhor custo-benefício com mais recursos",
+   "porque": "Por R$ 69,96, combina AM e FM com entrada AUX P2, pen drive, USB e MP3. Tem nota 4.9 e 1.764 vendas.",
+   "ideal_para": "Quem quer ouvir músicas do pen drive ou do celular pela entrada AUX, além do rádio."
+  },
+  {
+   "id": "49610876725",
+   "rotulo": "Recarregável com lanterna",
+   "porque": "Por R$ 72,90, traz bluetooth, lanterna, entradas USB e SD e aceita pilha. Tem nota 4.9 e 3.673 vendas.",
+   "ideal_para": "Quem quer um rádio com lanterna e bluetooth, que pode funcionar com carga ou com pilha."
+  },
+  {
+   "id": "23898332843",
+   "rotulo": "Caixa de som com rádio",
+   "porque": "Por R$ 63,98, é uma caixa de som bluetooth com rádio. O anúncio cita bateria de 15h e indica resistência à água (à prova d'água). Nota 4.9 e 742 vendas.",
+   "ideal_para": "Quem quer uma caixa de som portátil para ouvir música e também rádio, inclusive em ambientes úmidos."
+  }
+ ],
+ "como_escolher": [
+  "Defina o uso principal: se for só rádio, um modelo FM/AM a pilha basta; se for ouvir música, procure bluetooth, USB ou AUX.",
+  "Confira a fonte de energia: pilha dá autonomia sem depender de tomada, enquanto o modelo recarregável evita gastar pilhas com frequência.",
+  "Veja se as bandas atendem ao seu uso: FM é o padrão para emissoras locais, e AM costuma cobrir mais distância, mas com qualidade de som inferior.",
+  "Observe a nota e o número de vendas como sinal de satisfação dos compradores, mas leia as avaliações para confirmar se os pontos que você precisa estão ali."
+ ],
+ "faq": [
+  {
+   "q": "Vale a pena pagar mais por rádio com bluetooth?",
+   "a": "Depende do uso. Se você só escuta rádio, o bluetooth não será usado. Se quer tocar músicas do celular, ele é útil e costuma justificar a diferença de preço."
+  },
+  {
+   "q": "Rádio a pilha ou recarregável?",
+   "a": "O modelo a pilha é mais barato e pode ser usado em qualquer lugar, desde que você tenha pilhas por perto. O recarregável evita a compra frequente de pilhas, mas depende de carga na bateria."
+  },
+  {
+   "q": "Como evitar erros comuns na compra?",
+   "a": "Não se guie só pelo preço: confira quais recursos estão no anúncio, como bandas, entradas e tipo de energia. Também vale checar se a descrição bate com o que você precisa, como lanterna, USB ou cartão SD."
+  }
+ ],
+ "descricao_meta": "Rádio portátil bom e barato em 2026: opções a partir de R$ 29,99, com FM, AM, bluetooth e entrada AUX. Veja qual combina com seu uso.",
+ "slug": "radio-portatil-bom-e-barato",
+ "pergunta": "Rádio portátil bom e barato",
+ "nicho": "presentes",
+ "escrito_em": 1796684165,
+ "criado_em": 1796684165
+}

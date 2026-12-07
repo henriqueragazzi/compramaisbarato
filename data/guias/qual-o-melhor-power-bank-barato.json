@@ -1,0 +1,57 @@
+{
+ "titulo": "Melhor power bank barato em 2026: 4 opções em conta",
+ "resposta_curta": "O mais barato da lista é o Carregador Portátil Power Bank Turbo 20000mAh 22.5W, por R$ 79,99, com nota 4.9. Se quiser um modelo muito vendido, o Inova de 20.000mAh com visor sai por R$ 119,99. Entre os populares, os preços começam em R$ 79,99 e ficam abaixo de R$ 140.",
+ "intro": "Power bank barato não precisa dizer nada sobre desempenho ruim, mas vale comparar capacidade, potência de carga e preço. Abaixo estão opções em faixas diferentes de valor. Todas as informações vêm da nota, do número de vendas, do preço e do que o nome do produto descreve.",
+ "escolhas": [
+  {
+   "id": "58260622031",
+   "rotulo": "Mais barato",
+   "porque": "Sai por R$ 79,99, o menor preço da lista, com capacidade de 20000mAh e carregamento de 22.5W. O nome cita compatibilidade com iPhone, Samsung e Xiaomi, e tem nota 4.9 com 2157 vendidos.",
+   "ideal_para": "Quem quer gastar pouco e precisa de carga extra para o celular por alguns dias."
+  },
+  {
+   "id": "20899761631",
+   "rotulo": "Mais vendido",
+   "porque": "Tem 3147 vendas e nota 4.9, o maior número de vendas entre as opções. Por R$ 119,99 traz 22,5W e um visor que mostra o nível da bateria.",
+   "ideal_para": "Quem prefere um modelo muito comprado e quer ver a carga restante antes de sair."
+  },
+  {
+   "id": "23093480302",
+   "rotulo": "Equilíbrio entre preço e capacidade",
+   "porque": "Por R$ 113,99 tem 20000mAh e é indicado para iPhone e Samsung. Tem nota 4.9 e 2822 vendidos.",
+   "ideal_para": "Quem quer capacidade grande sem pagar o preço das versões mais caras."
+  },
+  {
+   "id": "23594939064",
+   "rotulo": "Mais compacto",
+   "porque": "É um modelo de 10000mAh com PD 22.5W e dois cabos integrados, por R$ 138,00. Tem menos capacidade que os de 20000mAh, mas cabe mais fácil na bolsa.",
+   "ideal_para": "Quem carrega apenas um celular e quer algo pequeno para o dia a dia."
+  }
+ ],
+ "como_escolher": [
+  "Confira a capacidade em mAh: 10000mAh costuma dar cerca de uma carga completa de celular, e 20000mAh, cerca de duas, considerando perdas na conversão.",
+  "Veja a potência de saída (W) e se o carregador rápido do seu celular é compatível com ela. Um power bank de 22,5W não acelera a carga de um aparelho que só aceita 15W.",
+  "Prefira modelos com cabo incluído ou que tenham a entrada e saída do tipo que o seu aparelho usa, como USB-C.",
+  "Compare o preço por mAh. Um modelo de 20000mAh por R$ 80 a R$ 120 costuma ter melhor custo-benefício que um de 10000mAh pelo mesmo valor."
+ ],
+ "faq": [
+  {
+   "q": "Power bank de 20000mAh cabe em qualquer bolso?",
+   "a": "Em geral não. Modelos de 20000mAh são mais pesados e grandes. Para levar no bolso, um de 10000mAh costuma ser mais prático."
+  },
+  {
+   "q": "Preciso de carregamento rápido para usar um power bank?",
+   "a": "Não é obrigatório, mas a potência de saída define a velocidade de recarga do celular. Se o seu aparelho aceita carga rápida, um modelo de 22,5W ajuda a não ficar esperando."
+  },
+  {
+   "q": "Dá para carregar o power bank e o celular ao mesmo tempo?",
+   "a": "Depende do modelo. Alguns aceitam carga pela entrada e já carregam o aparelho pela saída. Veja na descrição se o produto tem essa função antes de comprar."
+  }
+ ],
+ "descricao_meta": "Power bank barato: 4 opções de 10000 e 20000mAh a partir de R$ 79,99, com nota alta e dicas para escolher a melhor capacidade.",
+ "slug": "qual-o-melhor-power-bank-barato",
+ "pergunta": "Qual o melhor power bank barato?",
+ "nicho": "presentes",
+ "escrito_em": 1796684129,
+ "criado_em": 1796684129
+}

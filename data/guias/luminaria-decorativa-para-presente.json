@@ -1,0 +1,57 @@
+{
+ "titulo": "Luminária decorativa para presente até R$ 100 (2026)",
+ "resposta_curta": "Para presente até R$ 100, a escolha mais equilibrada é a Luminária Decorativa Retrô Dourada LED Touch Sem Fio Recarregável, por R$ 43,70, com nota 4.9. Se o presente for para instalar no teto, o Lustre Pendente Quadrado Dourado custa R$ 59,99. Os dois ficam dentro do orçamento.",
+ "intro": "Luminárias decorativas costumam agradar, mas o ideal depende de onde a pessoa vai usar. Algumas funcionam sem fio, outras são fixadas no teto e outras servem para festas. Veja abaixo as opções da lista que cabem no orçamento.",
+ "escolhas": [
+  {
+   "id": "58217438512",
+   "rotulo": "Melhor geral para presente",
+   "porque": "Tem acabamento dourado retrô, controle por toque e funciona sem fio, sem exigir instalação. Oferece 3 tipos de luz (quente, fria e neutra) e é recarregável.",
+   "ideal_para": "Quem quer presentear com algo decorativo para mesa, cabeceira ou prateleira, sem fazer furos."
+  },
+  {
+   "id": "58215693918",
+   "rotulo": "Para instalar no teto",
+   "porque": "É um lustre pendente de LED com formato quadrado e acabamento dourado, indicado para quarto, sala, corredor e mesa de jantar. Tem 22W e aceita 127/220V.",
+   "ideal_para": "Quem quer decorar um ambiente fixo e tem como fazer a instalação no teto."
+  },
+  {
+   "id": "23097971890",
+   "rotulo": "Recarregável com sensor",
+   "porque": "É uma luminária USB de 60 cm, com 3 cores, brilho regulável e sensor de movimento. Pode ser recarregada, sem depender de tomada fixa.",
+   "ideal_para": "Quem busca uma luz de apoio para corredor, escada ou armário."
+  },
+  {
+   "id": "58253573742",
+   "rotulo": "Opção barata para festas",
+   "porque": "É uma cortina de 300 LEDs, com 3x3 metros e 8 modos de luz, nas cores quente, fria ou colorida. A descrição indica uso em Natal, casamento e eventos.",
+   "ideal_para": "Quem quer decorar uma festa, janela ou varanda, e não um ambiente de uso diário."
+  }
+ ],
+ "como_escolher": [
+  "Defina o ambiente: uma peça para mesa ou cabeceira exige algo sem fio, enquanto um lustre serve para sala ou quarto com instalação no teto.",
+  "Confira a voltagem: produtos bivolt funcionam em 127V e 220V, mas o lustre indica 127/220V, então confirme a tensão do imóvel antes de comprar.",
+  "Observe o estilo da casa: tons dourados e acabamentos retrô combinam com decorações clássicas, enquanto formatos quadrados e tons neutros combinam com ambientes mais modernos.",
+  "Olhe a fonte de energia: peças recarregáveis dispensam tomada, mas a autonomia da bateria varia e deve ser conferida na página do produto."
+ ],
+ "faq": [
+  {
+   "q": "Luminária recarregável dura quanto tempo com uma carga?",
+   "a": "A descrição dos produtos não informa a autonomia da bateria. Confira esse dado na página do anúncio antes de comprar."
+  },
+  {
+   "q": "Lustre pendente precisa de instalação?",
+   "a": "Sim. Ele é fixado no teto e exige ligação elétrica. Se não tiver experiência, peça ajuda a um eletricista, principalmente para conferir a voltagem."
+  },
+  {
+   "q": "Como saber se a luminária vai agradar quem vai ganhar?",
+   "a": "Se possível, descubra o estilo de decoração do ambiente e as cores que a pessoa costuma usar. Na dúvida, uma peça sem fio e de cor neutra tem menos chance de não combinar."
+  }
+ ],
+ "descricao_meta": "Luminárias decorativas para presente até R$ 100: opções sem fio, de teto e para festas, com preço, nota e dicas para escolher.",
+ "slug": "luminaria-decorativa-para-presente",
+ "pergunta": "Luminária decorativa para presente",
+ "nicho": "presentes",
+ "escrito_em": 1796684081,
+ "criado_em": 1796684081
+}

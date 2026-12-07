@@ -1,0 +1,64 @@
+{
+ "titulo": "Melhor purificador de água em 2026: 5 opções com preço e nota",
+ "resposta_curta": "Para uso em casa, o Purificador Ibbl E-Due Branco Bivolt (R$ 589,00, nota 4.9) é a escolha mais equilibrada entre os purificadores desta lista. Se o orçamento for menor, o Consul CPB34ASVNA (R$ 499,99) é o purificador mais vendido, e o Facile C3 branco custa R$ 113,57. Os purificadores listados vão de cerca de R$ 114 a R$ 651.",
+ "intro": "Reunimos os purificadores disponíveis com base em preço, nota e número de vendas. Também incluímos uma alternativa para viagens, que não é um aparelho. A escolha depende do seu orçamento e de onde a água será usada.",
+ "escolhas": [
+  {
+   "id": "22797761702",
+   "rotulo": "Melhor geral",
+   "porque": "Nota 4.9, 488 vendidos e preço de R$ 589,00. É o modelo Ibbl E-Due na cor branca, bivolt.",
+   "ideal_para": "Quem quer um modelo bem avaliado e bivolt, sem pagar o preço mais alto da lista."
+  },
+  {
+   "id": "10386271122",
+   "rotulo": "Mais vendido",
+   "porque": "872 vendidos, nota 4.9 e preço de R$ 499,99. É o Consul CPB34ASVNA, branco e bivolt.",
+   "ideal_para": "Quem quer um purificador muito procurado por um preço abaixo do E-Due."
+  },
+  {
+   "id": "22692403019",
+   "rotulo": "Mais barato",
+   "porque": "R$ 113,57, nota 4.9 e 329 vendidos. É a versão branca da linha Facile C3, com selo Inmetro.",
+   "ideal_para": "Quem tem orçamento curto e quer um purificador simples."
+  },
+  {
+   "id": "11068578757",
+   "rotulo": "Ibbl com preço menor",
+   "porque": "R$ 217,50, nota 4.9 e 486 vendidos. É o Ibbl Viváx na cor prata.",
+   "ideal_para": "Quem quer uma opção da marca Ibbl sem pagar o valor do modelo E-Due."
+  },
+  {
+   "id": "22494355612",
+   "rotulo": "Para viagem e trilha",
+   "porque": "Kit com 20 pastilhas purificadoras por R$ 32,90, nota 5.0 e 1992 vendidos. Não é um aparelho: serve para tratar água em acampamento, trilha ou viagem.",
+   "ideal_para": "Quem precisa de água potável fora de casa e não quer levar um purificador."
+  }
+ ],
+ "como_escolher": [
+  "Confira se o modelo é bivolt. Alguns nomes da lista trazem essa informação e outros não, então veja a ficha do anúncio.",
+  "Antes de comprar, verifique o custo e a disponibilidade dos refis. O kit Acqua Pure, por exemplo, é indicado para purificadores Electrolux, então confirme a compatibilidade.",
+  "Veja se o modelo tem selo Inmetro, como os Facile C3 desta lista.",
+  "Meça o espaço na bancada ou na parede para garantir que o aparelho cabe no local.",
+  "Observe se você quer água natural, gelada ou as duas opções. O nome do produto costuma indicar essa função."
+ ],
+ "faq": [
+  {
+   "q": "Purificador e filtro são a mesma coisa?",
+   "a": "Não exatamente. Purificadores costumam ser aparelhos que filtram e entregam água pela torneira, muitas vezes com refrigeração. Torneiras e filtros mais simples têm funções mais limitadas, então compare as especificações de cada produto."
+  },
+  {
+   "q": "Com que frequência devo trocar o refil?",
+   "a": "Siga o prazo indicado pelo fabricante do seu modelo. Trocar fora do prazo pode reduzir a eficiência do filtro."
+  },
+  {
+   "q": "Pastilhas purificadoras substituem um purificador em casa?",
+   "a": "Não. Elas são indicadas para viagem, camping e trilha. Para o uso diário em casa, um purificador ou uma torneira purificadora é mais prático."
+  }
+ ],
+ "descricao_meta": "Comparamos purificadores de água por preço, nota e vendas, do Facile C3 de R$ 113,57 ao Ibbl E-Due. Veja opções para casa e viagem.",
+ "slug": "qual-o-melhor-purificador-de-agua",
+ "pergunta": "Qual o melhor purificador de água?",
+ "nicho": "moveis",
+ "escrito_em": 1796684271,
+ "criado_em": 1796684271
+}
