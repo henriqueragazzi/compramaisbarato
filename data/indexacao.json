@@ -107,7 +107,15 @@
   "https://www.compramaisbarato.com.br/guia/amigo-secreto-ate-30-reais/": "2026-12-05",
   "https://www.compramaisbarato.com.br/guia/amigo-secreto-ate-50-reais/": "2026-12-05",
   "https://www.compramaisbarato.com.br/guia/qual-arvore-de-natal-comprar-tamanho-e-modelo-ideais/": "2026-12-05",
-  "https://www.compramaisbarato.com.br/guia/melhor-pisca-pisca-de-natal-led-cor-e-tamanho/": "2026-12-05"
+  "https://www.compramaisbarato.com.br/guia/melhor-pisca-pisca-de-natal-led-cor-e-tamanho/": "2026-12-05",
+  "https://www.compramaisbarato.com.br/guia/cortina-de-led-de-natal-para-janela-vale-a-pena/": "2026-12-07",
+  "https://www.compramaisbarato.com.br/guia/guirlanda-de-natal-para-porta-qual-escolher/": "2026-12-07",
+  "https://www.compramaisbarato.com.br/guia/papai-noel-decorativo-qual-comprar/": "2026-12-07",
+  "https://www.compramaisbarato.com.br/guia/bolas-e-enfeites-para-arvore-de-natal-baratos/": "2026-12-07",
+  "https://www.compramaisbarato.com.br/guia/pisca-pisca-para-varanda-e-area-externa-qual-escolher/": "2026-12-07",
+  "https://www.compramaisbarato.com.br/guia/arvore-de-natal-pequena-para-apartamento-qual-comprar/": "2026-12-07",
+  "https://www.compramaisbarato.com.br/guia/lembrancinha-de-natal-barata-para-colegas-de-trabalho/": "2026-12-07",
+  "https://www.compramaisbarato.com.br/guia/presente-para-quem-gosta-de-cozinhar/": "2026-12-07"
  },
  "indexnow": {
   "https://www.compramaisbarato.com.br/": "2026-12-03",
@@ -234,12 +242,12 @@
   },
   {
    "data": "2026-12-07",
-   "bing_indexadas": null,
-   "google_indexadas": null,
+   "bing_indexadas": 3,
+   "google_indexadas": 137,
    "enviadas_bing": 0,
-   "enviadas_google": 0,
+   "enviadas_google": 8,
    "enviadas_indexnow": 0,
-   "obs": "Bing e Google não checados: dois Chromes conectados à conta e nenhum selecionado. IndexNow/Bing: as 98 páginas da lista foram enviadas em 03/12 ou 05/12 (menos de 7 dias), nada a reenviar."
+   "obs": "2ª rodada após o Henrique deixar um só Chrome. Bing: 3 indexadas, nada a reenviar (regra dos 7 dias). Google: 137 indexadas (eram 188); não indexadas 1,13 mil (832 rastreadas mas não indexadas, 122 noindex, 114 404, 51 detectadas, 7 redirecionamento, 1 canônica). 8 guias de Natal/presentes inspecionados, todos 'não está no Google', 8 solicitados. IndexNow: nada a reenviar."
   }
  ]
 }
