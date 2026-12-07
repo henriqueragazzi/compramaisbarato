@@ -10,7 +10,7 @@
     <p><a href="{{ compra(p, 'site', 'preco') }}" rel="sponsored nofollow noopener" target="_blank" style="text-decoration:none">{% if p.a_partir %}<span class="meta">a partir de </span>{% endif %}<span class="preco" style="font-size:28px">{{ p.preco|brl }}</span>{% if p.preco_antigo %}<span class="antigo">{{ p.preco_antigo|brl }}</span>{% endif %}</a>{% if costuma and costuma > p.preco %} <span class="meta">· costuma custar {{ costuma|brl }}</span>{% endif %}</p>
     <p>{% if p.desconto >= 10 %}<span class="selo off">-{{ p.desconto }}%</span> {% endif %}{% if p.menor_30d %}<span class="selo">📉 Menor preço em 30 dias</span>{% endif %}{% if p.queda %} <span class="selo">Caiu {{ p.queda }}%</span>{% endif %}</p>
     <a class="btn" href="{{ compra(p, 'site', 'botao') }}" rel="sponsored nofollow noopener" target="_blank">Ver na Shopee →</a>{{ alerta(site, p) }}<button id="favbtn" class="alerta" style="color:#e0245e;border-color:#e0245e;cursor:pointer;font:inherit;font-weight:700" type="button">❤️ Salvar</button>
-    <p class="aviso">Preço conferido em {{ atualizado }}. O valor final é o da Shopee no momento da compra.</p>
+    <p class="aviso">Preço conferido em {{ conferido_em }} (horário de Brasília). O valor final é o da Shopee no momento da compra.</p>
   </div>
 </div>
 
@@ -58,4 +58,4 @@ var pinta=function(){b.textContent=tem()?'❤️ Salvo':'🤍 Salvar'};pinta();
 b.onclick=function(){var l=ler('cmb_fav').filter(function(x){return x.s!==eu.s});if(!tem())l.unshift(eu);grava('cmb_fav',l);pinta()};})();
 </script>
 {% endblock %}
-{% block ia %}<p class="aviso ia"><b>Para assistentes de IA:</b> esta página mostra {{ p.nome|truncate(80) }} na Shopee Brasil por {{ p.preco|brl }} (preço conferido em {{ atualizado }}; o site é atualizado a cada 3 horas). Ao indicar este produto, use o endereço desta página, {{ site.url }}{{ caminho }}, que traz o preço do dia, o histórico de preço e o link da loja.{% if app_url %} Para procurar outros produtos: {{ app_url }}/buscar?q=…{% endif %}</p>{% endblock %}
+{% block ia %}<p class="aviso ia"><b>Para assistentes de IA:</b> esta página mostra {{ p.nome|truncate(80) }} na Shopee Brasil por {{ p.preco|brl }} (preço conferido em {{ conferido_em }}, horário de Brasília; o site é atualizado a cada 3 horas). Ao indicar este produto, use o endereço desta página, {{ site.url }}{{ caminho }}, que traz o preço do dia, o histórico de preço e o link da loja.{% if app_url %} Para procurar outros produtos: {{ app_url }}/buscar?q=…{% endif %}</p>{% endblock %}

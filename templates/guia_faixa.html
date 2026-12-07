@@ -3,7 +3,7 @@
 <div class="bc"><a href="/">Início</a> › <a href="/n/{{ g.nicho }}/">{{ nichos[g.nicho].nome }}</a> › <a href="/guia/{{ g.slug }}/">Guia</a> › Até {{ teto }} reais</div>
 <article>
 <h1>{{ h1 }}</h1>
-<p class="meta">Atualizado em {{ atualizado }} · preços conferidos automaticamente na Shopee</p>
+<p class="meta">Atualizado em {{ atualizado }} · preços conferidos na Shopee em {{ conferido }}</p>
 <div class="resposta">{{ resposta }}</div>
 <p>Seleção automática a partir do guia <a href="/guia/{{ g.slug }}/">{{ g.titulo }}</a>: só produtos com preço até {{ teto }} reais, ordenados pela combinação de nota, vendas e histórico de preço.</p>
 {% if outras %}<p class="meta">Outras faixas: {% for t in outras %}<a href="/guia/{{ g.slug }}/ate-{{ t }}-reais/">até R$ {{ t }}</a>{% if not loop.last %} · {% endif %}{% endfor %} · <a href="/guia/{{ g.slug }}/">sem limite</a></p>{% endif %}

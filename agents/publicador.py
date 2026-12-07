@@ -57,6 +57,10 @@ def data_br(ts):
     return datetime.fromtimestamp(ts, BRT).strftime("%d/%m/%Y")
 
 
+def data_hora_br(ts):
+    return datetime.fromtimestamp(ts, BRT).strftime("%d/%m/%Y às %H:%M")
+
+
 BASE = ""  # prefixo do caminho quando o site roda numa subpasta (ex.: /compramaisbarato no GitHub Pages)
 
 
@@ -369,7 +373,7 @@ def rodar(indexnow=False):
         render("produto.html", cam, titulo=f"{p['nome'][:70]} por {brl(p['preco'])} | {site['nome']}",
                descricao=resumo[:155], p=p, guias=por_produto.get(p["id"], []), similares=sim, hist=h,
                hist_min=hmin, hist_max=hmax, posicao_preco=posicao, resumo=resumo, indicacoes=ind, faq=faq,
-               atualizado=data_br(p.get("visto_em", agora_ts)), imagem=(site["url"] + og[p["id"]]) if p["id"] in og else p["imagem"], jsonld=ld,
+               atualizado=data_br(p.get("visto_em", agora_ts)), conferido_em=data_hora_br(p.get("visto_em", agora_ts)), imagem=(site["url"] + og[p["id"]]) if p["id"] in og else p["imagem"], jsonld=ld,
                subcat=next(((sc, w) for sc, w, _ in subcats.get(p["nicho"], []) if w in p.get("palavras", [])), None), _lastmod=p.get("visto_em", agora_ts),
                hist_tabela=sorted(h.items(), reverse=True)[:30],
                costuma=sorted(h.values())[len(h) // 2] if h else None)

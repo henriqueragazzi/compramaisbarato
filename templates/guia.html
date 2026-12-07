@@ -3,7 +3,7 @@
 <div class="bc"><a href="/">Início</a> › <a href="/n/{{ g.nicho }}/">{{ nichos[g.nicho].nome }}</a> › Guia</div>
 <article>
 <h1>{{ g.titulo }}</h1>
-<p class="meta">Atualizado em {{ atualizado }} · preços verificados automaticamente na Shopee</p>
+<p class="meta">Atualizado em {{ atualizado }} · preços conferidos na Shopee em {{ conferido }}</p>
 <div class="resposta">{{ g.resposta_curta }}</div>
 {% if faixas %}<p class="meta">Por faixa de preço: {% for t in faixas %}<a href="/guia/{{ g.slug }}/ate-{{ t }}-reais/">até R$ {{ t }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
 <p>{{ g.intro }}</p>

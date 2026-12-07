@@ -4,9 +4,16 @@
   <h1>{{ site.slogan }}</h1>
   <p>Guias diretos e ofertas da Shopee com preço atualizado várias vezes ao dia.</p>
   <form class="busca" action="/busca/" method="get"><input name="q" placeholder="Ex.: meu gato arranha o sofá, presente até R$50…" aria-label="O que você precisa?"><button>Buscar</button></form>
+  <p class="meta">Preços conferidos na Shopee em {{ conferido }} (horário de Brasília).</p>
   <div class="chips">{% for g in guias[:6] %}<a href="/guia/{{ g.slug }}/">{{ g.pergunta }}</a>{% endfor %}</div>
 </section>
 {% if black_friday %}<a href="/black-friday/" style="display:block;background:#111;color:#fff;border-radius:14px;padding:18px 20px;text-decoration:none;margin:10px 0 0"><b style="font-size:20px">🖤 Black Friday na Shopee</b><br><span style="opacity:.8">Só ofertas de produtos bem avaliados, sem desconto inflado →</span></a>{% endif %}
+<h2 class="sec">Como funciona</h2>
+<ol class="passos">
+  <li><b>Você diz o que precisa</b><br>Busque aqui, abra um guia ou peça no ChatGPT, Claude ou outro assistente (<a href="/conectar/">veja como</a>).</li>
+  <li><b>A gente filtra</b><br>Só entram produtos da Shopee com nota {{ filtros.nota_minima }}+ e muitas vendas, com o preço conferido a cada 3 horas e o histórico de preço.</li>
+  <li><b>Você compra na Shopee</b><br>O botão leva direto ao anúncio. O preço é o mesmo da loja; podemos ganhar uma comissão, sem custo extra para você.</li>
+</ol>
 {% include "pra_voce.html" %}
 <div id="vistos" hidden><h2 class="sec">👀 Vistos recentemente <a href="/favoritos/" style="font-size:14px;font-weight:400">ver favoritos →</a></h2><div class="grid" id="vistos-g"></div></div>
 <script>(function(){try{var v=JSON.parse(localStorage.getItem('cmb_vis')||'[]').slice(0,6);if(!v.length)return;
