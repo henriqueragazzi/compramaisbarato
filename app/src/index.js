@@ -126,6 +126,27 @@ async function contar(env, ctx, tipo, origem, itens) {
   ctx.waitUntil(env.DB.batch(itens.map((i) => stmt.bind(dia, tipo, origem, String(i)))).catch(() => {}));
 }
 
+// O que as pessoas pediram ao app no ChatGPT: texto da busca agregado por dia, sem nada que identifique quem buscou.
+// Números longos (telefone, CEP, documento) e e-mails são trocados por "#" antes de gravar.
+function limparBusca(texto) {
+  return String(texto || "")
+    .toLowerCase()
+    .replace(/[^\s@]+@[^\s@]+/g, "#")
+    .replace(/\d[\d.\-\s]{4,}\d/g, "#")
+    .replace(/\s+/g, " ")
+    .trim()
+    .slice(0, 100);
+}
+
+async function registrarBusca(env, ctx, ferramenta, texto, achou) {
+  const consulta = limparBusca(texto);
+  if (!env.DB || !consulta) return;
+  const stmt = env.DB.prepare(
+    "INSERT INTO buscas (dia,ferramenta,consulta,n,sem_resultado) VALUES (?1,?2,?3,1,?4) " +
+    "ON CONFLICT(dia,ferramenta,consulta) DO UPDATE SET n = n + 1, sem_resultado = sem_resultado + excluded.sem_resultado");
+  ctx.waitUntil(stmt.bind(hoje(), ferramenta, consulta, achou ? 0 : 1).run().catch(() => {}));
+}
+
 function linkCompra(env, req, id, origem) {
   const base = new URL(req.url).origin;
   return `${base}/ir/${encodeURIComponent(id)}?o=${origem}`;
@@ -139,6 +160,7 @@ async function chamarFerramenta(nome, args, env, ctx, req) {
     const achados = buscar(cat, String(args.consulta || ""), Number(args.preco_maximo) || 0, qtd);
     await contar(env, ctx, "mencao", "chatgpt", ["buscar_produtos"]);
     await contar(env, ctx, "resultado", "chatgpt", achados.map((p) => p.id));
+    await registrarBusca(env, ctx, "buscar_produtos", args.consulta, achados.length > 0);
     const produtos = achados.map((p) => ({
       id: p.id,
       nome: p.nome,
@@ -163,6 +185,7 @@ async function chamarFerramenta(nome, args, env, ctx, req) {
     const pontos = (g) => { const x = norm(g.pergunta + " " + g.titulo); return t.reduce((a, w) => a + (x.includes(w) ? 1 : 0), 0); };
     const guias = cat.guias.map((g) => [pontos(g), g]).filter((x) => x[0] > 0).sort((a, b) => b[0] - a[0]).slice(0, 3).map((x) => x[1]);
     await contar(env, ctx, "mencao", "chatgpt", ["guias_de_compra"]);
+    await registrarBusca(env, ctx, "guias_de_compra", args.pergunta, guias.length > 0);
     const porId = Object.fromEntries(cat.produtos.map((p) => [p.id, p]));
     const saida = guias.map((g) => ({
       titulo: g.titulo,

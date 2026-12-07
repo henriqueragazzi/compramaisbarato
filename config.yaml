@@ -46,6 +46,9 @@ nichos:
       - dispenser de detergente
       - rodo mágico
       - luminária led sensor
+      - utensílios de silicone cozinha
+      - taça de vidro diamond
+      - espelho orgânico
   pet:
     nome: "Pet"
     emoji: "🐾"
@@ -89,6 +92,7 @@ nichos:
       - suporte celular moto
       - capacete moto
       - multimídia carplay
+      - adaptador carplay sem fio
   presentes:
     nome: "Presentes"
     emoji: "🎁"
@@ -105,6 +109,29 @@ nichos:
       - perfume importado decant
       - caixa de som bluetooth
       - presente para pai
+      - massageador de pescoço
+      - power bank
+      - pulseira smartwatch
+      - microfone karaokê bluetooth
+      - rádio portátil
+
+  beleza:
+    nome: "Beleza e perfumaria"
+    curto: "Beleza"
+    emoji: "💄"
+    palavras:
+      - body splash
+      - kit hidratante body splash
+      - perfume árabe
+      - kit perfume presente
+      - organizador de maquiagem giratório
+      - cílios postiços
+      - kit skincare
+      - escova secadora
+      - prancha de cabelo
+      - kit maquiagem
+      - esponja de maquiagem
+      - necessaire
 
   moveis:
     nome: "Móveis e eletrodomésticos"

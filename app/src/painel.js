@@ -59,12 +59,14 @@ async function dados(env) {
     "SELECT item, nome, nicho, SUM(qtd) AS qtd, SUM(comissao) AS comissao FROM vendas_itens WHERE dia >= ?1 GROUP BY item ORDER BY comissao DESC LIMIT 15", d30);
   const paginas = await tentar(env,
     "SELECT item, SUM(n) AS n FROM eventos WHERE tipo='visita' AND dia >= ?1 GROUP BY item ORDER BY n DESC LIMIT 10", d30);
+  const buscas = await tentar(env,
+    "SELECT consulta, SUM(n) AS n, SUM(sem_resultado) AS sem FROM buscas WHERE dia >= ?1 GROUP BY consulta ORDER BY n DESC LIMIT 30", d30);
   let nomes = {};
   try {
     const cat = await (await fetch(`${env.SITE_URL}/api/catalogo.json?v=${Math.floor(Date.now() / 900000)}`)).json();
     for (const p of cat.produtos) nomes[p.id] = { nome: p.nome, slug: p.slug };
   } catch {}
-  return new Response(JSON.stringify({ gerado_em: new Date().toISOString(), eventos, vendas, topCliques, topVendas, paginas, nomes }),
+  return new Response(JSON.stringify({ gerado_em: new Date().toISOString(), eventos, vendas, topCliques, topVendas, paginas, buscas, nomes }),
     { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
 }
 
@@ -109,6 +111,7 @@ a{color:inherit}.vazio{color:var(--mut);font-size:13px;padding:8px 0}
  <div class="c"><h2>Produtos mais clicados (30 dias)</h2><div id="tc"></div></div>
  <div class="c"><h2>Produtos que mais renderam (30 dias)</h2><div id="tv"></div></div>
 </div>
+<div class="c"><h2>O que pediram no ChatGPT (30 dias)</h2><div id="tb"></div></div>
 <div class="c"><h2>De onde vêm as visitas (período)</h2><div id="ov"></div></div>
 <div class="sub">Cliques de robôs ficam de fora. Vendas e comissão vêm do relatório de afiliados da Shopee (estimado, atualizado a cada 3 horas). Visitas contam só quem abre o site num navegador.</div>
 </main>
@@ -157,6 +160,8 @@ function render(){
  document.getElementById("tc").innerHTML=tc.length?'<table><tr><th>Produto</th><th>Origem</th><th class="n">Cliques</th></tr>'+tc.map(t=>{const p=D.nomes[t.item];
   return '<tr><td>'+(p?'<a href="https://www.compramaisbarato.com.br/p/'+esc(p.slug)+'/" target="_blank">'+esc(p.nome.slice(0,60))+'</a>':esc(t.item))+'</td><td>'+Object.entries(t.o).map(([k,v])=>(ORIG[k]||k)+' '+v).join(", ")+'</td><td class="n">'+num(t.n)+'</td></tr>'}).join("")+'</table>':'<div class="vazio">Ainda sem cliques.</div>';
  document.getElementById("tv").innerHTML=D.topVendas.length?'<table><tr><th>Produto</th><th class="n">Qtd</th><th class="n">Comissão</th></tr>'+D.topVendas.map(t=>'<tr><td>'+esc(t.nome.slice(0,60))+'<br><span style="color:var(--mut);font-size:12px">'+esc(t.nicho)+'</span></td><td class="n">'+num(t.qtd)+'</td><td class="n">'+brl(t.comissao)+'</td></tr>').join("")+'</table>':'<div class="vazio">Ainda sem vendas registradas.</div>';
+ const B=D.buscas||[];
+ document.getElementById("tb").innerHTML=B.length?'<table><tr><th>Busca</th><th class="n">Vezes</th><th class="n">Sem resultado</th></tr>'+B.map(b=>'<tr><td>'+esc(b.consulta)+'</td><td class="n">'+num(b.n)+'</td><td class="n">'+(b.sem?'<b style="color:var(--s1)">'+num(b.sem)+'</b>':'')+'</td></tr>').join("")+'</table>':'<div class="vazio">Ainda sem buscas registradas. Começa a contar a partir de 07/12/2026.</div>';
  const ov=Object.entries(sv).map(([k,o])=>[k,Object.values(o).reduce((a,b)=>a+b,0)]).sort((a,b)=>b[1]-a[1]);
  document.getElementById("ov").innerHTML=ov.length?'<table>'+ov.map(([k,n])=>'<tr><td><i style="display:inline-block;width:10px;height:10px;border-radius:2px;background:'+(COR[k]||"var(--s1)")+';margin-right:6px"></i>'+(ORIG[k]||k)+'</td><td class="n">'+num(n)+'</td><td class="n">'+(vis?(n/vis*100).toFixed(0):0)+'%</td></tr>').join("")+'</table>':'<div class="vazio">Ainda sem visitas registradas.</div>';
 }

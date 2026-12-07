@@ -12,6 +12,17 @@ CREATE TABLE IF NOT EXISTS eventos (
 CREATE TABLE IF NOT EXISTS vendas (dia TEXT PRIMARY KEY, pedidos INTEGER, itens INTEGER, comissao REAL, valor REAL, atualizado TEXT);
 CREATE TABLE IF NOT EXISTS vendas_itens (dia TEXT, item TEXT, nome TEXT, nicho TEXT, qtd INTEGER, comissao REAL, PRIMARY KEY (dia, item));
 
+-- O que as pessoas pediram ao app no ChatGPT, agregado por dia (sem nada que identifique quem buscou).
+-- sem_resultado = quantas dessas buscas não acharam nada no catálogo (sinal de produto que falta).
+CREATE TABLE IF NOT EXISTS buscas (
+  dia TEXT NOT NULL,
+  ferramenta TEXT NOT NULL, -- buscar_produtos | guias_de_compra
+  consulta TEXT NOT NULL,
+  n INTEGER NOT NULL DEFAULT 0,
+  sem_resultado INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (dia, ferramenta, consulta)
+);
+
 -- Limpeza única (idempotente): em 25/11/2026 um robô com cara de navegador abriu ~1.470 links /ir/ do site
 -- de uma vez. Esses cliques passam para clique_robo. Depois da primeira execução não sobra nada para mover.
 INSERT INTO eventos (dia, tipo, origem, item, n)
