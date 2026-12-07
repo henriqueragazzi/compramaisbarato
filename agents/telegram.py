@@ -4,11 +4,13 @@ Posta no seu canal as melhores ofertas novas (menor preço em 30 dias ou queda f
 sem repetir o mesmo produto em 7 dias. Crie o bot no @BotFather e adicione-o como admin do canal.
 Variáveis: TELEGRAM_BOT_TOKEN, TELEGRAM_CANAL (ex.: @meucanal)
 Uso: python agents/telegram.py --max 5
+     python agents/telegram.py --fila   (1 post a cada ~1h30, das 8h às 23h de Brasília; roda pelo bot.yml)
 """
 import argparse
 import html
 import os
 import time
+from datetime import datetime, timedelta, timezone
 
 import requests
 
@@ -21,7 +23,32 @@ def brl(v):
     return f"R$ {v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
 
 
-def rodar(maximo=5):
+BRASILIA = timezone(timedelta(hours=-3))
+INTERVALO_MIN = 85  # minutos entre posts na fila (o agendador do GitHub atrasa uns minutos)
+
+
+def hora_de_postar(postados, agora):
+    hora = datetime.fromtimestamp(agora, BRASILIA).hour
+    if not 8 <= hora < 23:
+        return False, f"fora do horário ({hora}h em Brasília)"
+    ultimo = max(postados.values(), default=0)
+    if agora - ultimo < INTERVALO_MIN * 60:
+        return False, f"último post há {int((agora - ultimo) / 60)} min"
+    return True, ""
+
+
+def enviar(token, dados, tentativas=3):
+    """Envia com novas tentativas: a conexão com o Telegram às vezes cai (connection reset)."""
+    for i in range(tentativas):
+        try:
+            return requests.post(f"https://api.telegram.org/bot{token}/sendPhoto", timeout=30, data=dados)
+        except (requests.ConnectionError, requests.Timeout) as e:
+            print(f"  (Telegram: {str(e)[:100]} — tentando de novo)")
+            time.sleep(5 * (i + 1))
+    return None
+
+
+def rodar(maximo=5, fila=False):
     from tg import token as _token
     token = _token()
     cfg_site = config()["site"]
@@ -33,8 +60,15 @@ def rodar(maximo=5):
     postados = ler_json(POSTADOS, {})
     agora = time.time()
     postados = {k: v for k, v in postados.items() if agora - v < 7 * 86400}
+    if fila:
+        ok, motivo = hora_de_postar(postados, agora)
+        if not ok:
+            print(f"Fila do Telegram: sem post agora ({motivo}).")
+            return
+        maximo = 1
     cands = [p for p in produtos.values() if p["id"] not in postados and (p.get("menor_30d") or p.get("queda", 0) >= 15 or p["desconto"] >= 40)]
-    cands.sort(key=lambda p: -(p["score"] + p.get("queda", 0)))
+    # primeiro os que estão no menor preço dos últimos 30 dias
+    cands.sort(key=lambda p: (not p.get("menor_30d"), -(p["score"] + p.get("queda", 0))))
     for p in cands[:maximo]:
         selo = "📉 MENOR PREÇO EM 30 DIAS\n" if p.get("menor_30d") else ""
         antigo = f"<s>{brl(p['preco_antigo'])}</s> " if p.get("preco_antigo") else ""
@@ -46,13 +80,12 @@ def rodar(maximo=5):
         texto = (f"{selo}<b>{html.escape(p['nome'][:120])}</b>\n\n{antigo}Por <b>{brl(p['preco'])}</b>"
                  f"{desc}{costuma_txt}\n⭐ {p['nota']} · {p['vendas']} vendidos\n\n"
                  f"🛒 {html.escape(link)}\n📊 Histórico de preço: {html.escape(site)}/p/{p['slug']}/")
-        r = requests.post(f"https://api.telegram.org/bot{token}/sendPhoto", timeout=30,
-                          data={"chat_id": canal, "photo": p["imagem"], "caption": texto[:1024], "parse_mode": "HTML"})
-        if r.ok:
+        r = enviar(token, {"chat_id": canal, "photo": p["imagem"], "caption": texto[:1024], "parse_mode": "HTML"})
+        if r is not None and r.ok:
             postados[p["id"]] = agora
             print(f"  ✓ {p['nome'][:60]}")
         else:
-            print(f"  ! {r.text[:200]}")
+            print(f"  ! {r.text[:200] if r is not None else 'sem conexão com o Telegram'}")
         time.sleep(3)
     salvar_json(POSTADOS, postados)
 
@@ -60,4 +93,6 @@ def rodar(maximo=5):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--max", type=int, default=5)
-    rodar(ap.parse_args().max)
+    ap.add_argument("--fila", action="store_true", help="posta no máximo 1, respeitando horário e intervalo")
+    a = ap.parse_args()
+    rodar(a.max, a.fila)

@@ -49,9 +49,12 @@ jobs:
       - name: Responder mensagens
         if: steps.check.outputs.ok == 'true'
         run: python agents/bot.py
+      - name: Fila do canal (1 oferta a cada ~1h30, 8h–23h de Brasília)
+        if: steps.check.outputs.ok == 'true'
+        run: python agents/telegram.py --fila || echo "::warning::post do canal falhou"
       - name: Salvar
         if: steps.check.outputs.ok == 'true'
         run: |
           git config user.name "robo" && git config user.email "robo@users.noreply.github.com"
-          git add data/alertas.enc 2>/dev/null && git commit -qm "bot $(date -u +%F-%H%M)" || exit 0
+          git add data/alertas.enc data/telegram_postados.json 2>/dev/null; git commit -qm "bot $(date -u +%F-%H%M)" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done

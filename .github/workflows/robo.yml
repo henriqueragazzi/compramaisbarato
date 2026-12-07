@@ -92,9 +92,7 @@ jobs:
           fi
           python agents/videos.py || echo "::warning::vídeos falharam"
 
-      - name: Telegram
-        if: steps.check.outputs.ok == 'true' && env.TELEGRAM_BOT_TOKEN != '' && github.event.schedule != '41 12 * * 1'
-        run: python agents/telegram.py --max 4
+      # Telegram: agora em fila (1 post a cada ~1h30), postado pelo bot.yml
 
       - name: Monitor de IA e comissões (semanal)
         if: steps.check.outputs.ok == 'true' && github.event.schedule == '41 12 * * 1'
