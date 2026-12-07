@@ -45,13 +45,26 @@ def candidatos(produtos, item, nicho):
     for p in produtos.values():
         if nicho != "presentes" and p["nicho"] != nicho:
             continue
-        nome = norm(p["nome"] + " " + " ".join(p.get("palavras", [])))
-        if not any(t in nome for t in termos):
+        no_nome = any(t in norm(p["nome"]) for t in termos)
+        nas_palavras = any(t in norm(" ".join(p.get("palavras", []))) for t in termos)
+        if not (no_nome or nas_palavras):
             continue
         if teto and p["preco"] > teto:
             continue
-        achados.append(p)
-    return sorted(achados, key=lambda p: -p["score"])[:12]
+        achados.append((no_nome, p))
+    # primeiro os produtos cujo NOME casa com a busca (a palavra de busca da Shopee também traz acessórios)
+    return [p for _, p in sorted(achados, key=lambda x: (not x[0], -x[1]["score"]))][:12]
+
+
+def nao_citadas():
+    """Perguntas em que o último monitor de IA (com resposta válida) não encontrou o site."""
+    arquivos = sorted((RAIZ / "data" / "monitor").glob("*.json"), reverse=True)
+    for arq in arquivos:
+        linhas = ler_json(arq, [])
+        validas = [l for l in linhas if any(isinstance(v, dict) and "citado" in v for v in l.values())]
+        if validas:
+            return {l["pergunta"] for l in validas if not any(isinstance(v, dict) and v.get("citado") for v in l.values())}
+    return set()
 
 
 def precisa_reescrever(guia, produtos, forcar):
@@ -68,8 +81,11 @@ def rodar(maximo=15, forcar=False, minutos=0):
     perguntas = yaml.safe_load((RAIZ / "perguntas.yaml").read_text(encoding="utf-8"))
     produtos = ler_json(PRODUTOS, {})
     feitos = 0
-    for nicho, itens in perguntas.items():
-        for item in itens:
+    # ordem: perguntas ainda sem guia, depois as que o monitor de IA mostrou que não citam o site, depois o resto
+    prioridade = nao_citadas()
+    fila = [(nicho, item) for nicho, itens in perguntas.items() for item in itens]
+    fila.sort(key=lambda x: ((GUIAS / f"{slug(x[1]['pergunta'])}.json").exists(), x[1]["pergunta"] not in prioridade))
+    for nicho, item in fila:
             if feitos >= maximo:
                 print(f"Limite de {maximo} guias nesta rodada.")
                 return

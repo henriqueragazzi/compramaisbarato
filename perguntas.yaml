@@ -29,6 +29,19 @@ presentes:
   - {pergunta: "Presente para quem gosta de cozinhar", busca: [cozinha, kit, garrafa]}
   - {pergunta: "Lembrancinha de Natal barata para colegas de trabalho", busca: [caneca, chaveiro, kit], ate: 25}
   - {pergunta: "Amigo secreto até 50 reais", busca: [presente, caneca, kit, luminária], ate: 50}
+  # subcategorias com 8+ produtos (dez/2026)
+  - {pergunta: "Caneca personalizada para presente", busca: ["caneca"], ate: 60}
+  - {pergunta: "Luminária decorativa para presente", busca: ["luminária"], ate: 100}
+  - {pergunta: "Kit churrasco para presente de homem", busca: ["churrasco", "kit churrasco"]}
+  - {pergunta: "Qual a melhor caixa de som bluetooth até 150 reais?", busca: ["caixa de som"], ate: 150}
+  - {pergunta: "Massageador de pescoço funciona? Qual comprar", busca: ["massageador"]}
+  - {pergunta: "Qual o melhor power bank barato?", busca: ["power bank", "carregador portátil"]}
+  - {pergunta: "Pulseira para smartwatch: qual comprar?", busca: ["pulseira"]}
+  - {pergunta: "Microfone de karaokê bluetooth para presente", busca: ["microfone"]}
+  - {pergunta: "Rádio portátil bom e barato", busca: ["rádio"]}
+  - {pergunta: "Kit vinho para presente", busca: ["vinho", "saca rolha", "abridor"]}
+  - {pergunta: "Mini projetor vale a pena?", busca: ["projetor"]}
+  - {pergunta: "Fone de ouvido infantil para presente", busca: ["fone"]}
 
 natal:
   - {pergunta: "Qual árvore de Natal comprar: tamanho e modelo ideais", busca: [árvore de natal]}
@@ -45,6 +58,10 @@ natal:
   - {pergunta: "Papai Noel decorativo: qual comprar", busca: [papai noel]}
   - {pergunta: "Guirlanda de Natal para porta: qual escolher", busca: [guirlanda]}
   - {pergunta: "Cortina de LED de Natal para janela: vale a pena?", busca: [cortina de led, pisca]}
+  # subcategorias com 8+ produtos (dez/2026)
+  - {pergunta: "Pisca-pisca de Natal bom e barato", busca: ["pisca", "cascata"], ate: 50}
+  - {pergunta: "Enfeite de Natal bonito e barato", busca: ["enfeite"], ate: 50}
+  - {pergunta: "Papai Noel decorativo bonito e barato", busca: ["papai noel"], ate: 80}
 
 moveis:
   - {pergunta: "Melhor purificador de água para casa custo-benefício", busca: [purificador]}
@@ -62,6 +79,21 @@ moveis:
   - {pergunta: "Liquidificador potente e barato", busca: [liquidificador]}
   - {pergunta: "Cafeteira elétrica: qual comprar", busca: [cafeteira]}
   - {pergunta: "Micro-ondas bom e barato", busca: [micro-ondas, microondas]}
+  # subcategorias com 8+ produtos (dez/2026)
+  - {pergunta: "Qual o melhor purificador de água?", busca: ["purificador"]}
+  - {pergunta: "Guarda-roupa de solteiro bom e barato", busca: ["guarda roupa", "guarda-roupa"], ate: 800}
+  - {pergunta: "Guarda-roupa de casal: qual comprar?", busca: ["guarda roupa casal", "guarda-roupa casal", "guarda roupa", "guarda-roupa"]}
+  - {pergunta: "Ar-condicionado split custo-benefício", busca: ["ar condicionado", "ar-condicionado", "split"]}
+  - {pergunta: "Sofá retrátil bom e barato", busca: ["sofá"]}
+  - {pergunta: "Rack para TV bonito e barato", busca: ["rack"]}
+  - {pergunta: "Cômoda: qual comprar para quarto?", busca: ["cômoda"]}
+  - {pergunta: "Ventilador de coluna: qual o melhor?", busca: ["ventilador"]}
+  - {pergunta: "Colchão inflável casal vale a pena?", busca: ["colchão inflável", "colchão"]}
+  - {pergunta: "Quadros decorativos para sala baratos", busca: ["quadro"]}
+  - {pergunta: "Qual a melhor cadeira gamer custo-benefício?", busca: ["cadeira gamer"]}
+  - {pergunta: "Qual a melhor air fryer custo-benefício?", busca: ["air fryer", "fritadeira"]}
+  - {pergunta: "Panela elétrica de arroz: qual comprar?", busca: ["panela elétrica", "panela de arroz", "arrozeira"]}
+  - {pergunta: "Qual a melhor batedeira planetária?", busca: ["batedeira planetária"]}
 
 casa:
   - {pergunta: "Qual o melhor mop giratório para comprar?", busca: [mop]}
@@ -79,6 +111,25 @@ casa:
   - {pergunta: "Cabide de veludo vale a pena?", busca: [cabide]}
   - {pergunta: "Utilidades domésticas baratas que facilitam a vida", busca: [organizador, dispenser, escova], ate: 50}
   - {pergunta: "Tapete antiderrapante para banheiro, qual comprar?", busca: [tapete antiderrapante, tapete banheiro]}
+  # subcategorias com 8+ produtos (dez/2026)
+  - {pergunta: "Qual o melhor organizador de armário?", busca: ["organizador de armário", "organizador de guarda roupa", "colmeia organizadora"]}
+  - {pergunta: "Mop giratório bom e barato", busca: ["mop giratório", "mop"], ate: 100}
+  - {pergunta: "Qual o melhor jogo de lençol casal?", busca: ["lençol casal", "jogo de lençol"]}
+  - {pergunta: "Cabide de veludo bom e barato", busca: ["cabide"], ate: 80}
+  - {pergunta: "Qual o melhor umidificador de ar para quarto?", busca: ["umidificador"]}
+  - {pergunta: "Potes herméticos bons e baratos", busca: ["pote hermético", "potes herméticos", "pote de vidro"]}
+  - {pergunta: "Dispenser de detergente para pia: qual comprar?", busca: ["dispenser", "porta detergente"]}
+  - {pergunta: "Luminária LED com sensor de presença boa e barata", busca: ["sensor de presença", "luminária led", "luminária com sensor"], ate: 60}
+  - {pergunta: "Utensílios de silicone para cozinha: qual kit comprar?", busca: ["silicone"]}
+  - {pergunta: "Espelho orgânico bom e barato", busca: ["espelho orgânico", "espelho"], ate: 150}
+  - {pergunta: "Itens de mesa posta bonitos e baratos", busca: ["sousplat", "porta guardanapo", "jogo americano", "mesa posta"], ate: 60}
+  - {pergunta: "Qual o melhor jogo de toalha de banho?", busca: ["toalha de banho", "jogo de toalha"]}
+  - {pergunta: "Varal de chão bom e barato", busca: ["varal"], ate: 120}
+  - {pergunta: "Lixeira inox com pedal: qual comprar?", busca: ["lixeira"]}
+  - {pergunta: "Fita LED para quarto boa e barata", busca: ["fita led"], ate: 60}
+  - {pergunta: "Qual o melhor organizador de sapatos?", busca: ["sapateira", "organizador de sapato"]}
+  - {pergunta: "Garrafa de água de 2 litros boa e barata", busca: ["garrafa"], ate: 60}
+  - {pergunta: "Qual o melhor escorredor de louça?", busca: ["escorredor"]}
 
 pet:
   - {pergunta: "Como fazer o gato parar de arranhar o sofá?", busca: [arranhador]}
@@ -93,6 +144,22 @@ pet:
   - {pergunta: "Cama para gato ou cachorro: qual comprar?", busca: [cama pet, caminha]}
   - {pergunta: "Coleira com GPS para cachorro funciona?", busca: [gps, rastreador]}
   - {pergunta: "Presente para quem tem pet", busca: [pet, gato, cachorro], ate: 100}
+  # subcategorias com 8+ produtos (dez/2026)
+  - {pergunta: "Qual o melhor arranhador para gato?", busca: ["arranhador"]}
+  - {pergunta: "Fonte de água para gato vale a pena?", busca: ["fonte", "bebedouro"]}
+  - {pergunta: "Comedouro lento para cachorro: qual comprar?", busca: ["comedouro lento", "comedouro interativo", "tapete lambedor"]}
+  - {pergunta: "Qual a melhor caixa de areia para gato?", busca: ["caixa de areia", "banheiro para gato", "sanitário"]}
+  - {pergunta: "Peitoral para cachorro bom e barato", busca: ["peitoral"], ate: 60}
+  - {pergunta: "Brinquedo interativo para cachorro: qual comprar?", busca: ["brinquedo", "mordedor"]}
+  - {pergunta: "Escova tira pelo de pet: qual a melhor?", busca: ["escova", "tira pelo", "removedor de pelos"]}
+  - {pergunta: "Brinquedo para gato bom e barato", busca: ["brinquedo", "varinha", "bolinha"], ate: 40}
+  - {pergunta: "Comedouro automático para gato e cachorro vale a pena?", busca: ["comedouro automático", "alimentador", "comedouro inteligente", "automático"]}
+  - {pergunta: "Qual a melhor areia sanitária para gato?", busca: ["areia"]}
+  - {pergunta: "Roupa para cachorro de frio boa e barata", busca: ["roupa", "casaco", "moletom"], ate: 60}
+  - {pergunta: "Qual o melhor shampoo para cachorro?", busca: ["shampoo"]}
+  - {pergunta: "Casinha para gato: qual comprar?", busca: ["casinha", "toca"]}
+  - {pergunta: "Escada para cachorro subir na cama ou sofá", busca: ["escada", "rampa"]}
+  - {pergunta: "Bolsa de transporte para pet: qual a melhor?", busca: ["bolsa de transporte", "bolsa pet", "mochila pet", "bolsa transporte"]}
 
 carro:
   - {pergunta: "Qual o melhor suporte de celular para carro que não cai?", busca: [suporte celular carro, suporte veicular]}
@@ -107,6 +174,17 @@ carro:
   - {pergunta: "Central multimídia com CarPlay barata vale a pena?", busca: [multimídia, carplay]}
   - {pergunta: "Capa de banco de carro: qual comprar?", busca: [capa de banco]}
   - {pergunta: "Presente para quem gosta de carro", busca: [carro, automotivo], ate: 150}
+  # subcategorias com 8+ produtos (dez/2026)
+  - {pergunta: "Carregador veicular turbo bom e barato", busca: ["carregador veicular", "carregador de carro", "carregador automotivo"], ate: 80}
+  - {pergunta: "Organizador de porta-malas: qual comprar?", busca: ["porta malas", "porta-malas"]}
+  - {pergunta: "Compressor de ar portátil para carro vale a pena?", busca: ["compressor"]}
+  - {pergunta: "Capa de banco de carro boa e barata", busca: ["capa de banco", "capa banco"]}
+  - {pergunta: "Kit de limpeza automotiva: o que comprar?", busca: ["limpeza automotiva", "cera", "shampoo automotivo", "kit limpeza", "pano de microfibra"]}
+  - {pergunta: "Capacete de moto bom e barato", busca: ["capacete"], ate: 400}
+  - {pergunta: "Central multimídia com CarPlay: qual comprar?", busca: ["multimídia", "multimidia", "carplay"]}
+  - {pergunta: "Adaptador CarPlay sem fio funciona?", busca: ["carplay sem fio", "adaptador carplay", "android auto"]}
+  - {pergunta: "Película insulfilm para carro: qual comprar?", busca: ["insulfilm", "película"]}
+  - {pergunta: "Sensor de estacionamento vale a pena?", busca: ["sensor de estacionamento", "sensor de ré", "sensor"]}
 
 beleza:
   - {pergunta: "Qual o melhor body splash barato que fixa?", busca: [body splash]}
@@ -116,6 +194,18 @@ beleza:
   - {pergunta: "Kit de maquiagem completo barato", busca: [kit maquiagem, maquiagem]}
   - {pergunta: "Protetor solar facial bom e barato", busca: [protetor solar]}
   - {pergunta: "Organizador de maquiagem: qual comprar?", busca: [organizador de maquiagem]}
+  # subcategorias com 8+ produtos (dez/2026)
+  - {pergunta: "Kit body splash e hidratante para presente", busca: ["body splash", "hidratante"]}
+  - {pergunta: "Kit perfume para presente bom e barato", busca: ["perfume"], ate: 100}
+  - {pergunta: "Organizador de maquiagem giratório: qual comprar?", busca: ["organizador", "giratório"]}
+  - {pergunta: "Cílios postiços bons e baratos", busca: ["cílios"]}
+  - {pergunta: "Qual a melhor prancha de cabelo?", busca: ["prancha", "chapinha"]}
+  - {pergunta: "Esponja de maquiagem boa e barata", busca: ["esponja"]}
+  - {pergunta: "Necessaire para viagem: qual comprar?", busca: ["necessaire", "nécessaire"]}
+  - {pergunta: "Qual o melhor protetor solar facial?", busca: ["protetor solar"]}
+  - {pergunta: "Kit de pincel de maquiagem bom e barato", busca: ["pincel"]}
+  - {pergunta: "Kit de esmalte em gel para iniciantes", busca: ["esmalte em gel", "cabine", "gel"]}
+  - {pergunta: "Perfume masculino bom e barato", busca: ["perfume masculino", "perfume"], ate: 120}
 
 tecnologia:
   - {pergunta: "Qual o melhor fone bluetooth barato?", busca: [fone bluetooth, fone tws, fone sem fio], ate: 150}
@@ -126,6 +216,14 @@ tecnologia:
   - {pergunta: "Suporte de notebook vale a pena?", busca: [suporte notebook]}
   - {pergunta: "TV box: qual comprar para deixar a TV smart?", busca: [tv box, smart tv box]}
   - {pergunta: "Lâmpada inteligente wifi: qual a melhor?", busca: [lâmpada inteligente]}
+  # subcategorias com 8+ produtos (dez/2026)
+  - {pergunta: "Capinha de celular boa e barata", busca: ["capinha", "capa"], ate: 40}
+  - {pergunta: "Película de celular: qual a melhor?", busca: ["película"]}
+  - {pergunta: "Hub USB-C: qual comprar?", busca: ["hub"]}
+  - {pergunta: "Roteador wi-fi bom e barato", busca: ["roteador"]}
+  - {pergunta: "Qual o melhor SSD custo-benefício?", busca: ["ssd"]}
+  - {pergunta: "Tablet barato que vale a pena", busca: ["tablet"], ate: 800}
+  - {pergunta: "Console retrô vale a pena?", busca: ["console", "videogame", "retrô"]}
 
 esporte:
   - {pergunta: "O que comprar para treinar em casa?", busca: [halteres, elástico, tapete de yoga, corda de pular]}
@@ -133,9 +231,19 @@ esporte:
   - {pergunta: "Garrafa de água para academia: qual comprar?", busca: [garrafa academia, garrafa]}
   - {pergunta: "Barraca de camping barata para iniciantes", busca: [barraca]}
   - {pergunta: "Cadeira de praia leve e resistente", busca: [cadeira de praia]}
+  # subcategorias com 8+ produtos (dez/2026)
+  - {pergunta: "Elástico extensor para treinar em casa", busca: ["elástico", "extensor", "faixa elástica"]}
+  - {pergunta: "Mochila de trilha: qual comprar?", busca: ["mochila"]}
+  - {pergunta: "Barraca de camping boa e barata", busca: ["barraca"]}
+  - {pergunta: "Tênis de corrida bom e barato", busca: ["tênis"]}
 
 bebe:
   - {pergunta: "Brinquedo educativo para bebê de 1 ano", busca: [brinquedo educativo, blocos, montar]}
   - {pergunta: "Tapete de atividades para bebê vale a pena?", busca: [tapete de atividades, tapete bebê]}
   - {pergunta: "Mochila escolar infantil resistente e barata", busca: [mochila escolar, mochila infantil]}
   - {pergunta: "Presente para criança de 5 anos", busca: [brinquedo, blocos, fantasia, educativo], ate: 150}
+  # subcategorias com 8+ produtos (dez/2026)
+  - {pergunta: "Babador de silicone vale a pena?", busca: ["babador"]}
+  - {pergunta: "Mochila escolar infantil boa e barata", busca: ["mochila"]}
+  - {pergunta: "Blocos de montar para criança: qual comprar?", busca: ["blocos", "bloco de montar", "lego"]}
+  - {pergunta: "Luminária infantil para quarto de bebê", busca: ["luminária", "abajur"]}
