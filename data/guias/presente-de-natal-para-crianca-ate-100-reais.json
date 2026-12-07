@@ -1,58 +1,57 @@
 {
- "titulo": "Presentes de Natal para criança até R$ 100",
- "resposta_curta": "Para criança com orçamento de até R$ 100, o Jogo de Xadrez Magnético de Madeira (R$ 47,90, nota 5.0) é a escolha mais completa. Se quiser gastar menos, o Livro de Colorir Ursinhos sai por R$ 8,00 e o Squishy de Queijo por R$ 29,00, que também é muito vendido.",
- "intro": "Esta seleção reúne brinquedos educativos, sensoriais e criativos que cabem no orçamento. A lista enviada tem poucas opções voltadas a crianças, então incluí só produtos que fazem sentido como presente infantil. Confira a faixa etária indicada na página de cada anúncio antes de comprar.",
+ "titulo": "Presentes de Natal 2026 para criança até R$ 100",
+ "resposta_curta": "Para criança até R$ 100, a escolha mais vendida é a Mini Caixa de Som Bluetooth Infantil com Karaokê, por R$ 30,49, com mais de 7 mil vendas e nota 4.8. Se a criança prefere jogos, o Xadrez Magnético de Madeira (R$ 47,90, nota 5.0) e o Jogo de Palavras Quick (R$ 39,90) são boas opções. Para um presente de menor valor, o kit com 2 bolsas térmicas infantis custa R$ 10,45.",
+ "intro": "Escolher presente para criança sem gastar demais é mais fácil quando você define primeiro o tipo de brincadeira que ela gosta. A seleção abaixo reúne opções de música, tabuleiro e itens práticos, com preços entre R$ 10,45 e R$ 47,90. Confira sempre a faixa etária indicada no anúncio antes de comprar.",
  "escolhas": [
   {
+   "id": "58270008987",
+   "rotulo": "Mais vendido",
+   "porque": "Mini caixa de som Bluetooth com karaokê, com opção de 1 ou 2 microfones, por R$ 30,49. Tem mais de 7 mil vendas e nota 4.8.",
+   "ideal_para": "Crianças que gostam de música e de cantar em casa ou em festas."
+  },
+  {
    "id": "23694205380",
-   "rotulo": "Melhor escolha geral",
-   "porque": "Jogo de xadrez magnético de madeira, portátil, com 30 peças, pensado como brinquedo educativo para interação. Tem nota 5.0 e 593 vendidos.",
-   "ideal_para": "Crianças que gostam de jogos de estratégia e de atividades para fazer junto com adultos ou colegas."
+   "rotulo": "Melhor avaliado e educativo",
+   "porque": "Xadrez magnético de madeira, portátil, com 30 peças, por R$ 47,90. Tem nota 5.0 e 667 vendidos.",
+   "ideal_para": "Crianças que estão começando no xadrez ou que gostam de jogos de tabuleiro para levar em viagens."
   },
   {
-   "id": "22499534433",
-   "rotulo": "Brinquedo educativo com mais peças",
-   "porque": "Jogo de pesca magnético de madeira com 82 peças, descrito como material educativo no estilo Montessori. Nota 4.9 e 453 vendidos.",
-   "ideal_para": "Crianças pequenas e em idade pré-escolar que gostam de brincadeiras manuais e de coordenação."
+   "id": "22298568813",
+   "rotulo": "Para brincar em família",
+   "porque": "Jogo de palavras Quick, versão em português, para pais e filhos, por R$ 39,90. Tem nota 4.9 e 1.556 vendidos.",
+   "ideal_para": "Famílias que querem uma brincadeira para jogar juntos."
   },
   {
-   "id": "55315796592",
-   "rotulo": "Mais vendido da lista infantil",
-   "porque": "Squishy em formato de queijo, macio para apertar, descrito como antiestresse e sensorial. Nota 4.8 e 2133 vendidos, o maior volume de vendas entre as opções para criança.",
-   "ideal_para": "Presente de baixo custo e fácil de embrulhar, para crianças que gostam de brinquedos para apertar."
-  },
-  {
-   "id": "58219336682",
-   "rotulo": "Opção mais barata",
-   "porque": "Livro de colorir com ursinhos, formato A5, 50 folhas de 180g. Nota 4.9 e 1419 vendidos.",
-   "ideal_para": "Quem quer um presente simples, criativo e de baixo custo, para crianças que gostam de desenhar e colorir."
+   "id": "22394188050",
+   "rotulo": "Mais barato",
+   "porque": "Kit com 2 bolsas térmicas portáteis tipo lancheira infantil, por R$ 10,45. Tem nota 4.9 e 1.065 vendidos.",
+   "ideal_para": "Presentes de menor valor ou para quem precisa de algo útil para a escola e passeios."
   }
  ],
  "como_escolher": [
-  "Confira a faixa etária recomendada no anúncio, porque peças pequenas podem não ser adequadas para crianças menores.",
-  "Para bebês e crianças muito pequenas, prefira brinquedos maiores e sem peças soltas que possam ser engolidas.",
-  "Produtos de madeira e magnéticos costumam exigir supervisão, principalmente com peças pequenas.",
-  "Considere o interesse da criança: jogos de estratégia, atividades manuais e brinquedos sensoriais atendem perfis diferentes.",
-  "Se o orçamento permitir, dê preferência a um presente que estimule a criança a brincar com outras pessoas."
+  "Pense no gosto da criança: música, jogos de tabuleiro ou algo para usar no dia a dia.",
+  "Confira a faixa etária recomendada no anúncio antes de comprar, principalmente para peças pequenas.",
+  "Veja o prazo de entrega, já que estamos perto do Natal, e compre com folga.",
+  "Compare o preço final com frete, pois o valor do produto nem sempre inclui a entrega."
  ],
  "faq": [
   {
-   "q": "Qual a faixa etária ideal para esses presentes?",
-   "a": "Os nomes dos produtos não informam a idade mínima. Consulte a descrição e a faixa etária indicada na página do anúncio antes de comprar."
+   "q": "Qual presente é melhor para criança pequena?",
+   "a": "Procure itens com peças grandes e faixa etária indicada no anúncio. Brinquedos sensoriais, como o squishy, costumam agradar, mas confira a idade recomendada."
   },
   {
-   "q": "Vale a pena gastar quase R$ 50 em um jogo?",
-   "a": "Depende do uso. Jogos de madeira com muitas peças tendem a durar mais e podem ser usados por vários anos, desde que a faixa etária seja adequada."
+   "q": "Vale a pena dar um presente de até R$ 50?",
+   "a": "Sim, na faixa até R$ 50 há opções que combinam diversão e uso prático, como o xadrez magnético e a caixa de som. O importante é que o presente combine com o interesse da criança."
   },
   {
-   "q": "Como evitar erros na hora de comprar um presente infantil?",
-   "a": "Verifique a idade recomendada, o tamanho das peças e se o produto cabe no seu orçamento com frete. Também vale comparar o conteúdo do kit com a descrição do anúncio."
+   "q": "Como evitar errar na escolha do presente?",
+   "a": "Confira a descrição completa, a faixa etária e as avaliações de outros compradores. Se possível, pergunte aos pais o que a criança gosta de fazer."
   }
  ],
- "descricao_meta": "Presentes de Natal para criança até R$ 100: jogos educativos, squishy e livro de colorir, com preços, notas e dicas para escolher.",
+ "descricao_meta": "Presentes de Natal até R$ 100 para criança: caixa de som, xadrez magnético, jogo de palavras e mais. Veja opções e preços antes de comprar.",
  "slug": "presente-de-natal-para-crianca-ate-100-reais",
  "pergunta": "Presente de Natal para criança até 100 reais",
  "nicho": "presentes",
- "escrito_em": 1795721714,
+ "escrito_em": 1796650823,
  "criado_em": 1795721714
 }
