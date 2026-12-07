@@ -19,9 +19,16 @@ const PARE=new Set('de da do das dos para pra com sem que um uma o a os as e meu
  const pont=s=>{const x=N(s);return t.reduce((a,w)=>a+(x.includes(w)?1:(x.includes(w.slice(0,-1))?.6:0)),0)};
  const gs=idx.g.map(g=>[pont(g.t+' '+g.q),g]).filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).slice(0,6);
  document.getElementById('gs').innerHTML=gs.map(([,g])=>`<a class="guia" href="/guia/${g.s}/"><b>${g.t}</b><span>${g.r}</span></a>`).join('');
- let ps=idx.p.map(p=>[pont(p.n+' '+p.k)+p.sc/200,p]).filter(x=>x[0]>=1&&(!teto||x[1].pr<=+teto)).sort((a,b)=>b[0]-a[0]).slice(0,24);
- document.getElementById('tp').hidden=!ps.length;
- document.getElementById('ps').innerHTML=ps.map(([,p])=>`<a class="card" href="/p/${p.s}/"><img src="${p.i}" loading="lazy" alt=""><div class="in"><div class="nm">${p.n}</div><div><span class="preco">${brl(p.pr)}</span></div><div class="meta">⭐ ${p.nt} · ${p.v.toLocaleString('pt-BR')} vendidos</div></div></a>`).join('')||(gs.length?'':'<p>Nada encontrado. Tente outras palavras.</p>');
+ const local=()=>idx.p.map(p=>[pont(p.n+' '+p.k)+p.sc/200,p]).filter(x=>x[0]>=1&&(!teto||x[1].pr<=+teto)).sort((a,b)=>b[0]-a[0]).slice(0,24).map(([,p])=>({slug:p.s,nome:p.n,preco:p.pr,nota:p.nt,vendas:p.v,imagem:p.i}));
+ const el=document.getElementById('ps'),tp=document.getElementById('tp');
+ const mostra=(ps,ia)=>{tp.hidden=!ps.length;tp.textContent=ia?'Produtos que a IA achou para o seu pedido':'Produtos';
+  el.innerHTML=ps.map(p=>`<a class="card" href="/p/${p.slug}/"><img src="${p.imagem}" loading="lazy" alt=""><div class="in"><div class="nm">${p.nome}</div><div><span class="preco">${brl(p.preco)}</span></div><div class="meta">⭐ ${p.nota} · ${Number(p.vendas).toLocaleString('pt-BR')} vendidos</div>${p.nota_ia==3?'<div><span class="selo">Resolve o que você pediu</span></div>':''}${p.porque?`<div class="meta">${p.porque.replace(/</g,'')}</div>`:''}</div></a>`).join('')||(gs.length?'':'<p>Nada encontrado. Tente outras palavras.</p>');};
+ {% if app_url %}el.innerHTML='<p class="meta">🔎 Procurando os produtos que resolvem o seu pedido…</p>';
+ try{const c=new AbortController();setTimeout(()=>c.abort(),15000);
+  const r=await (await fetch('{{ app_url }}/api/busca-ia?q='+encodeURIComponent(q)+(teto?'&ate='+teto:''),{signal:c.signal})).json();
+  if(r.produtos&&r.produtos.length){mostra(r.produtos,r.modo.startsWith('ia'));return}
+ }catch(e){}{% endif %}
+ mostra(local(),false);
 })();
 </script>
 {% endblock %}

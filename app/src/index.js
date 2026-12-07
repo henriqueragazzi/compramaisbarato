@@ -373,6 +373,111 @@ ${q ? (itens.length ? `<ol>${linhas}</ol>` : "<p>Nada encontrado no catálogo pa
   return new Response(corpo, { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=900", ...CORS } });
 }
 
+// ---------------------------------------------------------------- busca com IA (site)
+// A pessoa escreve do jeito dela ("meu cachorro destrói todos os brinquedos"). Um modelo barato (1) traduz o pedido
+// em palavras de produto e (2) dá nota de 0 a 3 para cada candidato do catálogo. Resultado fica 24h em cache no D1
+// e há um teto diário de chamadas, para o custo não fugir do controle. Sem chave ou acima do teto: busca por palavras.
+const TETO_IA_DIA = 1500;
+async function chamarLLM(env, sistema, usuario, maxTokens = 900) {
+  const prov = (env.LLM_PROVIDER || "anthropic").toLowerCase();
+  const bruto = env.LLM_API_KEY || "";
+  const chave = (bruto.match(/sk-ant-[A-Za-z0-9_-]{20,}/) || [bruto.trim()])[0];
+  let texto = "";
+  if (prov === "anthropic") {
+    const r = await fetch("https://api.anthropic.com/v1/messages", {
+      method: "POST",
+      headers: { "x-api-key": chave, "anthropic-version": "2023-06-01", "content-type": "application/json" },
+      body: JSON.stringify({ model: env.LLM_MODEL || "claude-haiku-5-5", max_tokens: maxTokens, system: sistema,
+        messages: [{ role: "user", content: usuario }] }),
+    });
+    if (!r.ok) throw new Error("IA " + r.status);
+    texto = (await r.json()).content.map((b) => b.text || "").join("");
+  } else if (prov === "gemini") {
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${env.LLM_MODEL || "gemini-flash-latest"}:generateContent`, {
+      method: "POST", headers: { "x-goog-api-key": chave, "content-type": "application/json" },
+      body: JSON.stringify({ systemInstruction: { parts: [{ text: sistema }] }, contents: [{ role: "user", parts: [{ text: usuario }] }],
+        generationConfig: { maxOutputTokens: maxTokens, responseMimeType: "application/json" } }),
+    });
+    if (!r.ok) throw new Error("IA " + r.status);
+    texto = (await r.json()).candidates[0].content.parts[0].text;
+  } else {
+    const base = (env.LLM_BASE_URL || "https://api.openai.com/v1").replace(/\/$/, "");
+    const r = await fetch(`${base}/chat/completions`, {
+      method: "POST", headers: { Authorization: `Bearer ${chave}`, "content-type": "application/json" },
+      body: JSON.stringify({ model: env.LLM_MODEL || "deepseek-chat", max_tokens: maxTokens,
+        messages: [{ role: "system", content: sistema }, { role: "user", content: usuario }] }),
+    });
+    if (!r.ok) throw new Error("IA " + r.status);
+    texto = (await r.json()).choices[0].message.content;
+  }
+  const m = texto.match(/\{[\s\S]*\}/);
+  if (!m) throw new Error("IA sem JSON");
+  return JSON.parse(m[0]);
+}
+
+const SIS_TERMOS = "Você transforma o pedido de compra de uma pessoa no Brasil em buscas curtas de produto, como se digitaria na busca da Shopee " +
+  "(2 a 4 palavras cada, sem preço, marca de loja nem palavras como melhor/barato). Responda só JSON: " +
+  '{"termos": [até 4 strings], "ate": número em reais ou null}. Se não for pedido de produto, devolva {"termos": [], "ate": null}.';
+const SIS_NOTAS = "Você avalia se produtos atendem ao pedido de compra de uma pessoa. Para cada produto da lista, dê nota de 0 a 3: " +
+  "3 = resolve exatamente o pedido, 2 = atende bem, 1 = relacionado mas não é o que pediu, 0 = não tem a ver. " +
+  "Baseie-se só no nome. Não invente características. Responda só JSON: " +
+  '{"notas": [{"id": str, "nota": 0-3, "porque": "até 12 palavras, em português"}]}';
+
+async function buscaIA(req, env, ctx, url) {
+  const q = limparBusca(url.searchParams.get("q") || "");
+  let ate = Number(url.searchParams.get("ate")) || 0;
+  if (!q) return json({ q, modo: "vazio", produtos: [] });
+  const cat = await catalogo(env);
+  const porPalavras = () => buscar(cat, q, ate, 24).map((p) => ({ ...enxuto(p), nota_ia: null }));
+  const fim = (modo, produtos) => {
+    ctx.waitUntil(registrarBuscaAsync(env, "site_ia", q, produtos.length > 0));
+    return json({ q, modo, produtos });
+  };
+  if (!env.LLM_API_KEY || !env.DB) return fim("palavras", porPalavras());
+  await env.DB.prepare("CREATE TABLE IF NOT EXISTS busca_ia (consulta TEXT PRIMARY KEY, resultado TEXT, ts INTEGER)").run();
+  const chaveCache = q + "|" + (ate || "");
+  const c = await env.DB.prepare("SELECT resultado, ts FROM busca_ia WHERE consulta = ?1").bind(chaveCache).first();
+  if (c && Date.now() - c.ts < 86400e3) {
+    const ids = JSON.parse(c.resultado);
+    const mapa = Object.fromEntries(cat.produtos.map((p) => [p.id, p]));
+    return fim("ia-cache", ids.filter((x) => mapa[x.id]).map((x) => ({ ...enxuto(mapa[x.id]), nota_ia: x.nota, porque: x.porque })));
+  }
+  const usados = await env.DB.prepare("SELECT COALESCE(SUM(n),0) AS n FROM eventos WHERE dia = ?1 AND tipo = 'ia_chamada'").bind(hoje()).first();
+  if ((usados?.n || 0) >= TETO_IA_DIA) return fim("palavras", porPalavras());
+  try {
+    const t = await chamarLLM(env, SIS_TERMOS, `Pedido: ${q}`, 200);
+    if (!ate && t.ate) ate = Number(t.ate) || 0;
+    const vistos = new Map();
+    for (const termo of [...(t.termos || []).slice(0, 4), q]) for (const p of buscar(cat, String(termo), ate, 10)) vistos.set(p.id, p);
+    const cands = [...vistos.values()].slice(0, 24);
+    if (!cands.length) { await contar(env, ctx, "ia_chamada", "site", ["busca"]); return fim("ia", []); }
+    const lista = cands.map((p) => `- id=${p.id} | ${p.nome} | R$ ${p.preco}`).join("\n");
+    const n = await chamarLLM(env, SIS_NOTAS, `Pedido: ${q}\n\nProdutos:\n${lista}`, 1500);
+    await contar(env, ctx, "ia_chamada", "site", ["busca"]);
+    const notas = Object.fromEntries((n.notas || []).map((x) => [String(x.id), x]));
+    const ordem = cands
+      .map((p) => ({ p, nota: Number(notas[p.id]?.nota ?? 0), porque: String(notas[p.id]?.porque || "").slice(0, 120) }))
+      .filter((x) => x.nota >= 2)
+      .sort((a, b) => b.nota - a.nota || b.p.score - a.p.score)
+      .slice(0, 16);
+    ctx.waitUntil(env.DB.prepare("INSERT OR REPLACE INTO busca_ia VALUES (?1, ?2, ?3)")
+      .bind(chaveCache, JSON.stringify(ordem.map((x) => ({ id: x.p.id, nota: x.nota, porque: x.porque }))), Date.now()).run().catch(() => {}));
+    return fim("ia", ordem.map((x) => ({ ...enxuto(x.p), nota_ia: x.nota, porque: x.porque })));
+  } catch (e) {
+    return fim("palavras", porPalavras());
+  }
+}
+function enxuto(p) {
+  return { id: p.id, nome: p.nome, preco: p.preco, a_partir: p.a_partir, nota: p.nota, vendas: p.vendas, imagem: p.imagem, slug: p.slug };
+}
+async function registrarBuscaAsync(env, ferramenta, consulta, achou) {
+  if (!env.DB || !consulta) return;
+  await env.DB.prepare(
+    "INSERT INTO buscas (dia,ferramenta,consulta,n,sem_resultado) VALUES (?1,?2,?3,1,?4) " +
+    "ON CONFLICT(dia,ferramenta,consulta) DO UPDATE SET n = n + 1, sem_resultado = sem_resultado + excluded.sem_resultado")
+    .bind(hoje(), ferramenta, consulta, achou ? 0 : 1).run().catch(() => {});
+}
+
 async function stats(env) {
   if (!env.DB) return json({ erro: "sem banco" }, 500);
   const desde = new Date(Date.now() - 60 * 86400000).toISOString().slice(0, 10);
@@ -399,6 +504,7 @@ export default {
     if (url.pathname.startsWith("/ir/")) return clique(req, env, ctx, decodeURIComponent(url.pathname.slice(4)).replace(/\/$/, ""));
     if (url.pathname === "/stats") return stats(env);
     if (url.pathname === "/buscar" || url.pathname === "/buscar/") return buscarPagina(req, env, ctx, url);
+    if (url.pathname === "/api/busca-ia") return buscaIA(req, env, ctx, url);
     if (url.pathname === "/robots.txt")
       return new Response("User-agent: *\nDisallow: /ir/\nDisallow: /painel\nDisallow: /v\n", { headers: { "Content-Type": "text/plain" } });
     if (url.pathname === "/.well-known/openai-apps-challenge")

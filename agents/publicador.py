@@ -18,6 +18,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from comum import GUIAS, HISTORICO, PRODUTOS, RAIZ, config, ler_json
 from extras import gerar as extras
+from og import gerar as gerar_og
 
 DIST = RAIZ / "dist"
 BRT = timezone(timedelta(hours=-3))
@@ -131,13 +132,34 @@ def rodar(indexnow=False):
                          "potentialAction": {"@type": "SearchAction", "target": site["url"] + "/busca/?q={q}",
                                              "query-input": "required name=q"}}])
 
+    # SUBCATEGORIAS: uma página por palavra-chave ("/c/mop-giratorio/"), como as categorias do Lupinha
+    from comum import slug as fazer_slug
+    subcats = {}
+    for k, n in nichos.items():
+        for palavra in n["palavras"]:
+            ps = sorted([p for p in todos if palavra in p.get("palavras", [])], key=lambda p: -p["score"])
+            if len(ps) < 4:
+                continue
+            sc = fazer_slug(palavra)
+            subcats.setdefault(k, []).append((sc, palavra, len(ps)))
+            nome_c = palavra[:1].upper() + palavra[1:]
+            render("lista.html", f"/c/{sc}/", titulo=f"{nome_c}: os mais populares e bem avaliados, com preço do dia | {site['nome']}",
+                   descricao=f"{len(ps)} opções de {palavra} na Shopee com boa nota e muitas vendas. Veja as {min(len(ps), 48)} mais populares, com preço conferido hoje.",
+                   h1=f"{nome_c}", intro=f"{len(ps)} produtos de {palavra} no nosso catálogo. Aqui estão os {min(len(ps), 48)} mais populares e com melhores notas, com preço conferido em {conferido}.",
+                   guias=[g for g in guias_ok if g["nicho"] == k and any(w in g["pergunta"].lower() for w in palavra.split() if len(w) > 3)][:6],
+                   produtos=ps[:48], titulo_produtos="Mais populares", migalha=(k, n["nome"]),
+                   jsonld=[{"@context": "https://schema.org", "@type": "ItemList", "name": nome_c, "itemListElement": [
+                       {"@type": "ListItem", "position": i + 1, "url": f"{site['url']}/p/{p['slug']}/", "name": p["nome"]} for i, p in enumerate(ps[:48])]}])
+    base["subcats"] = subcats
+    render("categorias.html", "/categorias/", titulo=f"Todas as categorias | {site['nome']}",
+           descricao="Todas as categorias de produtos da Shopee que acompanhamos, com os mais populares e o preço do dia.", subcats=subcats)
     # NICHOS
     for k, n in nichos.items():
         ps = [p for p in todos if p["nicho"] == k][:60]
         gs = [g for g in guias_ok if g["nicho"] == k]
         render("lista.html", f"/n/{k}/", titulo=f"{n['nome']}: melhores produtos e guias de compra | {site['nome']}",
                descricao=f"Os produtos de {n['nome'].lower()} mais bem avaliados da Shopee, com preço atualizado e guias de compra.",
-               h1=f"{n['emoji']} {n['nome']}", guias=gs, produtos=ps)
+               h1=f"{n['emoji']} {n['nome']}", guias=gs, produtos=ps, nicho_k=k)
 
     render("lista.html", "/guias/", titulo=f"Guias de compra | {site['nome']}",
            descricao="Todos os guias de compra: casa, pet, carro e presentes.", h1="📘 Guias de compra", guias=guias_ok, produtos=[])
@@ -174,11 +196,25 @@ def rodar(indexnow=False):
     render("busca.html", "/busca/", titulo=f"Buscar | {site['nome']}", descricao="Busque produtos e guias.")
     urls.pop()  # página de busca fora do sitemap
 
+    # CUPONS: atalho para os cupons oficiais da Shopee + ofertas com desconto real (sem inventar códigos)
+    links_fixos = ler_json(RAIZ / "data" / "links_fixos.json", {})
+    if not links_fixos.get("shopee_home") and os.environ.get("SHOPEE_APP_ID"):
+        try:
+            from shopee import Shopee
+            links_fixos["shopee_home"] = Shopee().link_curto("https://shopee.com.br/", ["cupons"])
+            (RAIZ / "data" / "links_fixos.json").write_text(json.dumps(links_fixos, indent=1), encoding="utf-8")
+        except Exception as e:
+            print(f"cupons: link da Shopee não gerado ({e})")
+    render("cupons.html", "/cupons/", titulo=f"Cupons e descontos da Shopee hoje | {site['nome']}",
+           descricao="Como pegar os cupons oficiais da Shopee e as ofertas com desconto de verdade hoje, em produtos bem avaliados.",
+           link_shopee=links_fixos.get("shopee_home") or "https://shopee.com.br/",
+           produtos=sorted([p for p in todos if p["desconto"] >= 30 or p.get("menor_30d")], key=lambda p: -(p["desconto"] + p["score"] / 3))[:48])
+    render("favoritos.html", "/favoritos/", titulo=f"Seus favoritos e vistos | {site['nome']}", descricao="Produtos que você salvou e viu.", noindex=True)
+
     # GUIAS POR FAIXA DE PREÇO (sem IA): "/guia/<slug>/ate-100-reais/"
     def sem_acento(t):
         return unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
     perguntas = yaml.safe_load((RAIZ / "perguntas.yaml").read_text(encoding="utf-8")) or {}
-    from comum import slug as fazer_slug
     item_por_slug = {fazer_slug(i["pergunta"]): (n, i) for n, itens in perguntas.items() for i in (itens or [])}
     faixas_por_guia = {}
     for g in guias_ok:
@@ -256,6 +292,11 @@ def rodar(indexnow=False):
                relacionados=rel, atualizado=data_br(max(g["escrito_em"], agora_ts - 3600)), og_tipo="article",
                imagem=g["_escolhas"][0]["p"]["imagem"], jsonld=ld, _lastmod=g["escrito_em"])
 
+    # IMAGENS DE COMPARTILHAMENTO (guias e ofertas primeiro)
+    indicados = {e["id"] for g in guias_ok for e in g["_escolhas"]}
+    prioridade = sorted(todos, key=lambda p: (p["id"] not in indicados, not p.get("menor_30d"), -p["score"]))
+    og = gerar_og(DIST, prioridade[:1500], site["nome"], int(os.environ.get("OG_MAX_NOVOS", "250")))
+
     # PRODUTOS
     for p in todos:
         h = historico.get(p["id"], {})
@@ -300,7 +341,8 @@ def rodar(indexnow=False):
         render("produto.html", cam, titulo=f"{p['nome'][:70]} por {brl(p['preco'])} | {site['nome']}",
                descricao=resumo[:155], p=p, guias=por_produto.get(p["id"], []), similares=sim, hist=h,
                hist_min=hmin, hist_max=hmax, posicao_preco=posicao, resumo=resumo, indicacoes=ind, faq=faq,
-               atualizado=data_br(p.get("visto_em", agora_ts)), imagem=p["imagem"], jsonld=ld, _lastmod=p.get("visto_em", agora_ts),
+               atualizado=data_br(p.get("visto_em", agora_ts)), imagem=(site["url"] + og[p["id"]]) if p["id"] in og else p["imagem"], jsonld=ld,
+               subcat=next(((sc, w) for sc, w, _ in subcats.get(p["nicho"], []) if w in p.get("palavras", [])), None), _lastmod=p.get("visto_em", agora_ts),
                hist_tabela=sorted(h.items(), reverse=True)[:30],
                costuma=sorted(h.values())[len(h) // 2] if h else None)
 

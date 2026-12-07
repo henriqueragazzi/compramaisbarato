@@ -7,6 +7,11 @@
   <div class="chips">{% for g in guias[:6] %}<a href="/guia/{{ g.slug }}/">{{ g.pergunta }}</a>{% endfor %}</div>
 </section>
 {% if black_friday %}<a href="/black-friday/" style="display:block;background:#111;color:#fff;border-radius:14px;padding:18px 20px;text-decoration:none;margin:10px 0 0"><b style="font-size:20px">🖤 Black Friday na Shopee</b><br><span style="opacity:.8">Só ofertas de produtos bem avaliados, sem desconto inflado →</span></a>{% endif %}
+<div id="vistos" hidden><h2 class="sec">👀 Vistos recentemente <a href="/favoritos/" style="font-size:14px;font-weight:400">ver favoritos →</a></h2><div class="grid" id="vistos-g"></div></div>
+<script>(function(){try{var v=JSON.parse(localStorage.getItem('cmb_vis')||'[]').slice(0,6);if(!v.length)return;
+var esc=function(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+document.getElementById('vistos-g').innerHTML=v.map(function(p){return '<a class="card" href="/p/'+esc(p.s)+'/"><img src="'+esc(p.i)+'" loading="lazy" alt=""><div class="in"><div class="nm">'+esc(p.n)+'</div></div></a>'}).join('');
+document.getElementById('vistos').hidden=false}catch(e){}})();</script>
 <h2 class="sec">🔥 Ofertas do dia</h2>
 <div class="grid">{% for p in ofertas[:12] %}{{ card(p) }}{% endfor %}</div>
 {% if quedas %}<h2 class="sec">📉 Baixou de verdade <a href="/baixou/" style="font-size:14px;font-weight:400">ver todos →</a></h2>
@@ -15,7 +20,7 @@
 <div class="grid">{% for p in em_alta %}{{ card(p) }}{% endfor %}</div>{% endif %}
 <h2 class="sec">📘 Guias de compra</h2>
 <div class="guias">{% for g in guias[:12] %}{{ guia_link(g) }}{% endfor %}</div>
-<h2 class="sec">Categorias</h2>
+<h2 class="sec">Categorias <a href="/categorias/" style="font-size:14px;font-weight:400">ver todas →</a></h2>
 <div class="nichos">{% for k, n in nichos.items() %}<a class="nicho" href="/n/{{ k }}/"><em>{{ n.emoji }}</em>{{ n.nome }}</a>{% endfor %}</div>
 <h2 class="sec">Perguntas frequentes</h2>
 <p><b>Como os produtos são escolhidos?</b> Cruzamos nota dos compradores, número de vendas, preço e histórico de preço. Produto com nota abaixo de {{ filtros.nota_minima }} ou poucas vendas não entra. <a href="/sobre/">Veja os critérios</a>.</p>
