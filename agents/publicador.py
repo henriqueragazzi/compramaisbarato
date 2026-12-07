@@ -133,6 +133,9 @@ def rodar(indexnow=False):
         return f"{app_url}/ir/{p['id']}?o={origem}" + (f"&e={elemento}" if elemento else "")
     env.globals["compra"] = compra
     env.globals["app_url"] = app_url
+    env.globals["provedor_ia"] = {"anthropic": "Anthropic (modelos Claude)", "gemini": "Google (modelos Gemini)"}.get(
+        os.environ.get("LLM_PROVIDER", "anthropic").lower(), "um provedor de IA compatível com a API da OpenAI")
+    env.globals["assistentes"] = ["ChatGPT (app Achados CMB)", "Claude", "Grok", "Gemini e outros assistentes que aceitam servidor MCP remoto"]
     agora_ts = int(datetime.now(timezone.utc).timestamp())
     hoje = datetime.now(BRT)
     conferido = hoje.strftime("%d/%m às %H:%M")

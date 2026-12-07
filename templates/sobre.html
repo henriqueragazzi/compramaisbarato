@@ -5,12 +5,16 @@
 <p>O {{ site.nome }} é um site independente de guias de compra. Nossos robôs consultam a Shopee várias vezes ao dia e só mostram produtos que passam por estes critérios:</p>
 <ul>
 <li>Nota dos compradores igual ou acima de <b>{{ filtros.nota_minima }}</b> de 5;</li>
-<li>Pelo menos <b>{{ filtros.vendas_minimas }}</b> unidades vendidas;</li>
+<li>Pelo menos <b>{{ filtros.vendas_minimas }}</b> unidades vendidas (em categorias de itens mais caros ou mais específicos, como móveis, pet, bebê e Natal, o mínimo é menor: de 20 a 50);</li>
 <li>Preço e disponibilidade conferidos automaticamente; produtos que somem da loja saem do site em até {{ 7 }} dias;</li>
 <li>Histórico de preço guardado por até 90 dias, para mostrar quando o preço está realmente baixo.</li>
 </ul>
 <p>Os guias são escritos com ajuda de inteligência artificial a partir desses dados e revisados por regras automáticas. <b>Não testamos os produtos pessoalmente</b> e não aceitamos pagamento para colocar um produto na frente de outro.</p>
 <h2>Como ganhamos dinheiro</h2>
-<p>Participamos do programa de afiliados da Shopee. Quando você compra por um link daqui, recebemos uma pequena comissão, sem custo extra para você. Isso não muda a ordem das indicações.</p>
+<p>Participamos do programa de afiliados da Shopee. Quando você compra por um link daqui, recebemos uma pequena comissão, sem custo extra para você. Para ordenar as listas, combinamos nota, número de vendas, desconto real, histórico de preço e também a comissão estimada; mas nenhum produto entra sem passar pelos filtros de nota e de vendas acima.</p>
+<h2>Busca com IA, favoritos e vistos</h2>
+<p>A busca com IA do site envia o texto que você digitou ao provedor de IA que usamos, hoje a {{ provedor_ia }}, só para entender o pedido e ordenar os produtos do catálogo. Os produtos que você salva e os que você viu ficam só no seu navegador; não temos acesso a eles. Detalhes na <a href="/privacidade/">política de privacidade</a>.</p>
+<h2>Assistentes de IA que podem usar o site</h2>
+<p>O catálogo pode ser consultado, só para leitura e sem login, por: {{ assistentes|join(", ") }}. <a href="/conectar/">Veja como conectar</a>.</p>
 </article>
 {% endblock %}

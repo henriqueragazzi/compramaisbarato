@@ -7,15 +7,19 @@
 <h2>O que coletamos</h2>
 <ul>
 <li><b>No site e no app do ChatGPT:</b> não pedimos cadastro, nome, e-mail, telefone ou endereço. Contamos, de forma agregada e por dia, quantas vezes o app foi usado, quantos produtos foram mostrados e quantos cliques foram para a loja, por origem (ChatGPT, site, Telegram). Esses números não identificam pessoas.</li>
-<li><b>No app do ChatGPT:</b> recebemos apenas o texto da busca (por exemplo, "fonte de água para gato") para encontrar produtos. Não guardamos esse texto nem o vinculamos a nenhuma pessoa.</li>
+<li><b>Texto das buscas (no site, no app do ChatGPT e nos assistentes conectados):</b> recebemos o texto que você busca (por exemplo, "fonte de água para gato") para encontrar produtos. Guardamos esse texto contado por dia, sem nome, e-mail, IP ou qualquer dado que identifique quem buscou, para saber quais produtos faltam no catálogo.</li>
+<li><b>Busca com IA no site:</b> quando você usa a busca com IA, o texto que você digitou é enviado ao provedor de IA que usamos, hoje a {{ provedor_ia }}, só para interpretar o pedido e ordenar os produtos. Não enviamos nenhum outro dado seu. O resultado da mesma busca fica guardado por 24 horas para responder mais rápido.</li>
+<li><b>Favoritos e vistos:</b> os produtos que você salva (❤️) e os que você viu ficam guardados só no seu navegador (armazenamento local). Eles não são enviados para nós, e as sugestões "Pra você" são montadas no próprio navegador. Para apagar, limpe os dados do site no navegador.</li>
 <li><b>Alertas de preço no Telegram (opcional):</b> se você pedir um alerta ao nosso bot, guardamos o identificador do seu chat no Telegram e os produtos que você quer acompanhar, de forma criptografada, só para mandar o aviso. Você pode cancelar a qualquer momento com /parar, e os dados são apagados.</li>
 </ul>
 <h2>Para que usamos</h2>
 <p>Para mostrar produtos relevantes, enviar os alertas que você pediu e medir quais indicações são úteis. Não vendemos dados nem mostramos anúncios personalizados.</p>
+<h2>Assistentes de IA que podem se conectar ao site</h2>
+<p>Estes assistentes podem consultar o nosso catálogo (só leitura, sem login): {{ assistentes|join(", ") }}. Quando você usa um deles, recebemos só o texto da busca que o assistente envia; a conversa com o assistente segue a política de privacidade de quem o oferece. Veja como conectar em <a href="/conectar/">/conectar/</a>.</p>
 <h2>Com quem compartilhamos</h2>
-<p>Ao clicar em "Ver na Shopee", você vai para a Shopee, que tem a própria política de privacidade. Os links são de afiliado: a Shopee sabe que a visita veio do {{ site.nome }} para calcular a comissão. Usamos serviços de hospedagem (GitHub e Cloudflare) que processam os acessos tecnicamente.</p>
+<p>Ao clicar em "Ver na Shopee", você vai para a Shopee, que tem a própria política de privacidade. Os links são de afiliado: a Shopee sabe que a visita veio do {{ site.nome }} para calcular a comissão. Usamos serviços de hospedagem (GitHub e Cloudflare) que processam os acessos tecnicamente, e o provedor de IA citado acima recebe o texto das buscas com IA.</p>
 <h2>Por quanto tempo guardamos</h2>
-<p>Contadores agregados: até 24 meses. Dados de alerta do Telegram: até você cancelar o alerta ou bloquear o bot.</p>
+<p>Contadores agregados e textos de busca contados por dia: até 24 meses. Resultado da busca com IA: 24 horas. Favoritos e vistos: só no seu navegador, até você apagar. Dados de alerta do Telegram: até você cancelar o alerta ou bloquear o bot.</p>
 <h2>Seus direitos</h2>
 <p>Você pode pedir informações ou a exclusão de dados pela página de <a href="/contato/">contato</a>, conforme a LGPD (Lei 13.709/2018).</p>
 </article>
