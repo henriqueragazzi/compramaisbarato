@@ -1,0 +1,20 @@
+name: Diagnóstico da Shopee
+on:
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+      SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - run: python agents/diagnostico_shopee.py | tee diag.txt
+      - run: |
+          { echo '```'; cat diag.txt; echo '```'; } >> $GITHUB_STEP_SUMMARY
