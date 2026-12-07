@@ -98,7 +98,8 @@
   "https://www.compramaisbarato.com.br/guia/luminaria-com-sensor-de-presenca-para-corredor/": "2026-12-03",
   "https://www.compramaisbarato.com.br/guia/melhor-umidificador-de-ar-para-quarto/": "2026-12-03",
   "https://www.compramaisbarato.com.br/guia/quais-acessorios-comprar-para-air-fryer/": "2026-12-05",
-  "https://www.compramaisbarato.com.br/guia/melhor-aspirador-automotivo-portatil/": "2026-12-05"
+  "https://www.compramaisbarato.com.br/guia/melhor-aspirador-automotivo-portatil/": "2026-12-05",
+  "https://www.compramaisbarato.com.br/n/beleza/": "2026-12-07"
  },
  "google": {
   "https://www.compramaisbarato.com.br/n/natal/": "2026-12-05",
@@ -115,7 +116,8 @@
   "https://www.compramaisbarato.com.br/guia/pisca-pisca-para-varanda-e-area-externa-qual-escolher/": "2026-12-07",
   "https://www.compramaisbarato.com.br/guia/arvore-de-natal-pequena-para-apartamento-qual-comprar/": "2026-12-07",
   "https://www.compramaisbarato.com.br/guia/lembrancinha-de-natal-barata-para-colegas-de-trabalho/": "2026-12-07",
-  "https://www.compramaisbarato.com.br/guia/presente-para-quem-gosta-de-cozinhar/": "2026-12-07"
+  "https://www.compramaisbarato.com.br/guia/presente-para-quem-gosta-de-cozinhar/": "2026-12-07",
+  "https://www.compramaisbarato.com.br/n/beleza/": "2026-12-07"
  },
  "indexnow": {
   "https://www.compramaisbarato.com.br/": "2026-12-03",
@@ -220,7 +222,8 @@
   "https://www.compramaisbarato.com.br/guia/presente-para-namorada-barato-e-bonito/": "2026-12-03",
   "https://www.compramaisbarato.com.br/guia/presente-para-quem-gosta-de-carro/": "2026-12-03",
   "https://www.compramaisbarato.com.br/guia/quais-acessorios-comprar-para-air-fryer/": "2026-12-05",
-  "https://www.compramaisbarato.com.br/guia/melhor-aspirador-automotivo-portatil/": "2026-12-05"
+  "https://www.compramaisbarato.com.br/guia/melhor-aspirador-automotivo-portatil/": "2026-12-05",
+  "https://www.compramaisbarato.com.br/n/beleza/": "2026-12-07"
  },
  "resumo": [
   {
@@ -242,12 +245,12 @@
   },
   {
    "data": "2026-12-07",
-   "bing_indexadas": 3,
+   "bing_indexadas": 4,
    "google_indexadas": 137,
-   "enviadas_bing": 0,
-   "enviadas_google": 8,
-   "enviadas_indexnow": 0,
-   "obs": "2ª rodada após o Henrique deixar um só Chrome. Bing: 3 indexadas, nada a reenviar (regra dos 7 dias). Google: 137 indexadas (eram 188); não indexadas 1,13 mil (832 rastreadas mas não indexadas, 122 noindex, 114 404, 51 detectadas, 7 redirecionamento, 1 canônica). 8 guias de Natal/presentes inspecionados, todos 'não está no Google', 8 solicitados. IndexNow: nada a reenviar."
+   "enviadas_bing": 1,
+   "enviadas_google": 9,
+   "enviadas_indexnow": 1,
+   "obs": "2ª rodada após o Henrique deixar um só Chrome. Bing: 3 indexadas, nada a reenviar (regra dos 7 dias). Google: 137 indexadas (eram 188); não indexadas 1,13 mil (832 rastreadas mas não indexadas, 122 noindex, 114 404, 51 detectadas, 7 redirecionamento, 1 canônica). 8 guias de Natal/presentes inspecionados, todos 'não está no Google', 8 solicitados. IndexNow: nada a reenviar. 3ª rodada (18h30): Bing subiu para 4 indexadas (/, 2 guias e 1 produto); página nova /n/beleza/ enviada ao Bing, ao Google (solicitada) e ao IndexNow. Google sem mudança (137)."
   }
  ]
 }
