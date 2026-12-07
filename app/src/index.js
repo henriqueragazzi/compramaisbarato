@@ -410,9 +410,16 @@ async function chamarLLM(env, sistema, usuario, maxTokens = 900) {
     if (!r.ok) throw new Error("IA " + r.status);
     texto = (await r.json()).choices[0].message.content;
   }
+  return lerJSON(texto);
+}
+// Lê o JSON da IA; se vier cortado (limite de tokens), aproveita os itens completos.
+function lerJSON(texto) {
   const m = texto.match(/\{[\s\S]*\}/);
-  if (!m) throw new Error("IA sem JSON");
-  return JSON.parse(m[0]);
+  if (m) { try { return JSON.parse(m[0]); } catch {} }
+  const notas = [...texto.matchAll(/\{\s*"id"\s*:\s*"?(\d+)"?\s*,\s*"nota"\s*:\s*(\d)\s*(?:,\s*"porque"\s*:\s*"([^"]*)")?\s*\}/g)]
+    .map((x) => ({ id: x[1], nota: Number(x[2]), porque: x[3] || "" }));
+  if (notas.length) return { notas };
+  throw new Error("IA sem JSON");
 }
 
 const SIS_TERMOS = "Você transforma o pedido de compra de uma pessoa no Brasil em buscas curtas de produto, como se digitaria na busca da Shopee " +
@@ -420,8 +427,8 @@ const SIS_TERMOS = "Você transforma o pedido de compra de uma pessoa no Brasil 
   '{"termos": [até 4 strings], "ate": número em reais ou null}. Se não for pedido de produto, devolva {"termos": [], "ate": null}.';
 const SIS_NOTAS = "Você avalia se produtos atendem ao pedido de compra de uma pessoa. Para cada produto da lista, dê nota de 0 a 3: " +
   "3 = resolve exatamente o pedido, 2 = atende bem, 1 = relacionado mas não é o que pediu, 0 = não tem a ver. " +
-  "Baseie-se só no nome. Não invente características. Responda só JSON: " +
-  '{"notas": [{"id": str, "nota": 0-3, "porque": "até 12 palavras, em português"}]}';
+  "Baseie-se só no nome. Não invente características. Liste só os produtos com nota 2 ou 3. Responda só JSON compacto: " +
+  '{"notas": [{"id": "123", "nota": 3, "porque": "até 8 palavras, em português"}]}';
 
 async function buscaIA(req, env, ctx, url) {
   const q = limparBusca(url.searchParams.get("q") || "");
@@ -429,11 +436,11 @@ async function buscaIA(req, env, ctx, url) {
   if (!q) return json({ q, modo: "vazio", produtos: [] });
   const cat = await catalogo(env);
   const porPalavras = () => buscar(cat, q, ate, 24).map((p) => ({ ...enxuto(p), nota_ia: null }));
-  const fim = (modo, produtos) => {
+  const fim = (modo, produtos, motivo) => {
     ctx.waitUntil(registrarBuscaAsync(env, "site_ia", q, produtos.length > 0));
-    return json({ q, modo, produtos });
+    return json(motivo ? { q, modo, motivo, produtos } : { q, modo, produtos });
   };
-  if (!env.LLM_API_KEY || !env.DB) return fim("palavras", porPalavras());
+  if (!env.LLM_API_KEY || !env.DB) return fim("palavras", porPalavras(), "sem chave");
   await env.DB.prepare("CREATE TABLE IF NOT EXISTS busca_ia (consulta TEXT PRIMARY KEY, resultado TEXT, ts INTEGER)").run();
   const chaveCache = q + "|" + (ate || "");
   const c = await env.DB.prepare("SELECT resultado, ts FROM busca_ia WHERE consulta = ?1").bind(chaveCache).first();
@@ -443,7 +450,7 @@ async function buscaIA(req, env, ctx, url) {
     return fim("ia-cache", ids.filter((x) => mapa[x.id]).map((x) => ({ ...enxuto(mapa[x.id]), nota_ia: x.nota, porque: x.porque })));
   }
   const usados = await env.DB.prepare("SELECT COALESCE(SUM(n),0) AS n FROM eventos WHERE dia = ?1 AND tipo = 'ia_chamada'").bind(hoje()).first();
-  if ((usados?.n || 0) >= TETO_IA_DIA) return fim("palavras", porPalavras());
+  if ((usados?.n || 0) >= TETO_IA_DIA) return fim("palavras", porPalavras(), "teto diário");
   try {
     const t = await chamarLLM(env, SIS_TERMOS, `Pedido: ${q}`, 200);
     if (!ate && t.ate) ate = Number(t.ate) || 0;
@@ -452,7 +459,7 @@ async function buscaIA(req, env, ctx, url) {
     const cands = [...vistos.values()].slice(0, 24);
     if (!cands.length) { await contar(env, ctx, "ia_chamada", "site", ["busca"]); return fim("ia", []); }
     const lista = cands.map((p) => `- id=${p.id} | ${p.nome} | R$ ${p.preco}`).join("\n");
-    const n = await chamarLLM(env, SIS_NOTAS, `Pedido: ${q}\n\nProdutos:\n${lista}`, 1500);
+    const n = await chamarLLM(env, SIS_NOTAS, `Pedido: ${q}\n\nProdutos:\n${lista}`, 2500);
     await contar(env, ctx, "ia_chamada", "site", ["busca"]);
     const notas = Object.fromEntries((n.notas || []).map((x) => [String(x.id), x]));
     const ordem = cands
@@ -464,7 +471,7 @@ async function buscaIA(req, env, ctx, url) {
       .bind(chaveCache, JSON.stringify(ordem.map((x) => ({ id: x.p.id, nota: x.nota, porque: x.porque }))), Date.now()).run().catch(() => {}));
     return fim("ia", ordem.map((x) => ({ ...enxuto(x.p), nota_ia: x.nota, porque: x.porque })));
   } catch (e) {
-    return fim("palavras", porPalavras());
+    return fim("palavras", porPalavras(), String(e.message || e).slice(0, 60));
   }
 }
 function enxuto(p) {

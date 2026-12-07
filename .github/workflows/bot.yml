@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: bot
@@ -20,6 +21,21 @@ jobs:
       PYTHONUNBUFFERED: "1"
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
     steps:
+      - name: Vigia do robô (refaz rodada que falhou ao iniciar ou atrasou)
+        env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
+        run: |
+          gh run list -w robo.yml -L 1 --json status,conclusion,createdAt,event > ult.json || exit 0
+          ACAO=$(python3 -c "
+          import json, datetime as d
+          r = (json.load(open('ult.json')) or [None])[0]
+          if not r: print(''); raise SystemExit
+          idade = (d.datetime.now(d.timezone.utc) - d.datetime.fromisoformat(r['createdAt'].replace('Z', '+00:00'))).total_seconds() / 3600
+          falhou = r['status'] == 'completed' and r['conclusion'] in ('startup_failure', 'failure') and r['event'] != 'workflow_dispatch'
+          atrasou = r['status'] == 'completed' and idade > 4
+          print('disparar' if falhou or atrasou else '')
+          ")
+          rm -f ult.json
+          if [ "$ACAO" = "disparar" ]; then gh workflow run robo.yml --ref main && echo "::warning::Robô redisparado pelo vigia"; fi
       - id: check
         run: |
           if [ -n "$TELEGRAM_BOT_TOKEN" ]; then echo "ok=true" >> $GITHUB_OUTPUT; else echo "::notice::Sem TELEGRAM_BOT_TOKEN ainda: bot em espera."; fi
