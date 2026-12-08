@@ -101,6 +101,10 @@ nichos:
       - brinquedo mordedor resistente
       - bolsa pet transporte
       - fonte para pássaros
+      - ração gato castrado
+      - ração golden
+      - ração para cachorro
+      - ração úmida sachê gato
   carro:
     nome: "Carro e moto"
     curto: "Carro"
@@ -153,6 +157,9 @@ nichos:
       - mini projetor
       - fone de ouvido infantil
       - chinelo personalizado
+      - presente para quem gosta de cozinhar
+      - kit utensílios de cozinha presente
+      - avental de cozinha
 
   beleza:
     nome: "Beleza e perfumaria"

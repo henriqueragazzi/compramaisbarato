@@ -16,7 +16,14 @@ const WIDGET_URI = "ui://widget/produtos-v1.html";
 const IMG_DOMAINS = ["https://cf.shopee.com.br", "https://down-br.img.susercontent.com"];
 const PARE = new Set(("de da do das dos para pra pro com sem que um uma uns umas o a os as e ou meu minha qual quais " +
   "melhor melhores como ate até reais r$ no na nos nas em por comprar compra quero preciso algum alguma bom boa " +
-  "barato barata vale pena me indica indique sugira sugestao sugestão onde tem").split(" "));
+  "barato barata vale pena me indica indique sugira sugestao sugestão onde tem " +
+  // palavras de instrução que o ChatGPT costuma colar na busca ("loja oficial, somente modelo correspondente")
+  "loja oficial somente apenas modelo correspondente priorize priorizar priorizando maior numero vendas vendidos " +
+  "boas bons avaliacoes avaliacao bem avaliado avaliados buscar busca palavra chave shopee produto produtos quem gosta gostam " +
+  "entre preco faixa opcoes opcao").split(" "));
+// grafias diferentes do mesmo produto (vale para a busca e para o nome do produto)
+const SINONIMOS = [[/\bair-?fryers?\b/g, "air fryer"], [/\bfritadeiras? (eletricas?|sem oleo)\b/g, "air fryer"]];
+const normBusca = (s) => SINONIMOS.reduce((t, [re, por]) => t.replace(re, por), norm(s));
 
 const INSTRUCOES =
   "Achados CMB encontra produtos da Shopee Brasil bem avaliados (nota alta e muitas vendas), " +
@@ -84,7 +91,7 @@ const json = (obj, status = 200) =>
   new Response(JSON.stringify(obj), { status, headers: { "Content-Type": "application/json; charset=utf-8", ...CORS } });
 
 function tokens(texto) {
-  return norm(texto).split(/[^a-z0-9]+/).filter((w) => (w.length > 2 || /^\d+$/.test(w)) && !PARE.has(w));
+  return normBusca(texto).split(/[^a-z0-9]+/).filter((w) => (w.length > 2 || /^\d+$/.test(w)) && !PARE.has(w));
 }
 
 async function catalogo(env) {
@@ -95,26 +102,51 @@ async function catalogo(env) {
 
 function buscar(cat, consulta, precoMax, qtd) {
   const t = tokens(consulta);
-  if (!precoMax) {
-    const m = norm(consulta).match(/(?:ate|r\$)\s*(\d{2,5})/);
+  const q = norm(consulta);
+  let precoMin = 0;
+  // faixa "de R$ 50 a R$ 200" / "entre 50 e 200"; senão "até R$ 100"
+  const faixa = q.match(/(?:de|entre)\s*r?\$?\s*(\d{2,5})\s*(?:a|e|ate)\s*r?\$?\s*(\d{2,5})/);
+  if (faixa) { precoMin = Number(faixa[1]); if (!precoMax) precoMax = Number(faixa[2]); }
+  else if (!precoMax) {
+    const m = q.match(/(?:ate|r\$)\s*r?\$?\s*(\d{2,5})/);
     if (m) precoMax = Number(m[1]);
   }
-  if (!t.length) return [];
-  const minimo = t.length <= 2 ? 1 : Math.ceil(t.length / 2);
-  const res = [];
+  const ehPreco = (w) => /^\d+$/.test(w) && [precoMin, precoMax].includes(Number(w));
+  const termos = t.filter((w) => !ehPreco(w));
+  if (!termos.length) return [];
+  // cada termo casa no começo de uma palavra ("racao" não casa com "decoracao"; número só casa inteiro)
+  const esc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const regras = termos.map((w) => {
+    if (/^\d+$/.test(w)) return [new RegExp("(^|\\D)" + w + "(?!\\d)"), null];
+    // plural simples: "organizadores" casa com "organizador", "gatos" com "gato"
+    const raiz = w.length > 5 && w.endsWith("es") ? w.slice(0, -2) : w.length > 4 ? w.slice(0, -1) : "";
+    return [new RegExp("(^|[^a-z0-9])" + esc(w)), raiz ? new RegExp("(^|[^a-z0-9])" + esc(raiz)) : null];
+  });
+  const pontuados = [];
   for (const p of cat.produtos) {
     if (precoMax && p.preco > precoMax) continue;
-    const nome = norm(p.nome), pal = norm(p.palavras);
-    let acertos = 0, pts = 0;
-    for (const w of t) {
-      if (nome.includes(w)) { acertos++; pts += 3; }
-      else if (pal.includes(w)) { acertos++; pts += 2; }
-      else if (w.length > 4 && (nome.includes(w.slice(0, -1)) || pal.includes(w.slice(0, -1)))) { acertos++; pts += 1; }
-    }
-    if (acertos >= minimo) res.push([pts + p.score / 40, p]);
+    if (precoMin && p.preco < precoMin) continue;
+    const nome = normBusca(p.nome), pal = normBusca(p.palavras);
+    let acertos = 0, pts = 0, principal = false;
+    regras.forEach(([re, reRaiz], i) => {
+      let ok = true;
+      if (re.test(nome)) pts += 3;
+      else if (re.test(pal)) pts += 2;
+      else if (reRaiz && (reRaiz.test(nome) || reRaiz.test(pal))) pts += 1;
+      else ok = false;
+      if (ok) { acertos++; if (i === 0) principal = true; }
+    });
+    if (acertos) pontuados.push([acertos, pts + p.score / 40, p, principal]);
   }
-  res.sort((a, b) => b[0] - a[0]);
-  return res.slice(0, qtd).map((x) => x[1]);
+  // exige metade dos termos (em buscas de 4+ termos, o primeiro também); se nada casar, afrouxa para um terço (mínimo 2 em buscas longas), mas aí o primeiro
+  // termo (quase sempre o produto: "ração", "air fryer") precisa casar, para não mostrar coisa sem relação
+  const n = termos.length;
+  const passos = [[n <= 2 ? 1 : Math.ceil(n / 2), n >= 4], [n <= 2 ? 1 : Math.max(2, Math.ceil(n / 3)), true]];
+  for (const [minimo, exigePrincipal] of passos) {
+    const res = pontuados.filter((x) => x[0] >= minimo && (!exigePrincipal || x[3])).sort((a, b) => b[1] - a[1]);
+    if (res.length) return res.slice(0, qtd).map((x) => x[2]);
+  }
+  return [];
 }
 
 async function contar(env, ctx, tipo, origem, itens) {
