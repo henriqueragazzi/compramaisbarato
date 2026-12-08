@@ -1,0 +1,57 @@
+{
+ "titulo": "Insulfilm para carro: qual comprar em 2026",
+ "resposta_curta": "Para a maioria dos carros, a película fumê automotiva G5, G20 ou G35 atende bem. A mais vendida da lista custa R$ 12,53 e tem nota 4,8, e as opções de rolo maior e melhor avaliadas ficam entre R$ 25,99 e R$ 37,04. Antes de comprar, confira a legislação de escurecimento dos vidros no seu estado.",
+ "intro": "Película para carro costuma ser uma compra simples, mas o preço e a qualidade variam bastante. Os modelos abaixo são os que se encaixam no uso automotivo, com notas altas e muitas vendas. Vale comparar o tamanho do rolo com a área dos vidros que você quer cobrir.",
+ "escolhas": [
+  {
+   "id": "21399231257",
+   "rotulo": "Mais vendida e mais barata",
+   "porque": "É a película fumê automotiva com mais vendas da lista (3.795) e preço de R$ 12,53, com nota 4,8. Costuma ser uma boa opção para quem quer economizar sem abrir mão de um produto muito procurado.",
+   "ideal_para": "Quem quer o menor preço com boa aceitação de compradores."
+  },
+  {
+   "id": "22198091742",
+   "rotulo": "Melhor avaliada",
+   "porque": "Tem a maior nota da categoria automotiva, 4,9, com 1.625 vendas e preço de R$ 25,99. Indica o que costuma agradar a quem já comprou.",
+   "ideal_para": "Quem prioriza a nota dos compradores e aceita pagar um pouco mais."
+  },
+  {
+   "id": "23897395791",
+   "rotulo": "Rolo maior para vidros grandes",
+   "porque": "A medida de 1,00 x 3,00 m permite cobrir mais vidro com um único rolo. O preço é de R$ 37,04 e a nota é 4,8.",
+   "ideal_para": "Quem tem vidros maiores ou quer fazer o trabalho com menos emendas."
+  },
+  {
+   "id": "23093667751",
+   "rotulo": "Opção espelhada",
+   "porque": "É uma película prata espelhada, refletiva, com nota 4,9 e 75 cm de largura, por R$ 37,82. Tem aparência diferente da fumê comum.",
+   "ideal_para": "Quem quer o efeito espelhado e não o escurecimento tradicional."
+  }
+ ],
+ "como_escolher": [
+  "Confira a legislação: a lei de trânsito limita o escurecimento dos vidros dianteiros. Verifique as regras no Detran do seu estado antes de escolher a tonalidade.",
+  "Meça cada vidro antes de comprar e some um pouco de margem, porque a película precisa ser cortada e ajustada.",
+  "Repare na numeração G (G5, G20, G35): ela indica o nível de escurecimento, então escolha conforme o efeito e a legalidade que você precisa.",
+  "Se o objetivo for proteção solar, verifique se o produto informa proteção UV, já que o nome nem sempre deixa isso claro."
+ ],
+ "faq": [
+  {
+   "q": "Qual a diferença entre as películas G5, G20 e G35?",
+   "a": "Essa numeração é o padrão de tonalidade usado nas películas automotivas. Cada número corresponde a um nível diferente de escurecimento do vidro. Para escolher, compare com a legislação do seu estado e com o efeito que você quer."
+  },
+  {
+   "q": "Película de rolo de 1 metro serve para carro?",
+   "a": "Depende do tamanho do vidro. Um rolo de 1 metro de largura pode não cobrir janelas maiores sem emenda. Para vidros grandes, rolos mais largos ou mais longos costumam facilitar o trabalho."
+  },
+  {
+   "q": "Posso aplicar a película sozinho?",
+   "a": "É possível, mas exige paciência e uma superfície bem limpa, sem poeira. Erros comuns são bolhas, dobras e cortes fora de medida. Se não tiver experiência, vale considerar um profissional."
+  }
+ ],
+ "descricao_meta": "Compare películas insulfilm para carro com preços de R$ 12 a R$ 38, notas altas e dicas sobre tonalidade e legislação antes de comprar.",
+ "slug": "pelicula-insulfilm-para-carro-qual-comprar",
+ "pergunta": "Película insulfilm para carro: qual comprar?",
+ "nicho": "carro",
+ "escrito_em": 1796704219,
+ "criado_em": 1796704219
+}

@@ -1,0 +1,63 @@
+{
+ "titulo": "Central multimídia com CarPlay em 2026: qual comprar",
+ "resposta_curta": "Para a maioria das pessoas, a melhor escolha é a Multimídia 7 Polegadas com CarPlay e Android Auto sem fio, câmera de ré colorida e nota 4.9, por R$ 359,00. Se o orçamento é menor, a Multimídia Som De Carro Universal de 7 polegadas sai por R$ 194,99 e é a mais vendida dessa lista. As centrais da lista custam de R$ 194,99 a R$ 1.086,85, e a faixa mais comum fica entre R$ 200 e R$ 450.",
+ "intro": "Centrais multimídia com CarPlay variam bastante em tamanho de tela, recursos e preço. Os modelos abaixo foram escolhidos pelo que as informações de nota, vendas e descrição mostram. Compare antes de decidir pelo tamanho do seu painel e pelo que você realmente precisa.",
+ "escolhas": [
+  {
+   "id": "52058080127",
+   "rotulo": "Melhor equilíbrio",
+   "porque": "Combina CarPlay e Android Auto sem fio, espelhamento de celular, câmera de ré colorida e tela de 7 polegadas, com nota 4.9 e 395 vendidos. Está entre as opções mais completas pelo preço.",
+   "ideal_para": "Quem quer um modelo completo sem gastar muito acima de R$ 350."
+  },
+  {
+   "id": "22497893980",
+   "rotulo": "Mais barata e mais vendida",
+   "porque": "É uma central universal de 7 polegadas compatível com CarPlay e Android, com câmera de ré, por R$ 194,99. É a que mais vendeu na lista, com 889 unidades e nota 4.8.",
+   "ideal_para": "Quem busca o menor preço com tela e câmera de ré."
+  },
+  {
+   "id": "28593064596",
+   "rotulo": "Tela maior",
+   "porque": "Tem tela de 10,26 polegadas, com CarPlay, Android Auto sem fio e câmera traseira, e nota 4.9. A tela grande facilita a leitura de mapas e aplicativos.",
+   "ideal_para": "Quem tem painel espaçoso e quer uma tela grande para navegação."
+  },
+  {
+   "id": "23797318878",
+   "rotulo": "Mais recursos",
+   "porque": "A descrição informa processador octa-core, 4 GB de RAM, 64 GB de armazenamento e Android 13, além de CarPlay e Android Auto. Tem nota 4.9, mas é o modelo mais caro desta lista.",
+   "ideal_para": "Quem quer uma central com mais memória e processamento e aceita pagar mais."
+  },
+  {
+   "id": "58215836536",
+   "rotulo": "Se não quer trocar o rádio",
+   "porque": "É um adaptador sem fio que leva CarPlay ao painel original do carro, por R$ 79,89 e nota 4.8. Não é uma central multimídia, então a tela continua sendo a do carro.",
+   "ideal_para": "Quem só quer usar CarPlay sem fio e não pretende instalar uma central nova."
+  }
+ ],
+ "como_escolher": [
+  "Meça o painel do carro antes de comprar, porque o tamanho da central precisa encaixar no espaço disponível, e confira se o modelo é de encaixe 1 DIN ou 2 DIN.",
+  "Confirme se o modelo é compatível com o seu celular: CarPlay é para iPhone e Android Auto é para Android, e alguns modelos aceitam os dois.",
+  "Verifique se a câmera de ré vem incluída, porque em alguns modelos ela é vendida à parte.",
+  "Veja se o CarPlay é sem fio ou com cabo, já que a versão sem fio evita ter que conectar o celular toda vez que entra no carro."
+ ],
+ "faq": [
+  {
+   "q": "Vale a pena comprar uma central com tela grande?",
+   "a": "Vale se o painel do carro comporta a tela e você usa muito o celular para navegação e música. Para quem usa pouco, uma tela de 7 polegadas costuma atender bem e custa menos."
+  },
+  {
+   "q": "Adaptador CarPlay sem fio é a mesma coisa que central multimídia?",
+   "a": "Não. O adaptador só leva o CarPlay para a tela que o carro já tem, enquanto a central substitui o rádio e traz tela, som e outros recursos próprios. O adaptador é mais barato e mais simples de instalar."
+  },
+  {
+   "q": "Preciso de instalação profissional?",
+   "a": "Não é obrigatório, mas a instalação exige ligar fios no painel e pode ser complicada em alguns carros. Se você não tem experiência com elétrica automotiva, vale considerar uma loja especializada."
+  }
+ ],
+ "descricao_meta": "Central multimídia com CarPlay: compare modelos de 7 a 10 polegadas, preços de R$ 194 a R$ 1.086 e o adaptador sem fio para quem não quer trocar o rádio.",
+ "slug": "central-multimidia-com-carplay-qual-comprar",
+ "pergunta": "Central multimídia com CarPlay: qual comprar?",
+ "nicho": "carro",
+ "escrito_em": 1796704193,
+ "criado_em": 1796704193
+}
