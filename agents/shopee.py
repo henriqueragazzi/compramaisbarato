@@ -104,7 +104,7 @@ class Shopee:
         return nodes[0] if nodes else None
 
     def link_curto(self, url, sub_ids=None):
-        q = """mutation($url:String!,$subs:[String]){
+        q = """mutation($url:String!,$subs:[String!]){
           generateShortLink(input:{originUrl:$url, subIds:$subs}){ shortLink }
         }"""
         return self._post(q, {"url": url, "subs": sub_ids or ["site"]})["generateShortLink"]["shortLink"]

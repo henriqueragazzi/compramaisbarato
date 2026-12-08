@@ -17,7 +17,7 @@ import unicodedata
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from comum import GUIAS, HISTORICO, PRODUTOS, RAIZ, config, ler_json
+from comum import GUIAS, HISTORICO, PRODUTOS, RAIZ, campanha, config, ler_json
 from extras import gerar as extras
 from og import gerar as gerar_og
 
@@ -140,7 +140,7 @@ def rodar(indexnow=False):
     hoje = datetime.now(BRT)
     conferido = hoje.strftime("%d/%m às %H:%M")
     base = dict(conferido=conferido, site=site, nichos=nichos, filtros=cfg["filtros"], ano=hoje.year, jsonld=[], imagem=None,
-                black_friday=(hoje.month == 11 or (hoje.month == 12 and hoje.day <= 2)))
+                black_friday=(hoje.month == 11 or (hoje.month == 12 and hoje.day <= 2)), campanha=campanha(hoje))
     org = {"@context": "https://schema.org", "@type": "Organization", "name": site["nome"], "url": site["url"]}
     urls = []  # (caminho, lastmod)
 
@@ -242,7 +242,9 @@ def rodar(indexnow=False):
             print(f"cupons: link da Shopee não gerado ({e})")
     render("cupons.html", "/cupons/", titulo=f"Cupons e descontos da Shopee hoje | {site['nome']}",
            descricao="Como pegar os cupons oficiais da Shopee e as ofertas com desconto de verdade hoje, em produtos bem avaliados.",
-           link_shopee=links_fixos.get("shopee_home") or "https://shopee.com.br/",
+           # com o link de afiliado gerado, o botão passa pelo contador do app (/ir/cupons) para aparecer no painel
+           link_shopee=(f"{app_url}/ir/cupons?o=site&e=cupons" if app_url and links_fixos.get("shopee_home")
+                        else links_fixos.get("shopee_home") or "https://shopee.com.br/"),
            produtos=sorted([p for p in todos if p["desconto"] >= 30 or p.get("menor_30d")], key=lambda p: -(p["desconto"] + p["score"] / 3))[:48])
     render("favoritos.html", "/favoritos/", titulo=f"Seus favoritos e vistos | {site['nome']}", descricao="Produtos que você salvou e viu.", noindex=True)
 
@@ -392,6 +394,7 @@ def rodar(indexnow=False):
     (DIST / "api").mkdir(exist_ok=True)
     (DIST / "api" / "catalogo.json").write_text(json.dumps({
         "gerado_em": agora_ts,
+        "links": {"cupons": links_fixos.get("shopee_home")} if links_fixos.get("shopee_home") else {},
         "nichos": {k: {"nome": n["nome"]} for k, n in nichos.items()},
         "produtos": [{"id": p["id"], "nome": p["nome"], "preco": p["preco"], "a_partir": bool(p.get("a_partir")),
                       "nota": p["nota"], "vendas": p["vendas"], "imagem": p["imagem"], "nicho": p["nicho"],

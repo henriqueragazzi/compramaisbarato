@@ -365,8 +365,11 @@ async function clique(req, env, ctx, id) {
   let destino = env.SITE_URL;
   try {
     const cat = await catalogo(env);
-    const p = cat.produtos.find((x) => x.id === id);
-    if (p) destino = p.link;
+    if (id === "cupons") destino = cat.links?.cupons || "https://shopee.com.br/";
+    else {
+      const p = cat.produtos.find((x) => x.id === id);
+      if (p) destino = p.link;
+    }
   } catch {}
   const robo = ehRobo(req, origem);
   await contar(env, ctx, robo ? "clique_robo" : "clique", origem, [id]);

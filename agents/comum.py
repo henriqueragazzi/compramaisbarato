@@ -59,3 +59,28 @@ def pontuacao(p):
         + min(comissao, 0.2) * 80, # até 16
         2,
     )
+
+
+# ---------------------------------------------------------------- campanhas da Shopee
+# Datas em que muita gente entra na Shopee para comprar várias coisas: como a comissão vale para tudo o que a pessoa
+# compra depois do clique, nessas datas o site e o Telegram dão destaque ao atalho dos cupons.
+_DIAS_SEMANA = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
+
+
+def campanha(hoje):
+    """Campanha em destaque na data (datetime no horário de Brasília) ou None.
+    Datas duplas (1.1 … 12.12): dos 4 dias antes até o próprio dia. Natal: 13 a 24/12."""
+    from datetime import date
+    d = date(hoje.year, hoje.month, hoje.day)
+    m = d.month
+    if True:
+        alvo = date(d.year, m, m)
+        falta = (alvo - d).days
+        if 0 <= falta <= 4:
+            quando = "hoje" if falta == 0 else "amanhã" if falta == 1 else f"{_DIAS_SEMANA[alvo.weekday()]}, {alvo:%d/%m}"
+            return {"nome": f"{m}.{m}", "titulo": f"{m}.{m} da Shopee", "quando": quando, "hoje": falta == 0,
+                    "texto": "Nas datas duplas a Shopee costuma liberar cupons extras de frete grátis e de desconto."}
+    if m == 12 and 13 <= d.day <= 24:
+        return {"nome": "Natal", "titulo": "Compras de Natal na Shopee", "quando": f"até 24/12", "hoje": d.day == 24,
+                "texto": "Na reta final do Natal vale conferir os cupons de frete grátis e o prazo de entrega antes de comprar."}
+    return None

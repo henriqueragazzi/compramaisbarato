@@ -14,7 +14,7 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
-from comum import DADOS, HISTORICO, PRODUTOS, config, ler_json, salvar_json
+from comum import DADOS, HISTORICO, PRODUTOS, campanha, config, ler_json, salvar_json
 
 POSTADOS = DADOS / "telegram_postados.json"
 
@@ -48,6 +48,35 @@ def enviar(token, dados, tentativas=3):
     return None
 
 
+def post_campanha(token, canal, site, app, postados, agora):
+    """Em datas de campanha, 1 post por dia (a partir das 10h) com o atalho dos cupons. True se postou."""
+    hoje = datetime.fromtimestamp(agora, BRASILIA)
+    c = campanha(hoje)
+    chave = f"campanha-{hoje:%Y-%m-%d}"
+    if not c or chave in postados or hoje.hour < 10:
+        return False
+    link = f"{app}/ir/cupons?o=telegram" if app else f"{site}/cupons/"
+    titulo = f"🔥 {c['titulo']} é HOJE!" if c["hoje"] else f"🔥 {c['titulo']}: {c['quando']}"
+    texto = (f"<b>{html.escape(titulo)}</b>\n\n{html.escape(c['texto'])}\n\n"
+             "Dica: resgate os cupons <b>antes</b> de ir para o pagamento, senão eles não aparecem no carrinho.\n\n"
+             f"🎟️ Abrir os cupons da Shopee: {html.escape(link)}\n"
+             f"📉 Ofertas com preço conferido: {html.escape(site)}/cupons/")
+    for i in range(3):
+        try:
+            r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", timeout=30,
+                              data={"chat_id": canal, "text": texto, "parse_mode": "HTML", "disable_web_page_preview": "true"})
+            break
+        except (requests.ConnectionError, requests.Timeout):
+            r = None
+            time.sleep(5 * (i + 1))
+    if r is not None and r.ok:
+        postados[chave] = agora
+        print(f"  ✓ post de campanha ({c['nome']})")
+        return True
+    print(f"  ! campanha: {r.text[:200] if r is not None else 'sem conexão com o Telegram'}")
+    return False
+
+
 def rodar(maximo=5, fila=False):
     from tg import token as _token
     token = _token()
@@ -66,6 +95,9 @@ def rodar(maximo=5, fila=False):
             print(f"Fila do Telegram: sem post agora ({motivo}).")
             return
         maximo = 1
+        if post_campanha(token, canal, site, app, postados, agora):
+            salvar_json(POSTADOS, postados)
+            return
     cands = [p for p in produtos.values() if p["id"] not in postados and (p.get("menor_30d") or p.get("queda", 0) >= 15 or p["desconto"] >= 40)]
     # primeiro os que estão no menor preço dos últimos 30 dias
     cands.sort(key=lambda p: (not p.get("menor_30d"), -(p["score"] + p.get("queda", 0))))
