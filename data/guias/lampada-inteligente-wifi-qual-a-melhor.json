@@ -1,0 +1,57 @@
+{
+ "titulo": "Lâmpada inteligente Wi-Fi: qual a melhor em 2026?",
+ "resposta_curta": "A escolha de melhor custo-benefício da lista é a Lâmpada Inteligente Wi-Fi RGB E27 da AITEK, por R$ 29,89, com nota 5.0 e 462 vendidos, compatível com Alexa e Google Assistant. Se quiser outra opção com preço parecido, a Smart LED bulbo A60 RGBW bivolt custa R$ 29,90. As lâmpadas da lista ficam entre R$ 29 e R$ 77.",
+ "intro": "Lâmpada inteligente Wi-Fi é a lâmpada comum que você liga e controla pelo celular ou por assistente de voz, podendo trocar cores e criar cenas. Esta lista traz só modelos de iluminação; os produtos em formato de lâmpada que são câmeras de segurança ficaram de fora, pois cumprem outra função.",
+ "escolhas": [
+  {
+   "id": "22699818494",
+   "rotulo": "Melhor geral",
+   "porque": "Tem a nota mais alta da lista (5.0) e o maior número de vendas entre as lâmpadas (462), por R$ 29,89. Anuncia compatibilidade com Alexa, Google Assistant, Tuya e Smart Life.",
+   "ideal_para": "Quem quer uma lâmpada RGB com boa reputação e preço baixo para começar a automatizar a casa."
+  },
+  {
+   "id": "23098723815",
+   "rotulo": "Alternativa de preço parecido",
+   "porque": "Custa R$ 29,90, quase o mesmo da opção principal, com nota 4.9. O anúncio cita formato A60, RGBW, bivolt e compatibilidade com Alexa e Google Assistente.",
+   "ideal_para": "Quem prefere o formato bulbo A60 ou quer a versão RGBW bivolt."
+  },
+  {
+   "id": "58253544945",
+   "rotulo": "Melhor para duas lâmpadas",
+   "porque": "É um kit com 2 lâmpadas Elgin de 10W, RGB e Wi-Fi, por R$ 76,90, com nota 4.9. Anuncia compatibilidade com Alexa.",
+   "ideal_para": "Quem quer iluminar dois ambientes com a mesma marca e não quer comprar uma a uma."
+  },
+  {
+   "id": "24897571457",
+   "rotulo": "Mais opções de potência e temperatura de cor",
+   "porque": "Custa R$ 58,41, com nota 4.8, e o anúncio lista potências de 20W a 50W e temperaturas de 2700K e 6500K, além de RGB e bivolt.",
+   "ideal_para": "Quem quer escolher entre luz mais quente e mais fria, ou precisa de mais potência para ambientes maiores."
+  }
+ ],
+ "como_escolher": [
+  "Confira se a lâmpada usa encaixe E27 (rosca comum) e se é bivolt antes de comprar.",
+  "Verifique se o seu assistente de voz (Alexa, Google Assistant) é citado no anúncio e se a lâmpada exige aplicativo próprio.",
+  "Muitas lâmpadas Wi-Fi funcionam só na rede de 2.4 GHz; se o seu roteador tiver só 5 GHz ativa, pode haver problema de conexão.",
+  "Para cenas com cores, escolha RGB ou RGBW; se só precisa de luz branca, modelos com temperatura de cor ajustável costumam ser suficientes."
+ ],
+ "faq": [
+  {
+   "q": "Preciso de um hub ou central para usar lâmpada Wi-Fi?",
+   "a": "Em geral não. A lâmpada Wi-Fi conecta direto na sua rede e é controlada pelo aplicativo. Um hub pode ser útil se você quiser integrar outros dispositivos, mas não é obrigatório para as lâmpadas desta lista."
+  },
+  {
+   "q": "Ela funciona se a internet cair?",
+   "a": "Depende do modelo. Muitas lâmpadas Wi-Fi precisam da rede local para receber comandos, e o controle pelo celular fora de casa exige internet. Antes de comprar, veja na descrição do produto como ele funciona sem conexão."
+  },
+  {
+   "q": "Lâmpada inteligente gasta muito mais energia?",
+   "a": "Não necessariamente. Lâmpadas de LED consomem pouco, e a lâmpada fica em standby com consumo baixo. O gasto real depende da potência e de quanto tempo ela fica acesa."
+  }
+ ],
+ "descricao_meta": "Qual a melhor lâmpada inteligente Wi-Fi? Veja opções de R$ 29 a R$ 77, com compatibilidade com Alexa e Google Assistant e dicas para escolher.",
+ "slug": "lampada-inteligente-wifi-qual-a-melhor",
+ "pergunta": "Lâmpada inteligente wifi: qual a melhor?",
+ "nicho": "tecnologia",
+ "escrito_em": 1796715705,
+ "criado_em": 1796715705
+}

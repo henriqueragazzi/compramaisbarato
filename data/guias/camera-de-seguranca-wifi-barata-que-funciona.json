@@ -1,0 +1,58 @@
+{
+ "titulo": "Câmera de Segurança Wi-Fi Barata que Funciona em 2026",
+ "resposta_curta": "Para uma câmera Wi-Fi barata e com boa avaliação, a opção mais em conta da lista é a câmera giratória de R$ 72,49, com nota 4,9, que se encaixa em soquete de lâmpada. Se a câmera for ficar do lado de fora, a Yoosee PTZ de R$ 89,99 é a alternativa mais equilibrada, com proteção IP66. As faixas da lista vão de cerca de R$ 72 a R$ 170 para uma câmera única.",
+ "intro": "Câmeras Wi-Fi baratas costumam ter preço baixo porque são modelos simples, com resolução Full HD ou inferior. Para a maioria das casas, isso já atende ao básico: ver o que acontece e receber alertas de movimento. Abaixo estão opções de perfis diferentes, todas com dados de nota e vendas.",
+ "escolhas": [
+  {
+   "id": "58255712113",
+   "rotulo": "Mais barata",
+   "porque": "Custa R$ 72,49, tem nota 4,9 e 357 vendas. É uma câmera giratória de 360° com Full HD, visão noturna e encaixe em bocal de lâmpada, e vem com cartão MicroSD de 16GB.",
+   "ideal_para": "Quem quer o menor preço possível para monitorar um cômodo interno."
+  },
+  {
+   "id": "58265582876",
+   "rotulo": "Melhor custo-benefício para área externa",
+   "porque": "Custa R$ 89,99, tem nota 4,9 e 1.135 vendas. Traz resolução 1080P, giro de 355°, visão noturna, áudio bidirecional e certificação IP66 no nome.",
+   "ideal_para": "Quem precisa de uma câmera para o quintal ou a fachada sem gastar muito."
+  },
+  {
+   "id": "58220047171",
+   "rotulo": "Externa com alerta de movimento",
+   "porque": "Custa R$ 79,79, tem nota 4,9 e 287 vendas. É uma PTZ externa de 2MP com visão noturna e alerta de movimento, indicada no anúncio para casa e comércio.",
+   "ideal_para": "Quem quer alertas de movimento em área externa com resolução um pouco maior."
+  },
+  {
+   "id": "58250861204",
+   "rotulo": "Mais vendida",
+   "porque": "Custa R$ 149,88, tem nota 4,8 e é a mais vendida da lista, com 1.914 vendas. O kit tem lente dupla, 360°, IP66, sensor de movimento, visão noturna e cartão MicroSD de 16GB.",
+   "ideal_para": "Quem quer um kit para uso externo com mais recursos e aceita pagar mais por isso."
+  }
+ ],
+ "como_escolher": [
+  "Verifique se a câmera é para uso interno ou externo. Modelos externos devem ter certificação IP66, que indica proteção contra poeira e jato de água.",
+  "Confira a rede Wi-Fi antes de comprar. A câmera precisa de Wi-Fi de 2,4 GHz, e a conexão no local de instalação deve ser estável.",
+  "Pense no cartão MicroSD. Ele guarda as gravações localmente; se a câmera não tiver cartão, verifique se o anúncio informa outra forma de armazenamento.",
+  "Dê preferência a câmeras com visão noturna e alerta de movimento, que ajudam a identificar eventos em horários de pouca luz.",
+  "Compare o preço com a nota e o número de vendas. Uma câmera muito barata com poucas avaliações merece mais cuidado."
+ ],
+ "faq": [
+  {
+   "q": "Uma câmera Wi-Fi barata grava de forma contínua?",
+   "a": "Depende do modelo e da configuração. Muitas câmeras gravam apenas quando detectam movimento, o que economiza espaço no cartão. Veja nas configurações do aplicativo se a gravação é contínua ou por evento."
+  },
+  {
+   "q": "Preciso de cartão MicroSD para usar a câmera?",
+   "a": "Em geral, sim, para guardar as gravações no próprio local. Sem cartão, a câmera pode mostrar imagens ao vivo, mas sem histórico. Confirme no anúncio se o cartão já vem incluso."
+  },
+  {
+   "q": "Como evitar problemas de conexão com câmeras Wi-Fi?",
+   "a": "Instale a câmera perto do roteador ou use um repetidor, já que paredes e distância reduzem o sinal. Também vale manter o aplicativo e o firmware atualizados e trocar a senha padrão do Wi-Fi e da conta da câmera."
+  }
+ ],
+ "descricao_meta": "Câmera de segurança Wi-Fi barata que funciona: opções de R$ 72 a R$ 170, com notas altas, visão noturna e dicas para escolher.",
+ "slug": "camera-de-seguranca-wifi-barata-que-funciona",
+ "pergunta": "Câmera de segurança wifi barata que funciona",
+ "nicho": "tecnologia",
+ "escrito_em": 1796715668,
+ "criado_em": 1796715668
+}

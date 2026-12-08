@@ -1,0 +1,52 @@
+{
+ "titulo": "Brinquedo interativo para cachorro: qual comprar em 2026",
+ "resposta_curta": "Entre os produtos disponíveis, o único pensado para cães é o Mordedor Natural Biobone Asterisco Grande, por R$ 106,20, com nota 4.9. Os demais itens da lista são para gatos e não devem ser oferecidos a cachorros. Se o seu pet for gato, os brinquedos desta seleção custam entre R$ 10,50 e R$ 58,99.",
+ "intro": "Esta seleção tem poucos brinquedos para cães. A maioria dos produtos é voltada para gatos, então confira a espécie indicada no nome antes de comprar. Abaixo estão a opção para cães e duas alternativas para gatos, caso o seu pet seja esse.",
+ "escolhas": [
+  {
+   "id": "58262960055",
+   "rotulo": "Melhor opção para cães (a única da lista)",
+   "porque": "É um mordedor natural para cães médios e grandes, sem plástico, que o nome descreve como de mordida extra forte. Tem nota 4.9 e 59 vendidos.",
+   "ideal_para": "Cães médios e grandes que gostam de mastigar e precisam de um item para roer."
+  },
+  {
+   "id": "58208398435",
+   "rotulo": "Mais barato e mais vendido (para gatos)",
+   "porque": "Brinquedo recarregável com bola automática e rabo falso elétrico, por R$ 10,50, com nota 4.9 e mais de 19 mil vendidos.",
+   "ideal_para": "Gatos que gostam de brincar sozinhos. Não é indicado para cães."
+  },
+  {
+   "id": "58106665441",
+   "rotulo": "Interativo com movimento (para gatos)",
+   "porque": "Traz mouse, penas e sons, com movimento, por R$ 58,99. Tem nota 5.0 e 168 vendidos.",
+   "ideal_para": "Gatos que se interessam por presas de brinquedo. Não é indicado para cães."
+  }
+ ],
+ "como_escolher": [
+  "Confira a espécie no nome do produto antes de comprar, porque a maioria desta lista é para gatos.",
+  "Para cães que mastigam, prefira itens de mordida e de tamanho compatível com o porte do animal.",
+  "Evite brinquedos com peças pequenas, que podem ser engolidas, e retire do alcance do cão os que se desmontam.",
+  "Supervisione a brincadeira no início para ver como o seu cão usa o brinquedo.",
+  "Troque o brinquedo se ele apresentar pedaços soltos ou rachaduras."
+ ],
+ "faq": [
+  {
+   "q": "Posso dar brinquedo de gato para cachorro?",
+   "a": "Não é recomendado. Brinquedos de gato costumam ser pequenos, leves e com penas ou partes soltas, o que pode ser perigoso para cães que mastigam e engolem."
+  },
+  {
+   "q": "Qual o tamanho ideal de um mordedor para cachorro?",
+   "a": "O ideal é que o item seja grande o suficiente para não caber inteiro na boca do cão e que seja compatível com o porte do animal. O nome do produto costuma indicar o porte recomendado."
+  },
+  {
+   "q": "Como saber se o brinquedo é seguro para o meu cão?",
+   "a": "Verifique o porte e a espécie indicados, observe se há peças que se soltam e acompanhe o uso nas primeiras vezes. Em caso de dúvida sobre o material, consulte um veterinário."
+  }
+ ],
+ "descricao_meta": "Veja qual brinquedo comprar para cachorro entre as opções disponíveis, com preços, notas e cuidados para escolher em 2026.",
+ "slug": "brinquedo-interativo-para-cachorro-qual-comprar",
+ "pergunta": "Brinquedo interativo para cachorro: qual comprar?",
+ "nicho": "pet",
+ "escrito_em": 1796715608,
+ "criado_em": 1796715608
+}

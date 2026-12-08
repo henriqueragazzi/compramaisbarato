@@ -1,0 +1,58 @@
+{
+ "titulo": "TV Box para deixar a TV smart em 2026: qual comprar",
+ "resposta_curta": "Para deixar uma TV comum smart, o TV Box Roku Streaming Stick (R$ 199,90) é a opção mais vendida da lista, com nota 4.9. Se quiser mais memória e Android, o Smart Box Proeletronic SmartPro PROSB-3000 (R$ 233,90) é uma alternativa. Os TV Boxes da lista custam entre R$ 199,90 e R$ 253,80.",
+ "intro": "Um TV Box conecta a sua TV comum à internet e aos aplicativos de streaming, transformando-a em uma smart TV. Os modelos abaixo variam em preço, sistema e memória. Veja o perfil de cada um antes de decidir.",
+ "escolhas": [
+  {
+   "id": "22398712338",
+   "rotulo": "Melhor escolha geral",
+   "porque": "É o mais vendido da lista, com 1.189 unidades vendidas e nota 4.9, por R$ 199,90. Transforma a TV em smart de forma simples, sem muita configuração.",
+   "ideal_para": "Quem quer praticidade e um aparelho com boa reputação de vendas."
+  },
+  {
+   "id": "58267495935",
+   "rotulo": "Mais recursos pelo preço",
+   "porque": "O nome indica 4K, Android 10, 2GB de RAM, 16GB de armazenamento e Wi-Fi, por R$ 233,90. É uma opção com mais especificações listadas que o modelo Roku.",
+   "ideal_para": "Quem quer um TV Box com Android e mais armazenamento para instalar aplicativos."
+  },
+  {
+   "id": "58267943027",
+   "rotulo": "Mais armazenamento",
+   "porque": "Por R$ 253,80, é o mais caro da lista. O nome informa 2GB de RAM, 32GB e expansão de memória, além de 4K e Smart TV.",
+   "ideal_para": "Quem pretende instalar muitos aplicativos ou precisa de mais espaço de armazenamento."
+  },
+  {
+   "id": "18499732032",
+   "rotulo": "Controle para acompanhar",
+   "porque": "Não transforma a TV, mas complementa qualquer TV Box. Tem touchpad RGB, Bluetooth e receptor USB, nota 4.9 e 723 vendidos, por R$ 23,19.",
+   "ideal_para": "Quem quer digitar e navegar com mais facilidade do que com o controle remoto comum."
+  }
+ ],
+ "como_escolher": [
+  "Confira se a sua TV tem entrada HDMI, que é necessária para conectar praticamente qualquer TV Box.",
+  "Veja a memória (RAM e armazenamento). Mais espaço costuma ajudar quando você instala muitos aplicativos.",
+  "Considere o sistema: modelos com Android oferecem mais liberdade para instalar apps, enquanto o Roku é mais simples de usar.",
+  "Verifique se o aparelho é bivolt, caso vá usar em regiões ou tomadas diferentes.",
+  "Se a TV já tiver controle, um mini teclado sem fio é um complemento útil para digitar em buscas e logins."
+ ],
+ "faq": [
+  {
+   "q": "TV Box precisa de internet?",
+   "a": "Sim. Para usar aplicativos de streaming, o TV Box precisa de conexão Wi-Fi ou cabo de rede, conforme o modelo."
+  },
+  {
+   "q": "Preciso de um teclado para usar o TV Box?",
+   "a": "Não é obrigatório, porque o controle que acompanha o aparelho já navega pelos menus. Um mini teclado ajuda principalmente na hora de digitar senhas e pesquisas."
+  },
+  {
+   "q": "Qual a diferença entre TV Box e Smart TV?",
+   "a": "A Smart TV já tem os aplicativos integrados. O TV Box é um aparelho externo que adiciona esses recursos a uma TV que não é smart."
+  }
+ ],
+ "descricao_meta": "Veja qual TV Box comprar para deixar sua TV smart em 2026. Comparamos modelos de R$ 199,90 a R$ 253,80 e acessórios com preço e nota.",
+ "slug": "tv-box-qual-comprar-para-deixar-a-tv-smart",
+ "pergunta": "TV box: qual comprar para deixar a TV smart?",
+ "nicho": "tecnologia",
+ "escrito_em": 1796715691,
+ "criado_em": 1796715691
+}
