@@ -79,8 +79,10 @@ def campanha(hoje):
         if 0 <= falta <= 4:
             quando = "hoje" if falta == 0 else "amanhã" if falta == 1 else f"{_DIAS_SEMANA[alvo.weekday()]}, {alvo:%d/%m}"
             return {"nome": f"{m}.{m}", "titulo": f"{m}.{m} da Shopee", "quando": quando, "hoje": falta == 0,
+                    "data": alvo.isoformat(),
                     "texto": "Nas datas duplas a Shopee costuma liberar cupons extras de frete grátis e de desconto."}
     if m == 12 and 13 <= d.day <= 24:
-        return {"nome": "Natal", "titulo": "Compras de Natal na Shopee", "quando": f"até 24/12", "hoje": d.day == 24,
+        return {"nome": "Natal", "titulo": "Compras de Natal na Shopee", "quando": "até 24/12", "hoje": d.day == 24,
+                "data": f"{d.year}-12-24",
                 "texto": "Na reta final do Natal vale conferir os cupons de frete grátis e o prazo de entrega antes de comprar."}
     return None

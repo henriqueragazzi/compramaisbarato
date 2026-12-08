@@ -1,20 +1,109 @@
-{% extends "base.html" %}{% from "macros.html" import card %}
+{% extends "base.html" %}
 {% block corpo %}
+<style>
+.cp-hero{margin:18px 0 0;border-radius:22px;padding:34px 22px 28px;color:#fff;text-align:center;
+  background:radial-gradient(120% 140% at 0% 0%,#ff8a3d 0%,#ff5a1f 45%,#d9360b 100%);box-shadow:0 14px 40px rgba(232,67,10,.25);position:relative;overflow:hidden}
+.cp-hero:before,.cp-hero:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.08)}
+.cp-hero:before{width:260px;height:260px;right:-80px;top:-90px}.cp-hero:after{width:180px;height:180px;left:-60px;bottom:-80px}
+.cp-hero>*{position:relative}
+.cp-tag{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:5px 14px;font-size:13px;font-weight:700;letter-spacing:.02em}
+.cp-hero h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:14px auto 10px;max-width:760px}
+.cp-hero p.sub{font-size:17px;opacity:.95;margin:0 auto 18px;max-width:620px}
+.cp-relogio{display:flex;justify-content:center;gap:10px;margin:4px 0 22px}
+.cp-relogio div{background:#fff;color:#d9360b;border-radius:12px;min-width:66px;padding:8px 6px 6px;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.cp-relogio b{display:block;font-size:28px;line-height:1;font-variant-numeric:tabular-nums}.cp-relogio span{font-size:11px;text-transform:uppercase;font-weight:700;color:#9a3a1a}
+.cp-btn{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#d9360b;font-weight:800;font-size:19px;text-decoration:none;border-radius:14px;padding:16px 28px;
+  box-shadow:0 8px 24px rgba(0,0,0,.18);transition:transform .12s}.cp-btn:hover{transform:translateY(-2px)}
+.cp-confia{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin:16px 0 0;font-size:13.5px;opacity:.95}
+.cp-sec{font-size:22px;margin:34px 0 14px}
+.cp-passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;counter-reset:n}
+.cp-passos div{background:#fff;border:1px solid var(--bd);border-radius:16px;padding:18px;counter-increment:n}
+.cp-passos div:before{content:counter(n);display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#fff0ea;color:var(--cor2);font-weight:800;margin-bottom:10px}
+.cp-passos div>b{display:block;margin-bottom:4px}.cp-passos span{color:var(--mut);font-size:14.5px}
+.cp-tipos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.cp-tipo{background:#fff;border:2px dashed #ffc2a8;border-radius:16px;padding:18px;position:relative}
+.cp-tipo em{font-style:normal;font-size:30px;display:block;margin-bottom:6px}.cp-tipo b{display:block;font-size:17px;margin-bottom:4px}.cp-tipo span{color:var(--mut);font-size:14.5px}
+.cp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
+.cp-prod{background:#fff;border:1px solid var(--bd);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.cp-prod img{aspect-ratio:1;object-fit:cover;background:#f2f2f2}.cp-prod .in{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.cp-prod .nm{font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-decoration:none}
+.cp-prod .ver{margin-top:auto;text-align:center;background:var(--cor);color:#fff;font-weight:700;font-size:14px;border-radius:10px;padding:9px;text-decoration:none}.cp-prod .ver:hover{background:var(--cor2)}
+.cp-seguro{background:#f1faf5;border:1px solid #cfeedd;border-radius:16px;padding:18px 20px;margin:34px 0 0}
+.cp-seguro h2{font-size:19px;margin:0 0 8px}.cp-seguro ul{margin:0;padding-left:20px}.cp-seguro li{margin:4px 0}
+.cp-fixo{display:none}
+@media(max-width:640px){.cp-hero{padding:28px 16px 22px;border-radius:18px}.cp-relogio div{min-width:58px}.cp-relogio b{font-size:24px}.cp-btn{font-size:17px;padding:15px 20px;width:100%;justify-content:center}
+  .cp-fixo{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;background:var(--cor);color:#fff;text-align:center;font-weight:800;padding:15px;border-radius:14px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  footer{padding-bottom:90px}}
+</style>
+
 <div class="bc"><a href="/">Início</a> › Cupons</div>
-<article>
-<h1>{% if campanha %}Cupons da Shopee para o {{ campanha.nome }} ({{ campanha.quando }}){% else %}Cupons e descontos da Shopee hoje{% endif %}</h1>
-<p class="meta">Atualizado em {{ conferido }}</p>
-{% if campanha %}<p><b>🔥 {{ campanha.titulo }}:</b> {{ campanha.texto }} Os cupons de campanha costumam ter quantidade limitada, então vale resgatar assim que aparecerem.</p>{% endif %}
-<div class="resposta">Os cupons oficiais da Shopee (frete grátis, desconto da loja e cupons de campanha) ficam dentro da própria Shopee e mudam todo dia. Abra a Shopee pelo botão abaixo, toque em <b>Cupons</b> e resgate os que valerem para a sua compra antes de pagar. Embaixo, as ofertas com desconto de verdade hoje, em produtos bem avaliados.</div>
-<a class="btn" href="{{ link_shopee }}" rel="sponsored nofollow noopener" target="_blank">Abrir os cupons da Shopee →</a>
-<h2>Como economizar mais</h2>
-<ul>
-<li>Resgate o cupom <b>antes</b> de ir para o pagamento: cupom não resgatado não aparece no carrinho.</li>
-<li>Confira o valor mínimo de compra do cupom de frete grátis; às vezes vale juntar dois itens da mesma loja.</li>
-<li>Veja o histórico de preço na página de cada produto aqui do site: desconto em cima de preço inflado não é desconto.</li>
-<li>Ative o alerta "Me avise quando baixar" nos produtos que você quer.</li>
-</ul>
-<p class="aviso">Não publicamos códigos inventados nem cupons vencidos. Os cupons valem conforme as regras da Shopee no momento da compra.</p>
-</article>
-{% if produtos %}<h2 class="sec">🔥 Descontos de verdade hoje</h2><div class="grid">{% for p in produtos %}{{ card(p) }}{% endfor %}</div>{% endif %}
+
+<section class="cp-hero">
+  <span class="cp-tag">{% if campanha %}🔥 {{ campanha.titulo }} · {{ campanha.quando }}{% else %}🎟️ Cupons do dia{% endif %}</span>
+  <h1>{% if campanha %}Cupons da Shopee para o {{ campanha.nome }}{% else %}Cupons e descontos da Shopee hoje{% endif %}</h1>
+  <p class="sub">{% if campanha %}{{ campanha.texto }} {% endif %}Toque no botão, abra a Shopee e resgate os cupons antes de pagar.</p>
+  {% if campanha and not campanha.hoje %}
+  <div class="cp-relogio" id="relogio" data-alvo="{{ campanha.data }}T00:00:00-03:00" aria-label="Contagem regressiva">
+    <div><b data-u="d">–</b><span>dias</span></div><div><b data-u="h">–</b><span>horas</span></div><div><b data-u="m">–</b><span>min</span></div><div><b data-u="s">–</b><span>seg</span></div>
+  </div>
+  {% endif %}
+  <a class="cp-btn" href="{{ link_shopee }}" rel="sponsored nofollow noopener" target="_blank">🎟️ Ver os cupons na Shopee →</a>
+  <div class="cp-confia"><span>✓ Abre no site ou app oficial da Shopee</span><span>✓ Sem cadastro aqui</span><span>✓ Grátis</span></div>
+</section>
+
+<div class="resposta" style="margin-top:22px">Os cupons oficiais da Shopee (frete grátis, desconto da loja e cupons de campanha) ficam dentro da própria Shopee e mudam todo dia. Abra a Shopee pelo botão acima, entre na área de <b>Cupons</b> e resgate os que valerem para a sua compra antes de pagar. Mais abaixo, as ofertas com desconto de verdade hoje, em produtos bem avaliados. <span class="meta">Atualizado em {{ conferido }}.</span></div>
+
+<h2 class="cp-sec">Como pegar os cupons em 3 passos</h2>
+<div class="cp-passos">
+  <div><b>Abra a Shopee pelo botão</b><span>Ele abre o site ou o app oficial da Shopee, já logado se você costuma usar.</span></div>
+  <div><b>Entre na área de cupons</b><span>Na página inicial da Shopee, procure por "Cupons" e toque em <b>Resgatar</b> nos que valem para o que você quer comprar.</span></div>
+  <div><b>Resgate antes de pagar</b><span>Cupom não resgatado não aparece no carrinho. Confira no pagamento se o desconto entrou.</span></div>
+</div>
+
+<h2 class="cp-sec">Que cupons costumam aparecer</h2>
+<div class="cp-tipos">
+  <div class="cp-tipo"><em>🚚</em><b>Frete grátis</b><span>O mais comum. Veja o valor mínimo de compra: às vezes vale juntar dois itens da mesma loja.</span></div>
+  <div class="cp-tipo"><em>🏷️</em><b>Cupom da loja</b><span>Aparece na página do produto ou da loja. Dá para somar com o de frete grátis.</span></div>
+  <div class="cp-tipo"><em>🔥</em><b>Cupom de campanha</b><span>Em datas como 12.12 e Natal costumam sair cupons extras, com quantidade limitada. Resgate assim que aparecerem.</span></div>
+</div>
+
+{% if produtos %}
+<h2 class="cp-sec">🔥 Descontos de verdade hoje</h2>
+<p class="meta" style="margin:-6px 0 14px">Produtos com nota alta e muitas vendas. Conferimos o histórico de preço: desconto em cima de preço inflado não entra.</p>
+<div class="cp-grid">{% for p in produtos %}
+<div class="cp-prod">
+  <a href="/p/{{ p.slug }}/"><img src="{{ p.imagem }}" alt="{{ p.nome }}" loading="lazy" width="300" height="300"></a>
+  <div class="in">
+    <a class="nm" href="/p/{{ p.slug }}/">{{ p.nome }}</a>
+    <div>{% if p.a_partir %}<span class="meta">a partir de </span>{% endif %}<span class="preco">{{ p.preco|brl }}</span>{% if p.preco_antigo %}<span class="antigo">{{ p.preco_antigo|brl }}</span>{% endif %}</div>
+    <div class="meta">⭐ {{ p.nota }} · {{ p.vendas|milhar }} vendidos</div>
+    <div>{% if p.desconto >= 10 %}<span class="selo off">-{{ p.desconto }}%</span> {% endif %}{% if p.menor_30d %}<span class="selo">Menor preço em 30 dias</span>{% endif %}</div>
+    <a class="ver" href="{{ compra(p, 'site', 'cupons') }}" rel="sponsored nofollow noopener" target="_blank">Ver na Shopee</a>
+  </div>
+</div>{% endfor %}</div>
+{% endif %}
+
+<section class="cp-seguro">
+  <h2>🔒 É seguro?</h2>
+  <ul>
+    <li>O {{ site.nome }} é um guia independente de ofertas, <b>não é a Shopee</b>. A gente não vende nada e não pede seus dados.</li>
+    <li>Os botões levam para a <b>Shopee oficial</b> (shopee.com.br ou o app). Compra, pagamento e entrega são feitos lá, com a proteção da Shopee.</li>
+    <li>Participamos do programa de afiliados da Shopee: se você comprar depois de clicar aqui, podemos ganhar uma comissão. <b>O preço para você é o mesmo.</b></li>
+    <li>Não publicamos códigos inventados nem cupons vencidos. Os cupons valem conforme as regras da Shopee no momento da compra.</li>
+  </ul>
+</section>
+
+<a class="cp-fixo" href="{{ link_shopee }}" rel="sponsored nofollow noopener" target="_blank">🎟️ Ver os cupons na Shopee</a>
+
+{% if campanha and not campanha.hoje %}
+<script>
+(function(){var el=document.getElementById("relogio");if(!el)return;var alvo=new Date(el.dataset.alvo).getTime();
+function p(n){return n<10?"0"+n:n}
+function tic(){var r=Math.max(0,alvo-Date.now()),s=Math.floor(r/1000);
+ var v={d:Math.floor(s/86400),h:p(Math.floor(s%86400/3600)),m:p(Math.floor(s%3600/60)),s:p(s%60)};
+ for(var k in v){var b=el.querySelector('[data-u="'+k+'"]');if(b)b.textContent=v[k]}
+ if(r<=0)el.style.display="none"}
+tic();setInterval(tic,1000)})();
+</script>
+{% endif %}
 {% endblock %}

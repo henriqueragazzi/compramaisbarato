@@ -245,7 +245,7 @@ def rodar(indexnow=False):
            # com o link de afiliado gerado, o botão passa pelo contador do app (/ir/cupons) para aparecer no painel
            link_shopee=(f"{app_url}/ir/cupons?o=site&e=cupons" if app_url and links_fixos.get("shopee_home")
                         else links_fixos.get("shopee_home") or "https://shopee.com.br/"),
-           produtos=sorted([p for p in todos if p["desconto"] >= 30 or p.get("menor_30d")], key=lambda p: -(p["desconto"] + p["score"] / 3))[:48])
+           produtos=sorted([p for p in todos if p["desconto"] >= 30 or p.get("menor_30d")], key=lambda p: -(p["desconto"] + p["score"] / 3))[:24])
     render("favoritos.html", "/favoritos/", titulo=f"Seus favoritos e vistos | {site['nome']}", descricao="Produtos que você salvou e viu.", noindex=True)
 
     # GUIAS POR FAIXA DE PREÇO (sem IA): "/guia/<slug>/ate-100-reais/"
