@@ -1,0 +1,58 @@
+{
+ "titulo": "Comedouro automático para cães e gatos vale a pena? Guia 2026",
+ "resposta_curta": "Vale a pena para quem tem rotina irregular, passa muitas horas fora de casa ou cuida de mais de um pet. Na lista, o alimentador de 2L com Wi-Fi é o mais barato e o mais vendido, por R$ 212,98, e as opções de 4L e 6L ficam entre R$ 216,98 e R$ 354,95.",
+ "intro": "Um comedouro automático libera ração em horários programados, o que ajuda a manter a rotina do pet mesmo quando você não está em casa. Ele não substitui a supervisão nem a orientação do veterinário sobre quantidade e tipo de alimento. Abaixo estão opções da lista para perfis diferentes.",
+ "escolhas": [
+  {
+   "id": "40352641942",
+   "rotulo": "Mais barato e mais vendido",
+   "porque": "É o menor preço da lista, R$ 212,98, com 520 unidades vendidas e nota 4.9. Tem Wi-Fi e capacidade de 2L, adequada para uma refeição por vez em pets de porte pequeno a médio.",
+   "ideal_para": "Quem quer começar com um modelo mais barato e controlar a alimentação pelo celular."
+  },
+  {
+   "id": "23293523328",
+   "rotulo": "Capacidade intermediária",
+   "porque": "Tem 4L de capacidade por R$ 216,98, com nota 4.9 e 412 vendas. Fica entre o modelo de 2L e os de 6L, sem subir muito o preço.",
+   "ideal_para": "Quem precisa de mais ração para ficar vários dias sem reabastecer."
+  },
+  {
+   "id": "43309316177",
+   "rotulo": "Para mais de um pet",
+   "porque": "Tem 6L, é indicado para 3 gatos ou cães e funciona com alimentação cronometrada. Custa R$ 296,98 e tem nota 4.9.",
+   "ideal_para": "Casas com mais de um animal que precisam de horários separados de alimentação."
+  },
+  {
+   "id": "43409304595",
+   "rotulo": "Maior capacidade com altura ajustável",
+   "porque": "Tem 6L e elevação ajustável, o que permite adaptar a altura do comedouro ao porte do animal. Tem nota 5.0 e custa R$ 354,95.",
+   "ideal_para": "Quem tem um pet de porte maior ou prefere a tigela mais alta."
+  }
+ ],
+ "como_escolher": [
+  "Confira a capacidade pela sua rotina: 2L serve para poucas refeições, enquanto 4L a 6L cobrem vários dias ou mais de um animal.",
+  "Veja se o modelo tem programação de horários e quantas refeições por dia permite.",
+  "Se quiser controlar pelo celular, procure modelos com Wi-Fi e aplicativo, e confirme se o app é compatível com o seu aparelho.",
+  "Observe a altura do comedouro em relação ao tamanho do pet, principalmente em animais maiores ou idosos.",
+  "Confirme a tensão elétrica (bivolt ou não) antes de comprar, pois nem todos os anúncios informam isso."
+ ],
+ "faq": [
+  {
+   "q": "Comedouro automático substitui a supervisão do pet?",
+   "a": "Não. Ele libera a ração no horário programado, mas não substitui a observação diária. Vale checar se a comida está sendo consumida e se o animal está bem."
+  },
+  {
+   "q": "Qual cuidado é importante para manter o aparelho funcionando?",
+   "a": "Limpe o reservatório e a bandeja com frequência, retirando restos de ração úmida que possam estragar. Também confira se a ração está seca e se o mecanismo de liberação não está travado."
+  },
+  {
+   "q": "Preciso de bebedouro automático também?",
+   "a": "Não é obrigatório, mas a água deve estar sempre disponível e limpa. Se o pet bebe pouca água, converse com o veterinário sobre a hidratação antes de decidir."
+  }
+ ],
+ "descricao_meta": "Comedouro automático para cães e gatos vale a pena? Veja opções de 2L a 6L, com Wi-Fi e programação, e saiba como escolher.",
+ "slug": "comedouro-automatico-para-gato-e-cachorro-vale-a-pena",
+ "pergunta": "Comedouro automático para gato e cachorro vale a pena?",
+ "nicho": "pet",
+ "escrito_em": 1796694415,
+ "criado_em": 1796694415
+}

@@ -1,0 +1,63 @@
+{
+ "titulo": "Melhor shampoo para cachorro em 2026: 5 opções por perfil",
+ "resposta_curta": "Para banho de rotina, o Shampoo Antiparasitário World Veterinária Dug's para Cães (500 mL, R$ 10,97, nota 4.9 e mais de 3 mil vendas) é um bom ponto de partida. Se seu cão tem pele sensível, coceira ou alergia, o XARMIE Aloe Therapy (500 mL, R$ 79,90) foi pensado para isso, mas vale confirmar com o veterinário. Os preços das opções desta lista vão de R$ 9,99 a R$ 79,90.",
+ "intro": "Não existe um shampoo que sirva para todos os cães. O ideal depende do tipo de pelo, da sensibilidade da pele e da frequência dos banhos. Abaixo estão opções com boa nota e bom volume de vendas, organizadas por perfil de uso.",
+ "escolhas": [
+  {
+   "id": "23597371285",
+   "rotulo": "Melhor custo-benefício para banho de rotina",
+   "porque": "Tem nota 4.9, mais de 3 mil vendas e custa R$ 10,97 pelos 500 mL. O nome indica uso antiparasitário, então leia o rótulo para confirmar se atende à sua necessidade.",
+   "ideal_para": "Quem quer um shampoo barato e conhecido para banhos regulares."
+  },
+  {
+   "id": "18098210626",
+   "rotulo": "Mais barato e muito vendido",
+   "porque": "Custa R$ 9,99 pelos 500 mL e tem nota 4.9 com mais de 6 mil vendas. O título traz mais de uma indicação (clorexidina ou antiparasitário), então confira qual é a versão do seu produto.",
+   "ideal_para": "Quem busca o menor preço possível e quer conferir o rótulo antes da compra."
+  },
+  {
+   "id": "54150886136",
+   "rotulo": "Para pele com coceira ou alergia",
+   "porque": "O nome indica uso para alergias, coceiras e irritações. Tem nota 4.9 e 500 mL por R$ 79,90. Não substitui acompanhamento veterinário quando há lesões ou coceira persistente.",
+   "ideal_para": "Cães com pele sensível, desde que o tutor já tenha orientação do veterinário."
+  },
+  {
+   "id": "46614128977",
+   "rotulo": "Maior rendimento para banhos frequentes",
+   "porque": "Vêm 5 litros por R$ 39,90, com nota 4.9 e 824 vendas. A proposta anti odor aparece no nome. Como o volume é grande, o custo por mL fica bem menor que nas opções de 500 mL.",
+   "ideal_para": "Quem dá banho com frequência, tem mais de um cão ou trabalha com banho e tosa."
+  },
+  {
+   "id": "23494086802",
+   "rotulo": "Para filhotes",
+   "porque": "O kit traz shampoo de 700 mL e condicionador por R$ 23,99, com nota 4.9. O nome indica uso em filhotes, cães e gatos.",
+   "ideal_para": "Filhotes ou tutores que querem shampoo e condicionador do mesmo fabricante."
+  }
+ ],
+ "como_escolher": [
+  "Confira o tipo de pelo e da pele: pelo longo, pelo curto e pele sensível pedem produtos diferentes.",
+  "Se houver coceira, vermelhidão, descamação ou feridas, procure um veterinário antes de trocar de produto.",
+  "Evite banhos com muita frequência: o excesso pode ressecar a pele, mesmo com shampoo indicado.",
+  "Leia o rótulo com atenção para confirmar a indicação (cães, filhotes, gatos) e se o produto é para uso diluído ou direto."
+ ],
+ "faq": [
+  {
+   "q": "Posso usar shampoo humano no cachorro?",
+   "a": "Não é recomendado. O pH da pele do cão é diferente do humano, e isso pode causar ressecamento ou irritação. Prefira shampoos feitos para cães."
+  },
+  {
+   "q": "Com que frequência devo dar banho no cachorro?",
+   "a": "Depende da raça, do pelo, da atividade e da pele do animal. Em geral, banhos muito frequentes podem ressecar a pele. Pergunte ao veterinário qual é a periodicidade ideal para o seu cão."
+  },
+  {
+   "q": "Shampoo de clorexidina ou antiparasitário serve para todo cão?",
+   "a": "Não necessariamente. Esses tipos têm indicações específicas. Use conforme o rótulo e, em caso de dúvida ou problema de pele, consulte um veterinário."
+  }
+ ],
+ "descricao_meta": "Veja os melhores shampoos para cachorro em 2026, com opções por perfil, de R$ 9,99 a R$ 79,90, e dicas para escolher o ideal.",
+ "slug": "qual-o-melhor-shampoo-para-cachorro",
+ "pergunta": "Qual o melhor shampoo para cachorro?",
+ "nicho": "pet",
+ "escrito_em": 1796694458,
+ "criado_em": 1796694458
+}
