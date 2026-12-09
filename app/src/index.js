@@ -261,7 +261,7 @@ async function chamarFerramenta(nome, args, env, ctx, req) {
       loja: "Shopee",
       url_compra: linkCompra(env, req, p.id, quem),
       url_detalhes: `${env.SITE_URL}/p/${p.slug}/`,
-    }));
+    })));
     // atalho para os cupons oficiais da Shopee (útil para quem vai comprar; também é link de afiliado)
     const cupons = cat.links?.cupons ? { texto: "Antes de pagar, pegue os cupons da Shopee (frete grátis e desconto)", url: `${base}/ir/cupons?o=${quem}` } : null;
     const texto = produtos.length
