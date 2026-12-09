@@ -144,7 +144,11 @@ function buscar(cat, consulta, precoMax, qtd) {
   const passos = [[n <= 2 ? 1 : Math.ceil(n / 2), n >= 4], [n <= 2 ? 1 : Math.max(2, Math.ceil(n / 3)), true]];
   for (const [minimo, exigePrincipal] of passos) {
     const res = pontuados.filter((x) => x[0] >= minimo && (!exigePrincipal || x[3])).sort((a, b) => b[1] - a[1]);
-    if (res.length) return res.slice(0, qtd).map((x) => x[2]);
+    if (res.length) {
+      const out = res.slice(0, qtd).map((x) => x[2]);
+      out.cobertura = Math.max(...res.slice(0, qtd).map((x) => x[0])) / n; // fração dos termos que o melhor resultado casou
+      return out;
+    }
   }
   return [];
 }
@@ -198,6 +202,12 @@ async function sha256hex(t) {
   return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("");
 }
 const codigoLink = (u) => (String(u || "").match(/^https:\/\/s\.shopee\.com\.br\/([A-Za-z0-9]{4,24})$/) || [])[1] || "";
+async function anotarDebug(env, linha) {
+  try {
+    await env.DB.prepare("CREATE TABLE IF NOT EXISTS debug (ts TEXT, linha TEXT)").run();
+    await env.DB.prepare("INSERT INTO debug VALUES (?1, ?2)").bind(new Date().toISOString(), linha).run();
+  } catch {}
+}
 async function shopeeAoVivo(env, ctx, consulta, precoMax, qtd) {
   const cred = credShopee(env);
   const kw = String(consulta || "").replace(/[,;].*$/, "").trim().slice(0, 80); // só o produto, sem as instruções coladas
@@ -214,9 +224,12 @@ async function shopeeAoVivo(env, ctx, consulta, precoMax, qtd) {
         headers: { "Content-Type": "application/json", Authorization: `SHA256 Credential=${cred.id}, Timestamp=${ts}, Signature=${assinatura}` } });
       const d = await r.json();
       nodes = d?.data?.productOfferV2?.nodes || [];
+      if (d.errors || !nodes.length) await anotarDebug(env, `shopee ao vivo "${kw}": HTTP ${r.status} ${JSON.stringify(d.errors || "0 produtos").slice(0, 200)}`);
       if (!d.errors) ctx.waitUntil(caches.default.put(chave, new Response(JSON.stringify(nodes), { headers: { "Cache-Control": "max-age=10800" } })));
-    } catch { nodes = []; }
+    } catch (e) { nodes = []; await anotarDebug(env, `shopee ao vivo "${kw}": ${String(e).slice(0, 200)}`); }
   }
+  const ok = nodes.filter((n) => codigoLink(n.offerLink));
+  if (nodes.length && !ok.length) await anotarDebug(env, `shopee ao vivo "${kw}": ${nodes.length} produtos sem offerLink curto (ex.: ${String(nodes[0].offerLink).slice(0, 60)})`);
   return nodes
     .map((n) => ({ id: "s" + n.itemId, nome: String(n.productName || "").trim(), preco: Number(n.priceMin || n.price) || 0,
       nota: Math.round((Number(n.ratingStar) || 0) * 10) / 10, vendas: Number(n.sales) || 0, imagem: n.imageUrl, codigo: codigoLink(n.offerLink) }))
@@ -241,9 +254,12 @@ async function chamarFerramenta(nome, args, env, ctx, req) {
     await contar(env, ctx, "mencao", quem, ["buscar_produtos"]);
     await contar(env, ctx, "resultado", quem, achados.map((p) => p.id));
     // registra se o CATÁLOGO tinha o produto (a lista de buscas sem resultado vira produto novo no catálogo)
-    await registrarBusca(env, ctx, "buscar_produtos", args.consulta, achados.length > 0);
+    await registrarBusca(env, ctx, "buscar_produtos", args.consulta, achados.length > 0 && (achados.cobertura || 0) >= 0.6);
     const base = new URL(req.url).origin;
-    const aoVivo = achados.length ? [] : await shopeeAoVivo(env, ctx, args.consulta, Number(args.preco_maximo) || 0, qtd);
+    // catálogo sem nada, ou só com produto parecido (menos de 60% das palavras): busca na Shopee ao vivo
+    const fraco = !achados.length || (achados.cobertura || 0) < 0.6;
+    let aoVivo = fraco ? await shopeeAoVivo(env, ctx, args.consulta, Number(args.preco_maximo) || 0, qtd) : [];
+    if (aoVivo.length) achados.length = 0; // os da Shopee ao vivo batem melhor com o pedido
     if (aoVivo.length) await contar(env, ctx, "resultado", quem, aoVivo.map((p) => p.id));
     const produtos = aoVivo.map((p) => ({
       id: p.id, nome: p.nome, preco: p.preco, preco_texto: brl(p.preco), nota: p.nota, vendas: p.vendas,
