@@ -147,6 +147,7 @@ function buscar(cat, consulta, precoMax, qtd) {
     if (res.length) {
       const out = res.slice(0, qtd).map((x) => x[2]);
       out.cobertura = Math.max(...res.slice(0, qtd).map((x) => x[0])) / n; // fração dos termos que o melhor resultado casou
+      out.termos = n;
       return out;
     }
   }
@@ -217,12 +218,17 @@ async function shopeeAoVivo(env, ctx, consulta, precoMax, qtd) {
   try { const c = await caches.default.match(chave); if (c) nodes = await c.json(); } catch {}
   if (!nodes) {
     const corpo = JSON.stringify({ query: `query($kw:String){productOfferV2(keyword:$kw,sortType:2,page:1,limit:40){nodes{itemId productName priceMin price ratingStar sales imageUrl offerLink}}}`, variables: { kw } });
-    const ts = Math.floor(Date.now() / 1000);
-    const assinatura = await sha256hex(`${cred.id}${ts}${corpo}${cred.secret}`);
     try {
-      const r = await fetch("https://open-api.affiliate.shopee.com.br/graphql", { method: "POST", body: corpo,
-        headers: { "Content-Type": "application/json", Authorization: `SHA256 Credential=${cred.id}, Timestamp=${ts}, Signature=${assinatura}` } });
-      const d = await r.json();
+      let r, d;
+      for (let i = 0; i < 3; i++) { // a API devolve "System Error [10000]" de vez em quando; tentar de novo resolve
+        const ts = Math.floor(Date.now() / 1000);
+        const assinatura = await sha256hex(`${cred.id}${ts}${corpo}${cred.secret}`);
+        r = await fetch("https://open-api.affiliate.shopee.com.br/graphql", { method: "POST", body: corpo,
+          headers: { "Content-Type": "application/json", Authorization: `SHA256 Credential=${cred.id}, Timestamp=${ts}, Signature=${assinatura}` } });
+        d = await r.json();
+        if (!JSON.stringify(d.errors || "").includes("10000")) break;
+        await new Promise((ok) => setTimeout(ok, 700 * (i + 1)));
+      }
       nodes = d?.data?.productOfferV2?.nodes || [];
       if (d.errors || !nodes.length) await anotarDebug(env, `shopee ao vivo "${kw}": HTTP ${r.status} ${JSON.stringify(d.errors || "0 produtos").slice(0, 200)}`);
       if (!d.errors) ctx.waitUntil(caches.default.put(chave, new Response(JSON.stringify(nodes), { headers: { "Cache-Control": "max-age=10800" } })));
@@ -254,10 +260,11 @@ async function chamarFerramenta(nome, args, env, ctx, req) {
     await contar(env, ctx, "mencao", quem, ["buscar_produtos"]);
     await contar(env, ctx, "resultado", quem, achados.map((p) => p.id));
     // registra se o CATÁLOGO tinha o produto (a lista de buscas sem resultado vira produto novo no catálogo)
-    await registrarBusca(env, ctx, "buscar_produtos", args.consulta, achados.length > 0 && (achados.cobertura || 0) >= 0.6);
+    await registrarBusca(env, ctx, "buscar_produtos", args.consulta, achados.length > 0 && (achados.cobertura || 0) >= (achados.termos <= 3 ? 1 : 0.6));
     const base = new URL(req.url).origin;
     // catálogo sem nada, ou só com produto parecido (menos de 60% das palavras): busca na Shopee ao vivo
-    const fraco = !achados.length || (achados.cobertura || 0) < 0.6;
+    // (em buscas de até 3 palavras, precisa casar todas: "vara de pesca carretilha" não pode virar cadeira de praia)
+    const fraco = !achados.length || (achados.cobertura || 0) < (achados.termos <= 3 ? 1 : 0.6);
     let aoVivo = fraco ? await shopeeAoVivo(env, ctx, args.consulta, Number(args.preco_maximo) || 0, qtd) : [];
     if (aoVivo.length) achados.length = 0; // os da Shopee ao vivo batem melhor com o pedido
     if (aoVivo.length) await contar(env, ctx, "resultado", quem, aoVivo.map((p) => p.id));
