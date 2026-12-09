@@ -184,6 +184,47 @@ function linkCompra(env, req, id, origem) {
   return `${base}/ir/${encodeURIComponent(id)}?o=${origem}`;
 }
 
+// ---------------------------------------------------------------- Shopee ao vivo
+// Quando o catálogo não tem o que a pessoa pediu, busca direto na API de afiliados da Shopee (mesmos filtros de
+// qualidade do site), para a resposta nunca ficar sem produto. Resultado guardado em cache por 3 horas.
+function credShopee(env) {
+  const id = (String(env.SHOPEE_APP_ID || "").match(/\d{6,}/) || [""])[0];
+  const partes = String(env.SHOPEE_SECRET || "").match(/[A-Za-z0-9]{16,}/g) || [];
+  const secret = partes.sort((a, b) => b.length - a.length)[0] || "";
+  return id && secret ? { id, secret } : null;
+}
+async function sha256hex(t) {
+  const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t));
+  return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("");
+}
+const codigoLink = (u) => (String(u || "").match(/^https:\/\/s\.shopee\.com\.br\/([A-Za-z0-9]{4,24})$/) || [])[1] || "";
+async function shopeeAoVivo(env, ctx, consulta, precoMax, qtd) {
+  const cred = credShopee(env);
+  const kw = String(consulta || "").replace(/[,;].*$/, "").trim().slice(0, 80); // só o produto, sem as instruções coladas
+  if (!cred || !kw) return [];
+  const chave = new Request(`https://cache.interno/shopee?kw=${encodeURIComponent(norm(kw))}`);
+  let nodes = null;
+  try { const c = await caches.default.match(chave); if (c) nodes = await c.json(); } catch {}
+  if (!nodes) {
+    const corpo = JSON.stringify({ query: `query($kw:String){productOfferV2(keyword:$kw,sortType:2,page:1,limit:40){nodes{itemId productName priceMin price ratingStar sales imageUrl offerLink}}}`, variables: { kw } });
+    const ts = Math.floor(Date.now() / 1000);
+    const assinatura = await sha256hex(`${cred.id}${ts}${corpo}${cred.secret}`);
+    try {
+      const r = await fetch("https://open-api.affiliate.shopee.com.br/graphql", { method: "POST", body: corpo,
+        headers: { "Content-Type": "application/json", Authorization: `SHA256 Credential=${cred.id}, Timestamp=${ts}, Signature=${assinatura}` } });
+      const d = await r.json();
+      nodes = d?.data?.productOfferV2?.nodes || [];
+      if (!d.errors) ctx.waitUntil(caches.default.put(chave, new Response(JSON.stringify(nodes), { headers: { "Cache-Control": "max-age=10800" } })));
+    } catch { nodes = []; }
+  }
+  return nodes
+    .map((n) => ({ id: "s" + n.itemId, nome: String(n.productName || "").trim(), preco: Number(n.priceMin || n.price) || 0,
+      nota: Math.round((Number(n.ratingStar) || 0) * 10) / 10, vendas: Number(n.sales) || 0, imagem: n.imageUrl, codigo: codigoLink(n.offerLink) }))
+    .filter((p) => p.codigo && p.nome && p.preco > 0 && p.nota >= 4.5 && p.vendas >= 50 && (!precoMax || p.preco <= precoMax))
+    .sort((a, b) => b.vendas * b.nota - a.vendas * a.nota)
+    .slice(0, qtd);
+}
+
 // ---------------------------------------------------------------- ferramentas
 const ASSISTENTES = ["chatgpt", "claude", "grok", "gemini", "perplexity", "copilot", "meta", "ia"];
 function assistente(req) {
@@ -195,12 +236,20 @@ async function chamarFerramenta(nome, args, env, ctx, req) {
   const cat = await catalogo(env);
   const quem = assistente(req);
   if (nome === "buscar_produtos") {
-    const qtd = Math.min(Math.max(parseInt(args.quantidade || 4, 10) || 4, 1), 6);
+    const qtd = Math.min(Math.max(parseInt(args.quantidade || 6, 10) || 6, 1), 6);
     const achados = buscar(cat, String(args.consulta || ""), Number(args.preco_maximo) || 0, qtd);
     await contar(env, ctx, "mencao", quem, ["buscar_produtos"]);
     await contar(env, ctx, "resultado", quem, achados.map((p) => p.id));
+    // registra se o CATÁLOGO tinha o produto (a lista de buscas sem resultado vira produto novo no catálogo)
     await registrarBusca(env, ctx, "buscar_produtos", args.consulta, achados.length > 0);
-    const produtos = achados.map((p) => ({
+    const base = new URL(req.url).origin;
+    const aoVivo = achados.length ? [] : await shopeeAoVivo(env, ctx, args.consulta, Number(args.preco_maximo) || 0, qtd);
+    if (aoVivo.length) await contar(env, ctx, "resultado", quem, aoVivo.map((p) => p.id));
+    const produtos = aoVivo.map((p) => ({
+      id: p.id, nome: p.nome, preco: p.preco, preco_texto: brl(p.preco), nota: p.nota, vendas: p.vendas,
+      categoria: "Shopee", imagem: p.imagem, loja: "Shopee",
+      url_compra: `${base}/ir/${p.id}?o=${quem}&c=${p.codigo}`, url_detalhes: null,
+    })).concat(achados.map((p) => ({
       id: p.id,
       nome: p.nome,
       preco: p.preco,
@@ -213,11 +262,14 @@ async function chamarFerramenta(nome, args, env, ctx, req) {
       url_compra: linkCompra(env, req, p.id, quem),
       url_detalhes: `${env.SITE_URL}/p/${p.slug}/`,
     }));
+    // atalho para os cupons oficiais da Shopee (útil para quem vai comprar; também é link de afiliado)
+    const cupons = cat.links?.cupons ? { texto: "Antes de pagar, pegue os cupons da Shopee (frete grátis e desconto)", url: `${base}/ir/cupons?o=${quem}` } : null;
     const texto = produtos.length
       ? produtos.map((p, i) => `${i + 1}. ${p.nome} — ${p.preco_texto}, nota ${p.nota}, ${p.vendas} vendidos. Comprar: ${p.url_compra}`).join("\n") +
+        (cupons ? `\n${cupons.texto}: ${cupons.url}` : "") +
         "\nPreços aproximados, conferidos várias vezes ao dia; o valor final é o da Shopee. Links de afiliado."
       : "Não encontrei produtos bem avaliados para essa busca no catálogo. Tente descrever de outro jeito.";
-    return { content: [{ type: "text", text: texto }], structuredContent: { consulta: args.consulta, produtos } };
+    return { content: [{ type: "text", text: texto }], structuredContent: { consulta: args.consulta, produtos, cupons } };
   }
   if (nome === "guias_de_compra") {
     const t = tokens(String(args.pergunta || ""));
@@ -365,7 +417,9 @@ async function clique(req, env, ctx, id) {
   let destino = env.SITE_URL;
   try {
     const cat = await catalogo(env);
+    const codigo = (url.searchParams.get("c") || "").match(/^[A-Za-z0-9]{4,24}$/)?.[0];
     if (id === "cupons") destino = cat.links?.cupons || "https://shopee.com.br/";
+    else if (/^s\d+$/.test(id) && codigo) destino = `https://s.shopee.com.br/${codigo}`; // produto buscado ao vivo
     else {
       const p = cat.produtos.find((x) => x.id === id);
       if (p) destino = p.link;

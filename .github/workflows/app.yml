@@ -12,6 +12,8 @@ jobs:
       CLOUDFLARE_ACCOUNT_ID: fc2bbe24f2304a4688a3b7e0a75463ec
       PAINEL_SENHA: ${{ secrets.PAINEL_SENHA }}
       LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+      SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
       LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'anthropic' }}
       LLM_MODEL: ${{ vars.LLM_MODEL }}
       LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
@@ -73,3 +75,8 @@ jobs:
           printf '%s' "$LLM_PROVIDER" | npx -y wrangler@4 secret put LLM_PROVIDER
           if [ -n "$LLM_MODEL" ]; then printf '%s' "$LLM_MODEL" | npx -y wrangler@4 secret put LLM_MODEL; fi
           if [ -n "$LLM_BASE_URL" ]; then printf '%s' "$LLM_BASE_URL" | npx -y wrangler@4 secret put LLM_BASE_URL; fi
+      - name: Chaves da Shopee (busca ao vivo quando o catálogo não tem o produto)
+        if: steps.check.outputs.ok == 'true' && env.SHOPEE_APP_ID != ''
+        run: |
+          printf '%s' "$SHOPEE_APP_ID" | npx -y wrangler@4 secret put SHOPEE_APP_ID
+          printf '%s' "$SHOPEE_SECRET" | npx -y wrangler@4 secret put SHOPEE_SECRET

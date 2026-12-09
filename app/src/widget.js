@@ -15,6 +15,7 @@ export const WIDGET_HTML = `<!doctype html>
 button{margin-top:auto;border:0;border-radius:10px;background:var(--cor);color:#fff;font-weight:700;padding:9px;cursor:pointer}
 .rodape{font-size:11px;color:var(--mut);padding:0 2px}
 .vazio{padding:12px;color:var(--mut)}
+.cupons{display:block;width:100%;margin:2px 0 8px;background:transparent;color:var(--cor);border:2px dashed var(--cor);font-size:14px}
 </style></head><body>
 <div id="app"><div class="vazio">Carregando…</div></div>
 <script>
@@ -37,9 +38,9 @@ button{margin-top:auto;border:0;border-radius:10px;background:var(--cor);color:#
         '<div class="in"><div class="nm">'+esc(p.nome)+'</div><div class="preco">'+esc(p.preco_texto)+'</div>'+
         '<div class="meta">⭐ '+esc(p.nota)+' · '+Number(p.vendas).toLocaleString('pt-BR')+' vendidos</div>'+
         '<button data-i="'+i+'">Ver na Shopee</button></div></div>';
-    }).join('')+'</div><div class="rodape">Preços aproximados, conferidos várias vezes ao dia. O valor final é o da Shopee. Links de afiliado · Achados CMB</div>';
+    }).join('')+'</div>'+(out.cupons?'<button class="cupons" data-c="1">🎟️ '+esc(out.cupons.texto)+'</button>':'')+'<div class="rodape">Preços aproximados, conferidos várias vezes ao dia. O valor final é o da Shopee. Links de afiliado · Achados CMB</div>';
     Array.prototype.forEach.call(app.querySelectorAll('button'),function(b){
-      b.onclick=function(){abrir(out.produtos[+b.getAttribute('data-i')].url_compra)};
+      b.onclick=function(){abrir(b.getAttribute('data-c')?out.cupons.url:out.produtos[+b.getAttribute('data-i')].url_compra)};
     });
   }
   // Handshake do padrão MCP Apps (outros hosts); no ChatGPT, window.openai já entrega os dados.
