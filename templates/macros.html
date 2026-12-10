@@ -1,5 +1,5 @@
 {% macro card(p) -%}
-<a class="card" href="/p/{{ p.slug }}/">
+<div class="card"><a class="ir" href="/p/{{ p.slug }}/">
   <img src="{{ p.imagem }}" alt="{{ p.nome }}" loading="lazy" width="300" height="300">
   <div class="in">
     <div class="nm">{{ p.nome }}</div>
@@ -8,6 +8,7 @@
     <div>{% if p.desconto >= 10 %}<span class="selo off">-{{ p.desconto }}%</span> {% endif %}{% if p.menor_30d %}<span class="selo">Menor preço em 30 dias</span>{% endif %}</div>
   </div>
 </a>
+<a class="shp" href="{{ compra(p, 'site', 'card') }}" rel="sponsored nofollow noopener" target="_blank">Ver na Shopee →</a></div>
 {%- endmacro %}
 {% macro alerta(site, p) -%}{% if site.telegram_bot %}<a class="alerta" href="https://t.me/{{ site.telegram_bot }}?start=a{{ p.id }}" rel="nofollow noopener" target="_blank">🔔 Me avise quando baixar</a>{% endif %}{%- endmacro %}
 {% macro guia_link(g) -%}

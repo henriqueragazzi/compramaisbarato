@@ -132,6 +132,21 @@ def rodar(indexnow=False):
             return p["link"]
         return f"{app_url}/ir/{p['id']}?o={origem}" + (f"&e={elemento}" if elemento else "")
     env.globals["compra"] = compra
+    # link de afiliado para a página inicial da Shopee (cupons). Fica disponível em todas as páginas (faixa do topo),
+    # porque qualquer clique num link de afiliado conta para compras na Shopee nos 7 dias seguintes.
+    links_fixos = ler_json(RAIZ / "data" / "links_fixos.json", {})
+    if not links_fixos.get("shopee_home") and os.environ.get("SHOPEE_APP_ID"):
+        try:
+            from shopee import Shopee
+            links_fixos["shopee_home"] = Shopee().link_curto("https://shopee.com.br/", ["cupons"])
+            (RAIZ / "data" / "links_fixos.json").write_text(json.dumps(links_fixos, indent=1), encoding="utf-8")
+        except Exception as e:
+            print(f"cupons: link da Shopee não gerado ({e})")
+    def link_cupons(elemento="cupons"):
+        if app_url and links_fixos.get("shopee_home"):
+            return f"{app_url}/ir/cupons?o=site&e={elemento}"
+        return links_fixos.get("shopee_home") or "https://shopee.com.br/"
+    env.globals["link_cupons"] = link_cupons
     env.globals["app_url"] = app_url
     env.globals["provedor_ia"] = {"anthropic": "Anthropic (modelos Claude)", "gemini": "Google (modelos Gemini)"}.get(
         os.environ.get("LLM_PROVIDER", "anthropic").lower(), "um provedor de IA compatível com a API da OpenAI")
@@ -232,19 +247,10 @@ def rodar(indexnow=False):
     urls.pop()  # página de busca fora do sitemap
 
     # CUPONS: atalho para os cupons oficiais da Shopee + ofertas com desconto real (sem inventar códigos)
-    links_fixos = ler_json(RAIZ / "data" / "links_fixos.json", {})
-    if not links_fixos.get("shopee_home") and os.environ.get("SHOPEE_APP_ID"):
-        try:
-            from shopee import Shopee
-            links_fixos["shopee_home"] = Shopee().link_curto("https://shopee.com.br/", ["cupons"])
-            (RAIZ / "data" / "links_fixos.json").write_text(json.dumps(links_fixos, indent=1), encoding="utf-8")
-        except Exception as e:
-            print(f"cupons: link da Shopee não gerado ({e})")
     render("cupons.html", "/cupons/", titulo=f"Cupons e descontos da Shopee hoje | {site['nome']}",
            descricao="Como pegar os cupons oficiais da Shopee e as ofertas com desconto de verdade hoje, em produtos bem avaliados.",
            # com o link de afiliado gerado, o botão passa pelo contador do app (/ir/cupons) para aparecer no painel
-           link_shopee=(f"{app_url}/ir/cupons?o=site&e=cupons" if app_url and links_fixos.get("shopee_home")
-                        else links_fixos.get("shopee_home") or "https://shopee.com.br/"),
+           link_shopee=link_cupons("cupons"),
            produtos=sorted([p for p in todos if p["desconto"] >= 30 or p.get("menor_30d")], key=lambda p: -(p["desconto"] + p["score"] / 3))[:24])
     render("favoritos.html", "/favoritos/", titulo=f"Seus favoritos e vistos | {site['nome']}", descricao="Produtos que você salvou e viu.", noindex=True)
 

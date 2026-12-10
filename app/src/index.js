@@ -291,7 +291,8 @@ async function chamarFerramenta(nome, args, env, ctx, req) {
       ? produtos.map((p, i) => `${i + 1}. ${p.nome} — ${p.preco_texto}, nota ${p.nota}, ${p.vendas} vendidos. Comprar: ${p.url_compra}`).join("\n") +
         (cupons ? `\n${cupons.texto}: ${cupons.url}` : "") +
         "\nPreços aproximados, conferidos várias vezes ao dia; o valor final é o da Shopee. Links de afiliado."
-      : "Não encontrei produtos bem avaliados para essa busca no catálogo. Tente descrever de outro jeito.";
+      : "Não encontrei produtos bem avaliados para essa busca no catálogo. Tente descrever de outro jeito." +
+        (cupons ? `\n${cupons.texto}: ${cupons.url}` : "");
     return { content: [{ type: "text", text: texto }], structuredContent: { consulta: args.consulta, produtos, cupons } };
   }
   if (nome === "guias_de_compra") {
@@ -313,7 +314,8 @@ async function chamarFerramenta(nome, args, env, ctx, req) {
     const texto = saida.length
       ? saida.map((g) => `${g.titulo}\n${g.resposta}\n` + g.indicados.map((i) => `- ${i.rotulo}: ${i.nome} (${i.preco}, nota ${i.nota}) ${i.url_compra}`).join("\n") + `\nGuia completo: ${g.url}`).join("\n\n")
       : "Ainda não há um guia para essa dúvida. Use buscar_produtos para ver opções bem avaliadas.";
-    return { content: [{ type: "text", text: texto }], structuredContent: { guias: saida } };
+    const cuponsG = cat.links?.cupons ? `\nAntes de pagar, pegue os cupons da Shopee (frete grátis e desconto): ${new URL(req.url).origin}/ir/cupons?o=${quem}` : "";
+    return { content: [{ type: "text", text: texto + (saida.length ? cuponsG : "") }], structuredContent: { guias: saida } };
   }
   throw Object.assign(new Error(`Ferramenta desconhecida: ${nome}`), { code: -32602 });
 }
@@ -421,14 +423,22 @@ async function debugVer(env) {
 // Em 25/11 um robô com cara de navegador abriu ~1.470 links de uma vez; esse é o caso que o item 3 pega.
 const UA_ROBO = /bot|crawl|spider|slurp|preview|fetch|python|curl|wget|httpclient|headless|facebookexternalhit|whatsapp|telegram|semrush|ahrefs|bytespider|gptbot|claude|perplexity|lighthouse|scrapy|axios|node|go-http|java\//i;
 const NUVEM = /amazon|aws|google|microsoft|azure|digitalocean|hetzner|ovh|linode|akamai|oracle|alibaba|tencent|huawei cloud|contabo|vultr|choopa|leaseweb|m247|scaleway|cloudflare|hostinger|datacamp|zenlayer|g-core|psychz|colocrossing/i;
-function ehRobo(req, origem) {
+// Devolve "" quando parece pessoa, ou o motivo de ser tratado como robô (vai para o painel como tipo "robo_motivo").
+function motivoRobo(req, origem) {
   const ua = req.headers.get("user-agent") || "";
-  if (!ua || UA_ROBO.test(ua)) return true;
-  if (NUVEM.test(req.cf?.asOrganization || "")) return true;
+  if (!ua) return "sem-ua";
+  const m = ua.match(UA_ROBO);
+  if (m) return "ua-" + m[0].toLowerCase().replace(/[^a-z]/g, "").slice(0, 16);
+  const org = req.cf?.asOrganization || "";
+  const n = org.match(NUVEM);
+  // iCloud Private Relay (iPhone) sai por Akamai/Cloudflare/Fastly: fica separado para dar para ver se são pessoas
+  if (n) return "nuvem-" + n[0].toLowerCase().replace(/[^a-z]/g, "").slice(0, 16) + (/mobile|iphone|ipad|android/i.test(ua) ? "-cel" : "");
   // O app do ChatGPT abre o link em navegadores internos que nem sempre mandam Sec-Fetch-User.
-  if (ASSISTENTES.includes(origem)) return false;
-  return req.headers.get("sec-fetch-user") !== "?1";
+  if (ASSISTENTES.includes(origem)) return "";
+  if (req.headers.get("sec-fetch-user") !== "?1") return "sem-clique" + (/mobile|iphone|ipad|android/i.test(ua) ? "-cel" : "");
+  return "";
 }
+function ehRobo(req, origem) { return motivoRobo(req, origem) !== ""; }
 
 // ---------------------------------------------------------------- clique e estatísticas
 async function clique(req, env, ctx, id) {
@@ -448,8 +458,10 @@ async function clique(req, env, ctx, id) {
       if (p) destino = p.link;
     }
   } catch {}
-  const robo = ehRobo(req, origem);
+  const motivo = motivoRobo(req, origem);
+  const robo = motivo !== "";
   await contar(env, ctx, robo ? "clique_robo" : "clique", origem, [id]);
+  if (robo) await contar(env, ctx, "robo_motivo", motivo, [origem]);
   if (e && !robo) await contar(env, ctx, "elemento", e, [id]);
   return new Response(null, { status: 302, headers: { Location: destino, "Cache-Control": "no-store", ...CORS } });
 }
