@@ -254,6 +254,21 @@ def rodar(indexnow=False):
            produtos=sorted([p for p in todos if p["desconto"] >= 30 or p.get("menor_30d")], key=lambda p: -(p["desconto"] + p["score"] / 3))[:24])
     render("favoritos.html", "/favoritos/", titulo=f"Seus favoritos e vistos | {site['nome']}", descricao="Produtos que você salvou e viu.", noindex=True)
 
+    # INSTAGRAM: pauta de hoje e amanhã, artes das fotos/carrosséis (/insta/m/) e a página do link na bio (/insta/)
+    itens_ig = []
+    try:
+        import instagram as IG
+        pauta_ig = IG.garantir_pauta(produtos)
+        print(f"Instagram: {IG.gerar_artes(pauta_ig, produtos, DIST / 'insta' / 'm')} artes")
+        itens_ig = IG.itens_recentes(pauta_ig, produtos)
+    except Exception as e:  # noqa: BLE001
+        print(f"instagram: pauta/artes falharam ({e})")
+    render("insta.html", "/insta/", titulo=f"Ofertas do Instagram | {site['nome']}",
+           descricao="As ofertas dos posts do Instagram, com o link direto para a Shopee e os cupons do dia.",
+           itens=itens_ig, noindex=True,
+           cupons_ig=(f"{app_url}/ir/cupons?o=instagram&e=bio" if app_url and links_fixos.get("shopee_home")
+                      else links_fixos.get("shopee_home") or "https://shopee.com.br/"))
+
     # GUIAS POR FAIXA DE PREÇO (sem IA): "/guia/<slug>/ate-100-reais/"
     def sem_acento(t):
         return unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()

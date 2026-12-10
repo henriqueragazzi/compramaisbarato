@@ -67,7 +67,7 @@ footer{margin-top:50px;background:#fff;border-top:1px solid var(--bd);padding:28
     {% if campanha %}<a href="/cupons/" style="color:#ee4d2d;font-weight:700">🔥 {{ campanha.nome }}</a>{% endif %}{% if black_friday %}<a href="/black-friday/" style="color:#111;font-weight:700">🖤 Black Friday</a>{% endif %}<a href="/guias/">Guias</a><a href="/ofertas/">Ofertas</a><a href="/baixou/">Baixou</a><a href="/cupons/">Cupons</a><a href="/favoritos/">❤️</a><a href="/conectar/">Usar no ChatGPT</a>
   </nav>
 </div></header>
-{% if caminho != "/cupons/" %}<a class="faixa-cp" href="{{ link_cupons('faixa') }}" rel="sponsored nofollow noopener" target="_blank">🎟️ {% if campanha %}{{ campanha.titulo }}, {{ campanha.quando }}: {% endif %}<span>pegue os cupons de frete grátis e desconto →</span></a>{% endif %}
+{% if caminho not in ["/cupons/", "/insta/"] %}<a class="faixa-cp" href="{{ link_cupons('faixa') }}" rel="sponsored nofollow noopener" target="_blank">🎟️ {% if campanha %}{{ campanha.titulo }}, {{ campanha.quando }}: {% endif %}<span>pegue os cupons de frete grátis e desconto →</span></a>{% endif %}
 <main class="wrap">
 {% block corpo %}{% endblock %}
 {% if site.telegram or site.whatsapp %}<div class="convite"><div><b>📢 Receba as melhores ofertas do dia</b><br><span class="meta">Só produtos bem avaliados, com preço que realmente baixou. Grátis.</span></div><div style="display:flex;gap:8px;flex-wrap:wrap">{% if site.telegram %}<a href="{{ site.telegram }}" rel="noopener" target="_blank">Entrar no Telegram</a>{% endif %}{% if site.whatsapp %}<a class="wa" href="{{ site.whatsapp }}" rel="noopener" target="_blank">Entrar no WhatsApp</a>{% endif %}</div></div>{% endif %}

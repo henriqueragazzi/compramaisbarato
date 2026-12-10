@@ -86,12 +86,12 @@ def falar_preco(v):
     return f"{reais} reais" + (f" e {int(cent)}" if int(cent) else "")
 
 
-def roteiro(p, nome):
+def roteiro(p, nome, fala_fim="Toca no produto aqui embaixo pra ver o preço de hoje."):
     """Texto da narração: gancho, prova social e chamada (~8 a 10s em voz rápida)."""
     nota = str(p["nota"]).replace(".", ",")
     abre = ("Menor preço dos últimos 30 dias!" if p.get("menor_30d") else "Olha esse achado da Shopee!")
     return (f"{abre} {nome}, de {falar_preco(p['preco_antigo'])} por {falar_preco(p['preco'])}. "
-            f"Nota {nota}, com {p['vendas']} vendidos. Toca no produto aqui embaixo pra ver o preço de hoje.")
+            f"Nota {nota}, com {p['vendas']} vendidos. {fala_fim}")
 
 
 def narrar(texto, destino):
@@ -139,7 +139,7 @@ def selo(d, x, y, texto, f, cor):
     return y + f.size + 30
 
 
-def camadas(p, nome, pasta):
+def camadas(p, nome, pasta, chamada="Toque no produto aqui embaixo", seta=True):
     """3 PNGs transparentes, um por cena. Texto só entre y=190 e y≈760 (acima do produto)."""
     preco = brl(p["preco"]) + ("+" if p.get("a_partir") else "")
     gancho = (f"Menor preço em 30 dias: {nome.lower()}" if p.get("menor_30d")
@@ -159,11 +159,11 @@ def camadas(p, nome, pasta):
             antigo = f"de {brl(p['preco_antigo'])}"
             y = caixa_texto(d, y + 20, f"{antigo}  por {preco}", f)
         else:
-            y = caixa_texto(d, y, "Toque no produto aqui embaixo", fonte("Black", 66), fundo=LARANJA + (235,))
+            y = caixa_texto(d, y, chamada, fonte("Black", 66), fundo=LARANJA + (235,))
             y = caixa_texto(d, y + 20, f"{preco} · preço pode mudar", fonte("Bold", 42))
-            # seta para baixo
-            cx, cy = W / 2, y + 40
-            d.polygon([(cx - 55, cy), (cx + 55, cy), (cx, cy + 70)], fill=LARANJA)
+            if seta:  # seta para baixo (aponta para o card do produto no app da Shopee)
+                cx, cy = W / 2, y + 40
+                d.polygon([(cx - 55, cy), (cx + 55, cy), (cx, cy + 70)], fill=LARANJA)
         caminho = pasta / f"t{c}.png"
         im.save(caminho)
         arquivos.append(caminho)
@@ -176,12 +176,12 @@ def rodar(cmd):
         raise RuntimeError(r.stderr[-800:])
 
 
-def renderizar(p, nome, pasta, com_voz):
-    """Devolve True se o vídeo saiu com narração."""
+def renderizar(p, nome, pasta, com_voz, chamada=None, fala_fim=None):
+    """Devolve True se o vídeo saiu com narração. chamada/fala_fim trocam o fim (ex.: Instagram: "link na bio")."""
     pasta.mkdir(parents=True, exist_ok=True)
     voz, dur_voz = pasta / "voz.mp3", None
     if com_voz:
-        dur_voz = narrar(roteiro(p, nome), voz)
+        dur_voz = narrar(roteiro(p, nome, fala_fim) if fala_fim else roteiro(p, nome), voz)
     dur = max(DUR, round((dur_voz or 0) + 0.8, 2))
     foto = pasta / "foto.jpg"
     urllib.request.urlretrieve(p["imagem"], foto)
@@ -193,7 +193,7 @@ def renderizar(p, nome, pasta, com_voz):
     fundo = Image.blend(fundo, Image.new("RGB", (W, H), (0, 0, 0)), 0.35)
     fundo.save(pasta / "fundo.png")
     img.resize((W, W), Image.LANCZOS).save(pasta / "q.png")
-    t = camadas(p, nome, pasta)
+    t = camadas(p, nome, pasta, chamada, seta=False) if chamada else camadas(p, nome, pasta)
     n = int(dur * FPS)
     # entrada com "soco" de zoom (1.18 → 1.0 em 0,6s) e depois zoom lento: movimento desde o 1º quadro
     z = "if(lt(on,18),1.18-0.01*on,1.0+0.0011*(on-18))"

@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block corpo %}
+<style>
+.ig-topo{text-align:center;margin:18px 0 8px}.ig-topo h1{font-size:clamp(26px,6vw,38px);margin:6px 0}
+.ig-topo p{color:var(--mut);margin:0 0 14px}
+.ig-cp{display:block;text-align:center;background:#ee4d2d;color:#fff;font-weight:800;font-size:18px;text-decoration:none;border-radius:14px;padding:15px 18px;margin:0 auto 14px;max-width:560px;box-shadow:0 8px 24px rgba(238,77,45,.25)}
+.ig-busca{display:flex;gap:8px;max-width:560px;margin:0 auto 18px}.ig-busca input{flex:1;font:inherit;font-size:18px;padding:12px 14px;border:2px solid #ee4d2d;border-radius:12px}
+.ig-lista{display:grid;gap:12px;max-width:760px;margin:0 auto}
+.ig-it{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center;background:#fff;border:1px solid var(--bd);border-radius:14px;padding:12px}
+.ig-it img{width:110px;height:110px;object-fit:cover;border-radius:10px}
+.ig-n{display:inline-block;background:#1d1d1f;color:#fff;font-weight:800;border-radius:8px;padding:2px 9px;font-size:14px}
+.ig-nm{font-size:15px;margin:6px 0 4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ig-pr{font-weight:800;font-size:19px}.ig-it .shp{display:inline-block;margin-top:8px;background:#ee4d2d;color:#fff;font-weight:700;text-decoration:none;border-radius:10px;padding:8px 14px;font-size:14px}
+.ig-it.oculto{display:none}.ig-vazio{text-align:center;color:var(--mut)}
+</style>
+<div class="ig-topo">
+  <h1>📸 Ofertas do Instagram</h1>
+  <p>Viu uma oferta no nosso Instagram? Procure o número dela aqui e toque em <b>Ver na Shopee</b>.</p>
+</div>
+<a class="ig-cp" href="{{ cupons_ig }}" rel="sponsored nofollow noopener" target="_blank">🎟️ {% if campanha %}{{ campanha.titulo }}: {% endif %}pegar cupons de frete grátis na Shopee</a>
+{% if itens %}
+<div class="ig-busca"><input id="ign" type="number" inputmode="numeric" placeholder="Número da oferta (ex.: {{ itens[0].n }})" aria-label="Número da oferta"></div>
+<div class="ig-lista" id="igl">
+{% for i in itens %}
+  <div class="ig-it" data-n="{{ i.n }}" id="n{{ i.n }}">
+    <a href="{{ compra(i, 'instagram', 'bio-foto') }}" rel="sponsored nofollow noopener" target="_blank"><img src="{{ i.imagem }}" alt="{{ i.nome }}" loading="lazy" width="110" height="110"></a>
+    <div>
+      <span class="ig-n">nº {{ i.n }}</span>{% if i.desconto >= 10 %} <span class="selo off">-{{ i.desconto }}%</span>{% endif %}
+      <div class="ig-nm">{{ i.nome }}</div>
+      <div>{% if i.a_partir %}<span class="meta">a partir de </span>{% endif %}<span class="ig-pr">{{ i.preco|brl }}</span> <span class="meta">⭐ {{ i.nota }} · {{ i.vendas|milhar }} vendidos</span></div>
+      <a class="shp" href="{{ compra(i, 'instagram', 'bio') }}" rel="sponsored nofollow noopener" target="_blank">Ver na Shopee →</a>
+    </div>
+  </div>
+{% endfor %}
+</div>
+<p class="ig-vazio" id="igv" style="display:none">Não achei esse número entre as ofertas dos últimos dias. Veja as <a href="/ofertas/">ofertas de hoje</a>.</p>
+<script>
+(function(){var i=document.getElementById('ign'),l=document.querySelectorAll('.ig-it'),v=document.getElementById('igv');
+function f(){var q=i.value.trim(),n=0;l.forEach(function(e){var ok=!q||e.getAttribute('data-n')===q;e.classList.toggle('oculto',!ok);if(ok)n++});v.style.display=n?'none':'block'}
+i.addEventListener('input',f);var h=location.hash.replace('#n','');if(h){i.value=h;f()}})();
+</script>
+{% else %}
+<p class="ig-vazio">As ofertas dos posts aparecem aqui. Enquanto isso, veja as <a href="/ofertas/">ofertas de hoje</a>.</p>
+{% endif %}
+<p class="aviso" style="text-align:center;margin-top:22px">Preços conferidos na Shopee em {{ conferido }}; o valor válido é o da Shopee na hora da compra. Links de afiliado: podemos ganhar comissão, sem custo extra para você.</p>
+{% endblock %}
