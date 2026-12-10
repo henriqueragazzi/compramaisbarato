@@ -130,6 +130,7 @@ nichos:
       - calibrador digital pneu
       - bauleto moto
       - capa de chuva moto
+      - pneu carro
   presentes:
     nome: "Presentes"
     emoji: "🎁"
@@ -160,6 +161,7 @@ nichos:
       - presente para quem gosta de cozinhar
       - kit utensílios de cozinha presente
       - avental de cozinha
+      - violão folk
 
   beleza:
     nome: "Beleza e perfumaria"
@@ -274,6 +276,7 @@ nichos:
       - bicicleta acessórios
       - roupa de academia feminina
       - tênis de corrida
+      - vara de pesca carretilha
   bebe:
     nome: "Bebê e criança"
     curto: "Bebê"
