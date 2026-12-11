@@ -53,7 +53,11 @@ API = API_IG
 RUPLOAD = "https://rupload.facebook.com/ig-api-upload/v22.0"
 
 # horário de Brasília e formato de cada post do dia (o fim da tarde e a noite têm mais gente no Instagram)
-SLOTS = [(9, "reels"), (12, "carrossel"), (15, "foto"), (18, "reels"), (20, "carrossel"), (22, "reels")]
+# Reels são o que traz alcance nos perfis grandes de achadinhos: 4 Reels + 2 carrosséis por dia
+SLOTS = [(9, "reels"), (12, "carrossel"), (15, "reels"), (18, "reels"), (20, "carrossel"), (22, "reels")]
+PALAVRA = "QUERO"   # "Comenta QUERO que eu te mando o link": o robô responde no direct (--responder)
+RESPONDIDOS = PASTA / "respondidos.json"
+RESPONDER_DIAS = 7  # a Meta só deixa responder no direct comentários de até 7 dias
 JANELA_H = 3          # se o robô atrasar, o post ainda sai até 3h depois do horário
 ITENS_CARROSSEL = 4
 NAO_REPETIR_DIAS = 21
@@ -250,7 +254,7 @@ def arte_produto(item, destino):
     y = _texto_centro(d, y, linha, _fonte("Bold", 34), CINZA, max_linhas=1)
     # rodapé: como achar o link
     d.rectangle([0, IH - 96, IW, IH], fill=ESCURO)
-    t = f"Link na bio  ·  procure o nº {item['n']}"
+    t = f"Comenta {PALAVRA} que eu te mando o link"
     f = _fonte("Black", 44)
     d.text(((IW - d.textlength(t, font=f)) / 2, IH - 74), t, font=f, fill=BRANCO)
     im.save(destino, "JPEG", quality=88, optimize=True)
@@ -330,20 +334,23 @@ def legenda(post, produtos):
         preco = ("a partir de " if i.get("a_partir") else "") + brl(i["preco"])
         era = f" (era {brl(i['preco_antigo'])}, -{i['desconto']}%)" if i.get("preco_antigo") and i.get("desconto", 0) >= 10 else ""
         vendas = f"{i['vendas']:,}".replace(",", ".")
-        corpo = (f"{topo}\n\n💰 {preco}{era}\n⭐ Nota {str(i['nota']).replace('.', ',')} · {vendas} vendidos"
-                 f"\n\n👉 Link na bio: toque em \"Ofertas do Insta\" e procure o nº {i['n']}.")
+        abre = (f"{i['gancho']} 👀\n\n" if i.get("gancho") else "") + topo
+        corpo = (f"{abre}\n\n💰 {preco}{era}\n⭐ Nota {str(i['nota']).replace('.', ',')} · {vendas} vendidos"
+                 f"\n\n📩 Comenta {PALAVRA} que eu te mando o link no direct!"
+                 f"\n👉 Ou no link da bio (\"Ofertas do Insta\"), oferta nº {i['n']}.")
     else:
         linhas = []
         for i in itens:
             p = ("a partir de " if i.get("a_partir") else "") + brl(i["preco"])
             linhas.append(f"nº {i['n']} · {i['curto']}: {p}" + (f" (-{i['desconto']}%)" if i.get("desconto", 0) >= 10 else ""))
         corpo = ("🛒 Achados com desconto de verdade hoje:\n\n" + "\n".join(linhas) +
-                 "\n\n👉 Link na bio: toque em \"Ofertas do Insta\" e procure o número.")
+                 f"\n\n📩 Comenta {PALAVRA} que eu te mando os links no direct!"
+                 "\n👉 Ou no link da bio (\"Ofertas do Insta\"), procure o número.")
     nicho = itens[0].get("nicho", "")
     return (corpo + "\n🎟️ No mesmo link tem o atalho para os cupons de frete grátis da Shopee."
             f"\n\nPreço conferido em {hora}; pode mudar na Shopee."
             "\n#publi Link de afiliado: posso ganhar comissão, sem custo extra para você."
-            f"\n\n#achadosshopee #shopee #achadinhos #ofertas #promocao {TAGS_NICHO.get(nicho, '')}").strip()
+            f"\n\n#achadinhos #achadosshopee #shopee {TAGS_NICHO.get(nicho, '')}").strip()
 
 
 # ------------------------------------------------------------------ token
@@ -431,6 +438,7 @@ def _url_ok(url):
 
 def publicar(post, produtos, tk, uid):
     site = config()["site"]["url"].rstrip("/")
+    caminho = renderizar_reels(post, produtos) if post["formato"] == "reels" else None
     texto = legenda(post, produtos)
     if post["formato"] == "foto":
         url = f"{site}/insta/m/{nome_arquivo(post, 0)}"
@@ -448,7 +456,6 @@ def publicar(post, produtos, tk, uid):
             _esperar(c, tk)
         cid = _api("POST", f"{uid}/media", tk, media_type="CAROUSEL", children=",".join(filhos), caption=texto)["id"]
     else:
-        caminho = renderizar_reels(post, produtos)
         cid = _api("POST", f"{uid}/media", tk, media_type="REELS", upload_type="resumable", caption=texto,
                    share_to_feed="true")["id"]
         import requests  # noqa: PLC0415
@@ -467,16 +474,88 @@ def publicar(post, produtos, tk, uid):
 
 
 def renderizar_reels(post, produtos, pasta=None):
-    from videos import renderizar  # noqa: PLC0415
+    """Reels no formato dos perfis grandes de achadinhos (agents/reels_viral.py). Guarda o gancho no item,
+    para a legenda usar o mesmo."""
+    import reels_viral  # noqa: PLC0415
     i = atual(post["itens"][0], produtos)
     pasta = Path(pasta or RAIZ / "cache_videos" / "ig" / str(i["n"]))
+    if not i.get("gancho"):
+        g = reels_viral.ganchos([i])[i["id"]]
+        post["itens"][0].update(gancho=g["gancho"], fala=g["fala"])
+        i.update(gancho=g["gancho"], fala=g["fala"])
     if not (pasta / "video.mp4").exists():
-        if not i.get("preco_antigo"):  # o vídeo mostra "de X por Y"; sem preço antigo, usa o atual
-            i["preco_antigo"] = i["preco"]
-        renderizar(i, i.get("curto") or " ".join(i["nome"].split()[:4]), pasta, True,
-                   chamada=f"Link na bio: oferta nº {i['n']}",
-                   fala_fim=f"O link tá na bio, é a oferta número {i['n']}.")
+        reels_viral.renderizar(i, pasta, i["gancho"], i.get("fala") or i["gancho"], PALAVRA)
     return pasta / "video.mp4"
+
+
+# ------------------------------------------------------------------ comentários → direct
+GATILHO = re.compile(r"\b(quero+|qro|link|links|eu|amei|manda|me manda|preço|preco|onde)\b|🙋|🙏|🙌|❤|😍", re.I)
+
+
+def _api_json(caminho, tk, corpo):
+    import requests  # noqa: PLC0415
+    r = requests.post(f"{API}/{caminho}", params={"access_token": tk}, json=corpo, timeout=60)
+    j = r.json() if r.headers.get("content-type", "").startswith(("application/json", "text/javascript")) else {}
+    if not r.ok or "error" in j:
+        raise ErroIG(f"{caminho}: {r.status_code} {json.dumps(j.get('error', r.text[:300]), ensure_ascii=False)[:400]}")
+    return j
+
+
+def mensagem_dm(itens, app_url):
+    linhas = []
+    for i in itens:
+        url = f"{app_url}/ir/{i['id']}?o=instagram&e=dm" if app_url else i.get("link")
+        linhas.append(f"🛒 Oferta nº {i['n']} · {i.get('curto') or i['nome'][:40]}:\n{url}")
+    cupons = f"\n\n🎟️ Antes de pagar, pega os cupons de frete grátis: {app_url}/ir/cupons?o=instagram&e=dm" if app_url else ""
+    return ("Oi! Aqui está o link que você pediu 😊\n\n" + "\n\n".join(linhas) + cupons +
+            "\n\nO preço pode mudar na Shopee. Link de afiliado: posso ganhar comissão, sem custo extra para você.")
+
+
+def responder(pauta, postados, tk, uid):
+    """Responde no direct quem comentou a palavra nos posts dos últimos 7 dias, e responde o comentário em público."""
+    app_url = (config()["site"].get("app_url") or "").rstrip("/")
+    feitos = ler_json(RESPONDIDOS, {})
+    limite = agora() - timedelta(days=RESPONDER_DIAS)
+    enviados = falhas = 0
+    for chave, info in list(postados.items()):
+        try:
+            if datetime.fromisoformat(info["em"]) < limite:
+                continue
+        except Exception:  # noqa: BLE001
+            continue
+        dia, hora = chave.rsplit("-", 1)
+        post = next((p for p in pauta.get("dias", {}).get(dia, []) if str(p["hora"]) == hora), None)
+        if not post:
+            continue
+        try:
+            coms = _api("GET", f"{info['id']}/comments", tk, fields="id,text,from,timestamp", limit="100").get("data", [])
+        except ErroIG as e:
+            print(f"::warning::comentários de {chave}: {e}")
+            continue
+        for c in coms:
+            if c["id"] in feitos or (c.get("from") or {}).get("id") == uid or not GATILHO.search(c.get("text", "")):
+                continue
+            dm_ok = False
+            try:
+                _api_json(f"{uid}/messages", tk, {"recipient": {"comment_id": c["id"]},
+                                                  "message": {"text": mensagem_dm(post["itens"], app_url)}})
+                dm_ok = True
+                enviados += 1
+            except ErroIG as e:
+                falhas += 1
+                print(f"::warning::direct para o comentário {c['id']} falhou: {e}")
+            nums = ", ".join(f"nº {i['n']}" for i in post["itens"])
+            resp = ("Te mandei no direct! 📩 Se não aparecer, olha em Solicitações de mensagem 😉" if dm_ok else
+                    f"O link tá na bio, em \"Ofertas do Insta\": oferta {nums} 😉")
+            try:
+                _api("POST", f"{c['id']}/replies", tk, message=resp)
+            except ErroIG as e:
+                print(f"::warning::resposta pública ao comentário {c['id']} falhou: {e}")
+            feitos[c["id"]] = {"em": agora().isoformat(timespec="minutes"), "dm": dm_ok, "post": chave}
+    if enviados or falhas:
+        PASTA.mkdir(parents=True, exist_ok=True)
+        salvar_json(RESPONDIDOS, dict(list(feitos.items())[-3000:]))
+    print(f"Instagram: {enviados} directs enviados, {falhas} falharam")
 
 
 def devido(pauta, postados, quando=None):
@@ -494,6 +573,7 @@ def main():
     ap.add_argument("--devido", action="store_true")
     ap.add_argument("--postar", action="store_true")
     ap.add_argument("--previa", metavar="PASTA")
+    ap.add_argument("--responder", action="store_true")
     a = ap.parse_args()
     produtos = ler_json(PRODUTOS, {})
     if a.previa:
@@ -512,6 +592,9 @@ def main():
     if a.devido:
         print(post["formato"] if post else "")
         return
+    if a.responder:
+        responder(pauta, postados, token(), _segredo("IG_USER_ID"))
+        return
     if a.postar:
         if not post:
             print("nada para postar neste horário")
@@ -523,6 +606,7 @@ def main():
         except ErroIG as e:
             print(f"::warning::Instagram: post {chave} ({post['formato']}) não saiu: {e}")
             return
+        salvar_json(PAUTA, pauta)  # guarda o gancho do Reels (usado também na página /insta/)
         postados[chave] = {"id": mid, "link": link, "formato": post["formato"], "numeros": [i["n"] for i in post["itens"]],
                            "em": agora().isoformat(timespec="minutes")}
         salvar_json(POSTADOS, dict(list(postados.items())[-500:]))

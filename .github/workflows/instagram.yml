@@ -2,7 +2,7 @@ name: Instagram
 
 on:
   schedule:
-    - cron: "7 * * * *"   # de hora em hora; o script só posta nos 6 horários do dia (9, 12, 15, 18, 20 e 22h de Brasília)
+    - cron: "7,37 * * * *"   # a cada 30 min: posta nos 6 horários do dia (9, 12, 15, 18, 20 e 22h de Brasília) e responde comentários
   workflow_dispatch:
 
 permissions:
@@ -45,6 +45,9 @@ jobs:
       - name: Postar
         if: steps.devido.outputs.formato != ''
         run: python agents/instagram.py --postar
+      - name: Responder comentários no direct
+        if: steps.check.outputs.ok == 'true'
+        run: python agents/instagram.py --responder || echo "::warning::responder falhou"
       - name: Salvar
         if: steps.check.outputs.ok == 'true'
         run: |
