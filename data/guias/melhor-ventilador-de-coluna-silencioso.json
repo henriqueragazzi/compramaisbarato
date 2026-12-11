@@ -1,58 +1,52 @@
 {
- "titulo": "Melhor ventilador de coluna silencioso: 4 opções por perfil e preço",
- "resposta_curta": "Para quem quer um ventilador de coluna silencioso com bom custo-benefício, o Ventilador de Coluna Silencioso Branco Circulador De Ar Potente Turbo 110V/220V (R$ 199,90, nota 4.8) é um dos mais indicados, por ser bivolt e ter 233 vendas. Se o orçamento for menor, o Ventilador de Pé Turbo Silencioso 130cm (a partir de R$ 125,97) é a opção de entrada.",
- "intro": "Ventilador silencioso costuma ser uma busca de quem usa o aparelho para dormir, estudar ou trabalhar perto. Abaixo estão opções da nossa lista, separadas por perfil de uso e preço. Os títulos informam que alguns modelos são silenciosos, mas a lista não traz medidas de ruído em decibéis, então vale conferir a ficha técnica antes de comprar.",
+ "titulo": "Melhor ventilador silencioso em 2026: opções e o que checar",
+ "resposta_curta": "Nenhum produto desta lista aparece de forma explícita como ventilador de coluna, então a opção mais próxima é o Ventilador Mondial 30cm VSP 30 B, com nota 4,9 e preço de R$ 145,99. Se quiser gastar menos, há modelos de teto a partir de R$ 57,77, e a opção em torre custa R$ 354,99. Confira na ficha se o modelo tem formato de coluna e qual é o nível de ruído.",
+ "intro": "Quem procura um ventilador de coluna silencioso quer ruído baixo sem perder ventilação. A lista atual tem poucos modelos de coluna declarados, por isso reunimos as opções mais próximas e explicamos o que verificar antes de comprar. As informações aqui vêm de nota, número de vendas, preço e do que cada nome descreve.",
  "escolhas": [
   {
-   "id": "20797271211",
-   "rotulo": "Melhor custo-benefício silencioso",
-   "porque": "Combina o termo silencioso no título com nota 4.8 e 233 vendidos, por R$ 199,90. Funciona em 110V e 220V, o que facilita a compra em diferentes tomadas.",
-   "ideal_para": "Quem quer equilíbrio entre preço, desempenho e tranquilidade para uso diário em casa."
+   "id": "20999203046",
+   "rotulo": "Mais próximo de coluna, com muitas vendas",
+   "porque": "Tem nota 4,9, mais de 33 mil vendas e custa R$ 145,99. O nome não confirma o formato de coluna nem o nível de ruído, então vale conferir a ficha.",
+   "ideal_para": "Quem quer um ventilador de 30 cm com boa avaliação e preço médio."
   },
   {
-   "id": "58259887450",
-   "rotulo": "Silencioso para quarto e escritório",
-   "porque": "Tem nota 4.9 e três velocidades, sendo indicado no título para casa e escritório por R$ 179,90. Tem menos vendas registradas (49), então a avaliação de compradores tem menos base.",
-   "ideal_para": "Quem busca um modelo mais discreto para ambientes de trabalho ou para o quarto."
+   "id": "23898692172",
+   "rotulo": "Mais barato entre os silenciosos",
+   "porque": "Custa R$ 57,77, tem nota 4,8 e mais de 21 mil vendas. É um modelo de teto com luz, então exige instalação no teto.",
+   "ideal_para": "Quem tem teto disponível para instalar e orçamento curto."
   },
   {
-   "id": "54456334030",
-   "rotulo": "Mais barato da lista",
-   "porque": "É a opção de menor preço, a partir de R$ 125,97, com nota 4.7 e 1.589 vendas. O título traz turbo, silencioso, 3 velocidades e 130 cm de altura.",
-   "ideal_para": "Quem tem orçamento apertado e quer um ventilador de coluna simples com vários compradores."
-  },
-  {
-   "id": "52417354325",
-   "rotulo": "Mais vendido e mais potente",
-   "porque": "Tem o maior número de vendas da lista (1.785) e nota 4.9, por R$ 299,90. O título informa 180W e 8 pás de 50 cm, mas não cita silêncio.",
-   "ideal_para": "Quem prioriza ar mais forte e não se importa de pagar mais, desde que o ruído seja aceitável."
+   "id": "47053971674",
+   "rotulo": "Alternativa em torre",
+   "porque": "Modelo em torre com nota 4,9 e 2.638 vendas, por R$ 354,99. O nome cita silencioso e 5 em 1, mas não detalha as funções.",
+   "ideal_para": "Quem prefere formato em torre e aceita pagar mais."
   }
  ],
  "como_escolher": [
-  "Confira se o título ou a ficha técnica informa silencioso e, se possível, o nível de ruído em decibéis (dB).",
-  "Veja a altura e a largura do aparelho para garantir que ele cabe no espaço e fica na altura certa para você.",
-  "Prefira modelos com várias velocidades: as mais baixas costumam ser as mais silenciosas no uso noturno.",
-  "Confirme a voltagem (110V ou 220V) ou escolha um modelo bivolt antes de finalizar a compra.",
-  "Compare nota e número de vendas, mas considere que modelos com poucas avaliações têm menos base de comparação."
+  "Confirme pelo título ou ficha técnica se o produto é de coluna (pedestal), já que nem todo ventilador de pé tem esse formato.",
+  "Procure o nível de ruído em decibéis (dB). A palavra silencioso sozinha não tem medida padrão.",
+  "Observe o barulho em velocidade baixa, pois o ruído costuma aumentar nas velocidades mais altas.",
+  "Verifique a voltagem (127V ou 220V) antes de comprar, principalmente se for usar em outra região.",
+  "Em modelos de teto, confirme se o teto suporta o peso e se a instalação exige profissional."
  ],
  "faq": [
   {
-   "q": "Ventilador de coluna silencioso faz diferença para dormir?",
-   "a": "Sim, quem tem sono leve costuma notar mais o ruído constante. Escolha uma velocidade baixa à noite e posicione o aparelho longe da cabeceira."
+   "q": "Ventilador de teto faz menos barulho que o de coluna?",
+   "a": "Não há regra geral. O ruído depende do motor, da qualidade da montagem e da velocidade usada. Compare os dB informados na ficha, quando existirem."
   },
   {
-   "q": "Qual a diferença entre ventilador de coluna e de pé?",
-   "a": "Na prática, os nomes costumam se referir ao mesmo tipo de aparelho, de haste alta e giro de cabeça. Os anúncios variam, então o que vale é conferir altura, potência e voltagem."
+   "q": "Vale a pena pagar mais por um ventilador silencioso?",
+   "a": "Não necessariamente. Preço mais alto não garante menos barulho. Vale mais ler as avaliações que citam ruído do que confiar só no preço."
   },
   {
-   "q": "Preciso de um ventilador bivolt?",
-   "a": "Não necessariamente, mas o modelo bivolt evita problemas se você mudar de casa ou usar em tomadas diferentes. Verifique sempre a voltagem indicada no produto antes de ligar."
+   "q": "Como saber se um ventilador é silencioso antes de comprar?",
+   "a": "Procure a informação de ruído em dB na descrição, leia comentários que falam de barulho e veja se o modelo tem velocidade baixa com boa ventilação."
   }
  ],
- "descricao_meta": "Melhor ventilador de coluna silencioso: 4 opções por perfil e preço, de R$ 125 a R$ 300, com notas, vendas e dicas para escolher.",
+ "descricao_meta": "Ventiladores silenciosos com boa nota e preço a partir de R$ 57,77. Veja opções de coluna, teto e torre e o que checar antes de comprar em 2026.",
  "slug": "melhor-ventilador-de-coluna-silencioso",
  "pergunta": "Melhor ventilador de coluna silencioso",
  "nicho": "moveis",
- "escrito_em": 1795678774,
+ "escrito_em": 1796987443,
  "criado_em": 1795563128
 }
