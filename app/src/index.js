@@ -389,7 +389,7 @@ async function mcp(req, env, ctx) {
 }
 
 // ---------------------------------------------------------------- visitas do site (beacon, sem cookies nem dados pessoais)
-const ORIGENS_OK = ["claude", "grok", "gemini", "copilot", "ia", "chatgpt", "google", "bing", "telegram", "whatsapp", "direto", "outro", "perplexity", "instagram", "facebook", "pinterest", "tiktok"];
+const ORIGENS_OK = ["claude", "grok", "gemini", "copilot", "ia", "chatgpt", "google", "bing", "telegram", "whatsapp", "direto", "outro", "perplexity", "instagram", "facebook", "pinterest", "tiktok", "bluesky"];
 async function visita(req, env, ctx, url) {
   const ua = req.headers.get("user-agent") || "";
   if (ua && !UA_ROBO.test(ua) && !NUVEM.test(req.cf?.asOrganization || "")) {
@@ -444,7 +444,7 @@ function ehRobo(req, origem) { return motivoRobo(req, origem) !== ""; }
 async function clique(req, env, ctx, id) {
   const url = new URL(req.url);
   const o = url.searchParams.get("o");
-  const origem = [...ASSISTENTES, "site", "telegram", "whatsapp", "pinterest", "instagram", "tiktok", "facebook", "email"].includes(o) ? o : "outro";
+  const origem = [...ASSISTENTES, "site", "telegram", "whatsapp", "pinterest", "instagram", "tiktok", "facebook", "email", "bluesky"].includes(o) ? o : "outro";
   // qual parte da página foi clicada (foto, título, preço, nota, botão...), para saber o que vende
   const e = (url.searchParams.get("e") || "").replace(/[^a-z0-9-]/g, "").slice(0, 20);
   let destino = env.SITE_URL;

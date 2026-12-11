@@ -434,6 +434,10 @@ def rodar(indexnow=False):
 
     extras(DIST / "extras", site, nichos, guias_ok, todos, env.globals["compra"], agora_ts)
 
+    # feeds para o Pinterest publicar Pins sozinho (agents/pinterest.py)
+    from pinterest import gerar_feeds
+    print("Pinterest:", gerar_feeds(DIST, site, nichos, todos))
+
     # sitemap, robots, llms.txt
     escrever_sitemaps(DIST, site["url"], urls)
 

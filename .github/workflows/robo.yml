@@ -46,6 +46,11 @@ jobs:
       - if: steps.check.outputs.ok == 'true'
         run: pip install -r requirements.txt
 
+      - name: Robô dos cliques (produtos clicados sobem)
+        if: steps.check.outputs.ok == 'true'
+        env: { PAINEL_SENHA: "${{ secrets.PAINEL_SENHA }}" }
+        run: python agents/cliques.py || true
+
       - name: Caçador de ofertas
         if: steps.check.outputs.ok == 'true'
         timeout-minutes: 28

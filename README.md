@@ -16,6 +16,10 @@ Casa · Pet · Carro e moto · Presentes. Feito para ser **citado pelo ChatGPT**
 | 10 | Pesquisador ChatGPT (buscas do app + temas do lupinha → perguntas novas) | `agents/pesquisador.py chatgpt` | Sim, 1 chamada barata | terça e sexta |
 | 11 | Pesquisador Google (autocompletar do Google → perguntas novas) | `agents/pesquisador.py google` | Sim, 1 chamada barata | terça e sexta |
 
+| 12 | Robô dos cliques (produto clicado de verdade sobe na pontuação) | `agents/cliques.py` | Não | a cada 3h |
+| 13 | Pinterest automático (feeds RSS `/feeds/pinterest-<nicho>.xml`) | `agents/pinterest.py` | Não | a cada 3h |
+| 14 | Ofertas no Bluesky (1 a cada ~2h, precisa de BLUESKY_HANDLE e BLUESKY_SENHA) | `agents/bluesky.py` | Não | a cada 10 min (fila) |
+
 As perguntas novas dos pesquisadores ficam em `data/perguntas_auto.yaml` (pode apagar as ruins) e viram guias na rodada seguinte do robô.
 
 Tudo roda sozinho no **GitHub Actions** (grátis) e o site fica no **GitHub Pages** (grátis).

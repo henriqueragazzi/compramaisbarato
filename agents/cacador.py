@@ -198,14 +198,16 @@ def rodar(somente_nicho=None):
     for pid in [k for k, v in produtos.items() if v.get("visto_em", 0) < limite]:
         produtos.pop(pid)
 
-    # selo "menor preço em 30 dias" e queda de preço
+    # selo "menor preço em 30 dias" e queda de preço (+ bônus de quem é clicado de verdade: agents/cliques.py)
+    from cliques import bonus, carregar as carregar_cliques
+    cliques = carregar_cliques()
     for pid, p in produtos.items():
         h = historico.get(pid, {})
         ultimos = [v for d, v in sorted(h.items())[-30:]]
         p["menor_30d"] = len(ultimos) >= 7 and p["preco"] <= min(ultimos)
         anteriores = ultimos[:-1]
         p["queda"] = round((max(anteriores) - p["preco"]) / max(anteriores) * 100) if anteriores and max(anteriores) > p["preco"] else 0
-        p["score"] = pontuacao(p)
+        p["score"] = round(pontuacao(p) + bonus(cliques.get(pid, 0)), 2)
 
     # limita tamanho por nicho
     for chave in cfg["nichos"]:
