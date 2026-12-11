@@ -13,6 +13,10 @@ Casa · Pet · Carro e moto · Presentes. Feito para ser **citado pelo ChatGPT**
 | 5 | Telegram | `agents/telegram.py` | Não | a cada 3h |
 | 6 | Monitor de IA | `agents/monitor_ia.py` | Usa a busca do ChatGPT/Perplexity | segunda-feira |
 | 7 | Analista de comissões | `agents/analista.py` | Não | segunda-feira |
+| 10 | Pesquisador ChatGPT (buscas do app + temas do lupinha → perguntas novas) | `agents/pesquisador.py chatgpt` | Sim, 1 chamada barata | terça e sexta |
+| 11 | Pesquisador Google (autocompletar do Google → perguntas novas) | `agents/pesquisador.py google` | Sim, 1 chamada barata | terça e sexta |
+
+As perguntas novas dos pesquisadores ficam em `data/perguntas_auto.yaml` (pode apagar as ruins) e viram guias na rodada seguinte do robô.
 
 Tudo roda sozinho no **GitHub Actions** (grátis) e o site fica no **GitHub Pages** (grátis).
 Custo esperado: domínio (~R$40/ano) + IA dos guias (centavos a poucos reais por mês) + monitor (opcional, ~US$1–3/mês).

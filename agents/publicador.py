@@ -18,6 +18,7 @@ import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from comum import GUIAS, HISTORICO, PRODUTOS, RAIZ, campanha, config, ler_json
+from comum import perguntas as carregar_perguntas
 from extras import gerar as extras
 from og import gerar as gerar_og
 
@@ -272,7 +273,7 @@ def rodar(indexnow=False):
     # GUIAS POR FAIXA DE PREÇO (sem IA): "/guia/<slug>/ate-100-reais/"
     def sem_acento(t):
         return unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
-    perguntas = yaml.safe_load((RAIZ / "perguntas.yaml").read_text(encoding="utf-8")) or {}
+    perguntas = carregar_perguntas()
     item_por_slug = {fazer_slug(i["pergunta"]): (n, i) for n, itens in perguntas.items() for i in (itens or [])}
     faixas_por_guia = {}
     for g in guias_ok:

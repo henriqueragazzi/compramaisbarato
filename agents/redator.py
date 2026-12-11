@@ -11,9 +11,9 @@ import argparse
 import time
 import unicodedata
 
-import yaml
 
 from comum import GUIAS, PRODUTOS, RAIZ, agora, ler_json, salvar_json, slug
+from comum import perguntas as carregar_perguntas
 from llm import gerar_json
 
 DIAS_REESCREVER = 21
@@ -78,7 +78,7 @@ def precisa_reescrever(guia, produtos, forcar):
 
 def rodar(maximo=15, forcar=False, minutos=0):
     fim = time.time() + minutos * 60 if minutos else None
-    perguntas = yaml.safe_load((RAIZ / "perguntas.yaml").read_text(encoding="utf-8"))
+    perguntas = carregar_perguntas()
     produtos = ler_json(PRODUTOS, {})
     feitos = 0
     # ordem: perguntas ainda sem guia, depois as que o monitor de IA mostrou que não citam o site, depois o resto

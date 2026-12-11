@@ -1,0 +1,35 @@
+name: Pesquisadores (ChatGPT e Google)
+on:
+  schedule:
+    - cron: "23 13 * * 2,5"   # terça e sexta 10:23 (Brasília)
+  workflow_dispatch:
+    inputs:
+      max: { description: "Perguntas novas por agente", default: "8" }
+permissions: { contents: write }
+concurrency: { group: robo-dados, cancel-in-progress: false }
+jobs:
+  pesquisa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PYTHONUNBUFFERED: "1"
+      LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'anthropic' }}
+      LLM_MODEL: ${{ vars.LLM_MODEL }}
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+      PAINEL_SENHA: ${{ secrets.PAINEL_SENHA }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Agente ChatGPT (buscas do app + temas do lupinha)
+        run: python agents/pesquisador.py chatgpt --max ${{ github.event.inputs.max || '8' }} || echo "::warning::pesquisador chatgpt falhou"
+      - name: Agente Google (autocompletar do Google)
+        run: python agents/pesquisador.py google --max ${{ github.event.inputs.max || '8' }} || echo "::warning::pesquisador google falhou"
+      - run: cat data/pesquisa/$(date +%F)-*.md >> $GITHUB_STEP_SUMMARY 2>/dev/null || true
+      - run: |
+          git config user.name "robo" && git config user.email "robo@users.noreply.github.com"
+          git add data/perguntas_auto.yaml data/pesquisa 2>/dev/null || true
+          git commit -m "pesquisadores $(date -u +%F)" || echo "sem mudanças"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*7)); done

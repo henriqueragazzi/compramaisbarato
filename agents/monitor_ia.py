@@ -19,9 +19,9 @@ from datetime import datetime
 from urllib.parse import urlparse
 
 import requests
-import yaml
 
 from comum import DADOS, RAIZ, config, salvar_json
+from comum import perguntas as carregar_perguntas
 
 URL_RE = re.compile(r'https?://[^\s"\'<>)\]]+')
 
@@ -104,7 +104,7 @@ def escolher(perguntas, maximo, semana):
 
 def rodar(maximo=40):
     meu = (urlparse(config()["site"]["url"]).hostname or "").removeprefix("www.")
-    perguntas = yaml.safe_load((RAIZ / "perguntas.yaml").read_text(encoding="utf-8"))
+    perguntas = carregar_perguntas()
     agora = datetime.now()
     lista = escolher(perguntas, maximo, agora.isocalendar()[1])
     fontes = {}

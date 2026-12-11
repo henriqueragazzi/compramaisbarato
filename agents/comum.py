@@ -13,10 +13,25 @@ DADOS = Path(os.environ.get("ACHADINHO_DADOS", RAIZ / "data"))  # demo usa outra
 PRODUTOS = DADOS / "produtos.json"
 HISTORICO = DADOS / "historico_precos.json"
 GUIAS = DADOS / "guias"
+PERGUNTAS_AUTO = RAIZ / "data" / "perguntas_auto.yaml"  # perguntas novas achadas pelos agentes de pesquisa
 
 
 def config():
     return yaml.safe_load((RAIZ / "config.yaml").read_text(encoding="utf-8"))
+
+
+def perguntas():
+    """perguntas.yaml (feitas à mão) + data/perguntas_auto.yaml (dos agentes de pesquisa), sem repetir."""
+    base = yaml.safe_load((RAIZ / "perguntas.yaml").read_text(encoding="utf-8")) or {}
+    auto = yaml.safe_load(PERGUNTAS_AUTO.read_text(encoding="utf-8")) if PERGUNTAS_AUTO.exists() else {}
+    vistos = {slug(i["pergunta"]) for itens in base.values() for i in (itens or [])}
+    for nicho, itens in (auto or {}).items():
+        for i in itens or []:
+            s = slug(i["pergunta"])
+            if s not in vistos:
+                vistos.add(s)
+                base.setdefault(nicho, []).append(i)
+    return base
 
 
 def ler_json(caminho, padrao):
