@@ -70,6 +70,7 @@ nichos:
       - organizador de sapatos
       - garrafa de água 2 litros
       - escorredor de louça
+      - organizador de gaveta
   pet:
     nome: "Pet"
     emoji: "🐾"
@@ -131,6 +132,7 @@ nichos:
       - bauleto moto
       - capa de chuva moto
       - pneu carro
+      - pneu aro 13
   presentes:
     nome: "Presentes"
     emoji: "🎁"
@@ -162,6 +164,7 @@ nichos:
       - kit utensílios de cozinha presente
       - avental de cozinha
       - violão folk
+      - violão eletroacústico
 
   beleza:
     nome: "Beleza e perfumaria"
