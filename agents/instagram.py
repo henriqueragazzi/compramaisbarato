@@ -529,6 +529,7 @@ def responder(pauta, postados, tk, uid):
             continue
         try:
             coms = _api("GET", f"{info['id']}/comments", tk, fields="id,text,from,timestamp", limit="100").get("data", [])
+            print(f"  {chave}: {len(coms)} comentários" + (f" (ex.: {coms[0].get('text', '')[:30]!r})" if coms else ""))
         except ErroIG as e:
             print(f"::warning::comentários de {chave}: {e}")
             continue
