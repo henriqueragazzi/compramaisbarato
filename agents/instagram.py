@@ -14,7 +14,9 @@ Partes:
 - post: o workflow instagram.yml roda de hora em hora e publica o post do horário pela API oficial
   (Instagram API com login do Instagram, graph.instagram.com).
 
-Segredos: IG_TOKEN (token de longa duração) e IG_USER_ID. O token é renovado sozinho 1x por semana e a versão
+Segredos: IG_TOKEN e IG_USER_ID. Com o token de usuário do sistema do app "Compra Mais Barato Robo"
+(começa com EAA, nunca expira) a API usada é a graph.facebook.com e não há renovação. Com token do login do
+Instagram (IGAA...), usa graph.instagram.com e o token é renovado sozinho 1x por semana e a versão
 renovada fica criptografada em data/instagram/token.enc (chave derivada de SHOPEE_SECRET).
 
 Uso:
@@ -45,7 +47,9 @@ PAUTA = PASTA / "pauta.json"
 POSTADOS = PASTA / "postados.json"
 COFRE = PASTA / "token.enc"
 CACHE_FOTOS = RAIZ / "cache_og" / "ig"
-API = "https://graph.instagram.com/v22.0"
+API_IG = "https://graph.instagram.com/v22.0"      # token do "login do Instagram" (IGAA...)
+API_FB = "https://graph.facebook.com/v22.0"       # token de usuário do sistema do "login unificado" (EAA...)
+API = API_IG
 RUPLOAD = "https://rupload.facebook.com/ig-api-upload/v22.0"
 
 # horário de Brasília e formato de cada post do dia (o fim da tarde e a noite têm mais gente no Instagram)
@@ -367,6 +371,10 @@ def token():
             cofre = json.loads(f.decrypt(COFRE.read_bytes()))
         except Exception:  # noqa: BLE001
             cofre = {}
+    if base.startswith("EAA"):  # token de usuário do sistema (app Compra Mais Barato Robo): nunca expira
+        global API
+        API = API_FB
+        return base
     if cofre.get("marca") != marca:  # o Henrique trocou o token no GitHub: vale o novo
         cofre = {"marca": marca, "token": base, "renovado": 0}
     if f and time.time() - cofre.get("renovado", 0) > 7 * 86400:
