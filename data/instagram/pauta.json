@@ -1,5 +1,5 @@
 {
- "proximo": 25,
+ "proximo": 37,
  "dias": {
   "2026-12-10": [
    {
@@ -485,6 +485,250 @@
       "link": "https://s.shopee.com.br/9KkHC7yxA0",
       "n": 24,
       "curto": "Relógio Inteligente Esportivo"
+     }
+    ]
+   }
+  ],
+  "2026-12-12": [
+   {
+    "hora": 9,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "22294064656",
+      "nome": "Kit 5/ kit 10 Potes de Vidro 640ml Hermético Marmita Fit com Tampa 4 Travas Oliver Home",
+      "preco": 41.51,
+      "preco_antigo": 109.24,
+      "desconto": 62,
+      "nota": 4.9,
+      "vendas": 885,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbr0us9gckm10b",
+      "nicho": "casa",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "kit-5-kit-10-potes-de-vidro-640ml-hermetico-marmita-fit-com-tampa-4-tr-22294064656",
+      "link": "https://s.shopee.com.br/8fUbM4kVsz",
+      "n": 25,
+      "curto": "Potes de Vidro Herméticos"
+     }
+    ]
+   },
+   {
+    "hora": 12,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "43419812311",
+      "nome": "Árvore De Natal 1,80 cm 900 Galhos Premium Cheia Zenx Medali",
+      "preco": 59.93,
+      "preco_antigo": 187.28,
+      "desconto": 68,
+      "nota": 4.9,
+      "vendas": 746,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-msei3wgit1qec6",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "arvore-de-natal-1-80-cm-900-galhos-premium-cheia-zenx-medali-43419812311",
+      "link": "https://s.shopee.com.br/1Li0qzvE9r",
+      "n": 26,
+      "curto": "Árvore de Natal Cheia"
+     },
+     {
+      "id": "23298792239",
+      "nome": "Festão Aramado Galhos Verde Cru Enfeite de Natal Rattan Decoração Natalina Ambientes Diversos - XL3227",
+      "preco": 32.59,
+      "preco_antigo": null,
+      "desconto": 0,
+      "nota": 4.9,
+      "vendas": 2381,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md3r2yt7vhtt78",
+      "nicho": "natal",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "festao-aramado-galhos-verde-cru-enfeite-de-natal-rattan-decoracao-nata-23298792239",
+      "link": "https://s.shopee.com.br/qlcoO67mr",
+      "n": 27,
+      "curto": "Festão Aramado Verde"
+     },
+     {
+      "id": "48564977892",
+      "nome": "Kit Pinha Natural para Enfeite Decoração Árvore de Natal e Artesanato Guirlanda Pendente Natalino",
+      "preco": 16.9,
+      "preco_antigo": 35.21,
+      "desconto": 52,
+      "nota": 4.9,
+      "vendas": 633,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mr6ki8uxz6dg4b",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "kit-pinha-natural-para-enfeite-decoracao-arvore-de-natal-e-artesanato-48564977892",
+      "link": "https://s.shopee.com.br/LpSfYB54U",
+      "n": 28,
+      "curto": "Pinha Natural Decorativa"
+     },
+     {
+      "id": "21897517978",
+      "nome": "Capa de Porta Natal Decoração de Natal 0,85x2,10m Sublimado em Tecido Enfeite para Porta Natalina",
+      "preco": 18.9,
+      "preco_antigo": 49.74,
+      "desconto": 62,
+      "nota": 4.9,
+      "vendas": 1258,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-muul30vbu6m950",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "capa-de-porta-natal-decoracao-de-natal-0-85x2-10m-sublimado-em-tecido-21897517978",
+      "link": "https://s.shopee.com.br/8fUaC0YGd1",
+      "n": 29,
+      "curto": "Capa de Porta Natalina"
+     }
+    ],
+    "nicho": "natal"
+   },
+   {
+    "hora": 15,
+    "formato": "foto",
+    "itens": [
+     {
+      "id": "58272106266",
+      "nome": "Pano de Microfibra Gigante 80x60cm Kit 6 Un Alta Absorção Multiuso Colorido para Limpeza Automotiva e Doméstica",
+      "preco": 38.7,
+      "preco_antigo": 90.0,
+      "desconto": 57,
+      "nota": 4.8,
+      "vendas": 453,
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820ly-mv1oj6m57xtt02",
+      "nicho": "carro",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "pano-de-microfibra-gigante-80x60cm-kit-6-un-alta-absorcao-multiuso-col-58272106266",
+      "link": "https://s.shopee.com.br/BW2qeJcNV",
+      "n": 30,
+      "curto": "Pano de Microfibra Gigante"
+     }
+    ]
+   },
+   {
+    "hora": 18,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "23893607575",
+      "nome": "Areia Biodegradável 4 Kg Grãos Mistos - Kadi",
+      "preco": 32.88,
+      "preco_antigo": 71.48,
+      "desconto": 54,
+      "nota": 4.7,
+      "vendas": 248,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md0pb5ibzu9t62",
+      "nicho": "pet",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "areia-biodegradavel-4-kg-graos-mistos-kadi-23893607575",
+      "link": "https://s.shopee.com.br/1qeGdunNaq",
+      "n": 31,
+      "curto": "Areia Biodegradável"
+     }
+    ]
+   },
+   {
+    "hora": 20,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "18675458842",
+      "nome": "Prancha Britânia Cordão Giratório 220ºC Titanium Blue",
+      "preco": 99.9,
+      "preco_antigo": 249.75,
+      "desconto": 60,
+      "nota": 4.9,
+      "vendas": 760,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82581-mw0i2n0bwidh6a",
+      "nicho": "beleza",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "prancha-britania-cordao-giratorio-220oc-titanium-blue-18675458842",
+      "link": "https://s.shopee.com.br/7VIdCOnTgj",
+      "n": 32,
+      "curto": "Prancha de Cabelo Titanium"
+     },
+     {
+      "id": "23998874515",
+      "nome": "Perfume Masculino Miniatura Empire Deo Colônia 25ml",
+      "preco": 37.45,
+      "preco_antigo": 74.9,
+      "desconto": 50,
+      "nota": 4.9,
+      "vendas": 1867,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvyxxo2d85q9f6",
+      "nicho": "beleza",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "perfume-masculino-miniatura-empire-deo-colonia-25ml-23998874515",
+      "link": "https://s.shopee.com.br/1CZFDwvMy",
+      "n": 33,
+      "curto": "Perfume Masculino Miniatura"
+     },
+     {
+      "id": "23029015934",
+      "nome": "Cacheador Philco Bivolt Revestimento Cerâmica 220ºC PEC15",
+      "preco": 59.9,
+      "preco_antigo": 119.8,
+      "desconto": 50,
+      "nota": 4.9,
+      "vendas": 1052,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258d-mw0r7tyzlz48fa",
+      "nicho": "beleza",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "cacheador-philco-bivolt-revestimento-ceramica-220oc-pec15-23029015934",
+      "link": "https://s.shopee.com.br/6q2wPAq12X",
+      "n": 34,
+      "curto": "Cacheador de Cabelo Cerâmica"
+     },
+     {
+      "id": "53150931913",
+      "nome": "Revlon Professional Kit Uniq One All in One Leave-in (2 produtos)",
+      "preco": 91.0,
+      "preco_antigo": 267.65,
+      "desconto": 66,
+      "nota": 5.0,
+      "vendas": 2361,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-821ed-mgqq5gmz6kgc02",
+      "nicho": "beleza",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "revlon-professional-kit-uniq-one-all-in-one-leave-in-2-produtos-53150931913",
+      "link": "https://s.shopee.com.br/40ilEJQEI1",
+      "n": 35,
+      "curto": "Leave-in Uniq One"
+     }
+    ],
+    "nicho": "beleza"
+   },
+   {
+    "hora": 22,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "22798773159",
+      "nome": "Kit 30 Jogo Da Velha 10x10 MDF Tabuleiro Brinquedo Educativo Presente Lembrancinha Escolar Infantil",
+      "preco": 23.73,
+      "preco_antigo": 57.88,
+      "desconto": 59,
+      "nota": 4.9,
+      "vendas": 147,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-muuzx5nw27sye7",
+      "nicho": "presentes",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "kit-30-jogo-da-velha-10x10-mdf-tabuleiro-brinquedo-educativo-presente-22798773159",
+      "link": "https://s.shopee.com.br/6AnFp8NIwr",
+      "n": 36,
+      "curto": "Jogo da Velha em MDF"
      }
     ]
    }
