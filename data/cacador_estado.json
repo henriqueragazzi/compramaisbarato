@@ -1,9 +1,9 @@
 {
- "rodada": 40,
- "ultima": 1797061455,
- "minutos": 10.2,
+ "rodada": 41,
+ "ultima": 1797071396,
+ "minutos": 18.7,
  "chamadas": 656,
- "erros": 3,
+ "erros": 26,
  "puladas": 0,
  "categorias": {
   "casa": [
@@ -63,8 +63,8 @@
    100908,
    100919,
    100929,
-   100926,
-   100918
+   100918,
+   100926
   ],
   "tecnologia": [
    100290,
