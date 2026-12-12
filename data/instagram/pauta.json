@@ -1,5 +1,5 @@
 {
- "proximo": 37,
+ "proximo": 49,
  "dias": {
   "2026-12-10": [
    {
@@ -733,6 +733,250 @@
       "link": "https://s.shopee.com.br/6AnFp8NIwr",
       "n": 36,
       "curto": "Jogo da Velha em MDF"
+     }
+    ]
+   }
+  ],
+  "2026-12-13": [
+   {
+    "hora": 9,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "17393194074",
+      "nome": "Calha Canal organizador Úmido de Cozinha com Tampa Inox 304 c/ 3 módulos 50x40 - Tubrax",
+      "preco": 259.5,
+      "preco_antigo": 741.43,
+      "desconto": 65,
+      "nota": 4.9,
+      "vendas": 232,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-23030-uzqbap9jm8nvd8",
+      "nicho": "casa",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "calha-canal-organizador-umido-de-cozinha-com-tampa-inox-304-c-3-modulo-17393194074",
+      "link": "https://s.shopee.com.br/6q2wP1pJrx",
+      "n": 37,
+      "curto": "Calha organizadora"
+     }
+    ]
+   },
+   {
+    "hora": 12,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "41075543548",
+      "nome": "Árvore De Natal 2.10 1650 Galhos Grande Premium Zenx Medali Cheia",
+      "preco": 109.7,
+      "preco_antigo": 288.68,
+      "desconto": 62,
+      "nota": 4.9,
+      "vendas": 928,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mv67gu95bjeq34",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "arvore-de-natal-2-10-1650-galhos-grande-premium-zenx-medali-cheia-41075543548",
+      "link": "https://s.shopee.com.br/9fN8BCD6Rq",
+      "n": 38,
+      "curto": "Árvore de Natal"
+     },
+     {
+      "id": "23733209861",
+      "nome": "Cortina Blackout PVC com Tecido Voil xadrez  de 3,00 x 2,60/ 2,00 X 1,40/2,80 x 1,70 PROMOÇÃO",
+      "preco": 31.52,
+      "preco_antigo": 76.88,
+      "desconto": 59,
+      "nota": 4.8,
+      "vendas": 1252,
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-23030-rv3l0qogqvovf9",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "cortina-blackout-pvc-com-tecido-voil-xadrez-de-3-00-x-2-60-2-00-x-1-40-23733209861",
+      "link": "https://s.shopee.com.br/4fyRQeRUug",
+      "n": 39,
+      "curto": "Cortina blackout"
+     },
+     {
+      "id": "42634821985",
+      "nome": "Kit Bolinhas de Natal + 1 Ponteira Estrela Enfeite Árvore De Natal  Mista Lisa Fosca Glitter Decoração Natalina",
+      "preco": 69.97,
+      "preco_antigo": 124.95,
+      "desconto": 44,
+      "nota": 4.8,
+      "vendas": 1649,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mto1zz29mo0112",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "kit-bolinhas-de-natal-1-ponteira-estrela-enfeite-arvore-de-natal-mista-42634821985",
+      "link": "https://s.shopee.com.br/6q2yNiaE7L",
+      "n": 40,
+      "curto": "Bolinhas de Natal"
+     },
+     {
+      "id": "22492474605",
+      "nome": "10m Cascata 400 Led 8 Funções Decoração Natal 110v 220v Conexão Macho Branco Frio Quente Pisca Pisca Enfeites de Natal",
+      "preco": 62.99,
+      "preco_antigo": 157.47,
+      "desconto": 60,
+      "nota": 4.9,
+      "vendas": 5282,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mtgwtlf6mjurf5",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "10m-cascata-400-led-8-funcoes-decoracao-natal-110v-220v-conexao-macho-22492474605",
+      "link": "https://s.shopee.com.br/gSJGMYTYO",
+      "n": 41,
+      "curto": "Cascata de LED"
+     }
+    ],
+    "nicho": "natal"
+   },
+   {
+    "hora": 15,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "52067735546",
+      "nome": "Balcao de Cozinha para Cooktop 4 Bocas Alice",
+      "preco": 178.9,
+      "preco_antigo": 380.64,
+      "desconto": 53,
+      "nota": 4.9,
+      "vendas": 374,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mszv20788emd5c",
+      "nicho": "moveis",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "balcao-de-cozinha-para-cooktop-4-bocas-alice-52067735546",
+      "link": "https://s.shopee.com.br/4fySokwIW8",
+      "n": 42,
+      "curto": "Balcão de cozinha"
+     }
+    ]
+   },
+   {
+    "hora": 18,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "22792888075",
+      "nome": "Carregador Portatil Power Bank Turbo i2GO 20000mAh 20W Com Diplay 1 USB-C e 2 USB-A",
+      "preco": 169.9,
+      "preco_antigo": 346.73,
+      "desconto": 51,
+      "nota": 4.9,
+      "vendas": 932,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcen-lsnjmc58n7uu70",
+      "nicho": "tecnologia",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "carregador-portatil-power-bank-turbo-i2go-20000mah-20w-com-diplay-1-us-22792888075",
+      "link": "https://s.shopee.com.br/gSLQ8edbv",
+      "n": 43,
+      "curto": "Power bank"
+     }
+    ]
+   },
+   {
+    "hora": 20,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "57962384372",
+      "nome": "Kit 5 Pacotes Areia de Gato Gatozim Extra Fina Fardo 20KG Granulado Forma Torrões Firmes Controla Odores",
+      "preco": 27.25,
+      "preco_antigo": 54.5,
+      "desconto": 50,
+      "nota": 4.8,
+      "vendas": 1859,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-msk5skpxxon97d",
+      "nicho": "pet",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "kit-5-pacotes-areia-de-gato-gatozim-extra-fina-fardo-20kg-granulado-fo-57962384372",
+      "link": "https://s.shopee.com.br/AAJNy27Y8c",
+      "n": 44,
+      "curto": "Areia para gato"
+     },
+     {
+      "id": "56516765332",
+      "nome": "Areia Bumi Pet 8kg a 20kg Mandioca Natural Alta Absorção Anti Odor Gatos",
+      "preco": 69.84,
+      "preco_antigo": 109.12,
+      "desconto": 36,
+      "nota": 5.0,
+      "vendas": 132,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82586-mv7kq62q94ap46",
+      "nicho": "pet",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "areia-bumi-pet-8kg-a-20kg-mandioca-natural-alta-absorcao-anti-odor-gat-56516765332",
+      "link": "https://s.shopee.com.br/7pvUam5ixv",
+      "n": 45,
+      "curto": "Areia para gato"
+     },
+     {
+      "id": "58267675966",
+      "nome": "Cercadinho Pet Grande Dobrável Portátil para Cães e Gatos Tenda Casinha com Tela Respirável Tecido Oxford",
+      "preco": 54.99,
+      "preco_antigo": 130.93,
+      "desconto": 58,
+      "nota": 5.0,
+      "vendas": 696,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-muob5ebzqgaqbf",
+      "nicho": "pet",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "cercadinho-pet-grande-dobravel-portatil-para-caes-e-gatos-tenda-casinh-58267675966",
+      "link": "https://s.shopee.com.br/9zzxmJkRJD",
+      "n": 46,
+      "curto": "Cercadinho pet"
+     },
+     {
+      "id": "47859996974",
+      "nome": "Ração Quatree Life Gatos Adultos Castrados Frango e Arroz 3kg e 10,1Kg",
+      "preco": 74.48,
+      "preco_antigo": 93.1,
+      "desconto": 20,
+      "nota": 4.9,
+      "vendas": 146,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mtxz9udtliwzee",
+      "nicho": "pet",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "racao-quatree-life-gatos-adultos-castrados-frango-e-arroz-3kg-e-10-1kg-47859996974",
+      "link": "https://s.shopee.com.br/6q2y05c2FJ",
+      "n": 47,
+      "curto": "Ração para gatos"
+     }
+    ],
+    "nicho": "pet"
+   },
+   {
+    "hora": 22,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "23892413591",
+      "nome": "Chapinha Prancha Taiff Cerâmica PTC Action 180ºC Bivolt",
+      "preco": 119.98,
+      "preco_antigo": 239.96,
+      "desconto": 50,
+      "nota": 4.9,
+      "vendas": 2120,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsjz9ggk6xot07",
+      "nicho": "beleza",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "chapinha-prancha-taiff-ceramica-ptc-action-180oc-bivolt-23892413591",
+      "link": "https://s.shopee.com.br/1W1S1jyu7V",
+      "n": 48,
+      "curto": "Chapinha"
      }
     ]
    }
