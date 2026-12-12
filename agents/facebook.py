@@ -24,7 +24,7 @@ from telegram import BRASILIA, brl
 
 POSTADOS = DADOS / "facebook_postados.json"
 API = "https://graph.facebook.com/v22.0"
-PAGINA_PADRAO = "61597211052753"
+PAGINA_PADRAO = "1404432166097667"
 INTERVALO_MIN = 170
 HORAS = (9, 22)
 
