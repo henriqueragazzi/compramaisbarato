@@ -393,7 +393,7 @@
   "https://www.compramaisbarato.com.br/guia/enfeites-de-natal-para-a-porta-e-a-sala/": "2026-12-11"
  },
  "indexnow": {
-  "https://www.compramaisbarato.com.br/": "2026-12-03",
+  "https://www.compramaisbarato.com.br/": "2026-12-12",
   "https://www.compramaisbarato.com.br/n/casa/": "2026-12-10",
   "https://www.compramaisbarato.com.br/n/pet/": "2026-12-10",
   "https://www.compramaisbarato.com.br/n/carro/": "2026-12-10",
@@ -494,8 +494,8 @@
   "https://www.compramaisbarato.com.br/guia/melhor-umidificador-de-ar-para-quarto/": "2026-12-10",
   "https://www.compramaisbarato.com.br/guia/presente-para-namorada-barato-e-bonito/": "2026-12-10",
   "https://www.compramaisbarato.com.br/guia/presente-para-quem-gosta-de-carro/": "2026-12-10",
-  "https://www.compramaisbarato.com.br/guia/quais-acessorios-comprar-para-air-fryer/": "2026-12-05",
-  "https://www.compramaisbarato.com.br/guia/melhor-aspirador-automotivo-portatil/": "2026-12-05",
+  "https://www.compramaisbarato.com.br/guia/quais-acessorios-comprar-para-air-fryer/": "2026-12-12",
+  "https://www.compramaisbarato.com.br/guia/melhor-aspirador-automotivo-portatil/": "2026-12-12",
   "https://www.compramaisbarato.com.br/n/beleza/": "2026-12-07",
   "https://www.compramaisbarato.com.br/c/presente-criativo/": "2026-12-08",
   "https://www.compramaisbarato.com.br/c/kit-skincare-presente/": "2026-12-08",
@@ -1392,7 +1392,19 @@
   "https://www.compramaisbarato.com.br/guia/guarda-roupa-barato-e-resistente-qual-comprar/ate-300-reais/": "2026-12-11",
   "https://www.compramaisbarato.com.br/guia/presente-para-quem-gosta-de-churrasco/ate-150-reais/": "2026-12-11",
   "https://www.compramaisbarato.com.br/guia/lampada-led-para-farol-qual-a-melhor/ate-100-reais/": "2026-12-11",
-  "https://www.compramaisbarato.com.br/guia/tapete-antiderrapante-para-banheiro-qual-comprar/ate-50-reais/": "2026-12-11"
+  "https://www.compramaisbarato.com.br/guia/tapete-antiderrapante-para-banheiro-qual-comprar/ate-50-reais/": "2026-12-11",
+  "https://www.compramaisbarato.com.br/c/organizador-de-gaveta/": "2026-12-12",
+  "https://www.compramaisbarato.com.br/c/pneu-aro-13/": "2026-12-12",
+  "https://www.compramaisbarato.com.br/c/violao-eletroacustico/": "2026-12-12",
+  "https://www.compramaisbarato.com.br/guia/qual-o-melhor-ssd-custo-beneficio/ate-30-reais/": "2026-12-12",
+  "https://www.compramaisbarato.com.br/guia/roteador-wi-fi-bom-e-barato/ate-150-reais/": "2026-12-12",
+  "https://www.compramaisbarato.com.br/guia/capacete-de-moto-bom-e-barato/ate-100-reais/": "2026-12-12",
+  "https://www.compramaisbarato.com.br/guia/fita-led-para-quarto-boa-e-barata/ate-30-reais/": "2026-12-12",
+  "https://www.compramaisbarato.com.br/guia/colchao-inflavel-casal-vale-a-pena/ate-200-reais/": "2026-12-12",
+  "https://www.compramaisbarato.com.br/guia/qual-o-melhor-purificador-de-agua/ate-200-reais/": "2026-12-12",
+  "https://www.compramaisbarato.com.br/guia/como-melhorar-o-wifi-no-quarto/ate-150-reais/": "2026-12-12",
+  "https://www.compramaisbarato.com.br/guia/colchao-casal-custo-beneficio/ate-200-reais/": "2026-12-12",
+  "https://www.compramaisbarato.com.br/guia/melhor-purificador-de-agua-para-casa-custo-beneficio/ate-200-reais/": "2026-12-12"
  },
  "resumo": [
   {
@@ -1456,6 +1468,15 @@
    "enviadas_google": 8,
    "enviadas_indexnow": 10,
    "obs": "Bing subiu de 4 para 13 indexadas (/, 5 guias, 5 categorias /c/ e 2 produtos); ainda nada em /n/. Cota 100 usada toda: hubs /n/, guias principais de Natal/presentes (envios de 03/12 já elegíveis), variações /ate-N-reais/ de presentes e guias principais de outras categorias. Google: 136 indexadas (eram 137); não indexadas 1,13 mil (836 rastreadas mas não indexadas, 122 noindex, 114 404, 51 detectadas, 7 redirecionamento, 1 canônica). 8 guias de Natal/presentes inspecionados, todos 'não está no Google', 8 solicitados sem aviso de cota. IndexNow: 10 URLs (HTTP 200)."
+  },
+  {
+   "data": "2026-12-12",
+   "bing_indexadas": null,
+   "google_indexadas": null,
+   "enviadas_bing": 0,
+   "enviadas_google": 0,
+   "enviadas_indexnow": 15,
+   "obs": "Bing e Google não feitos: dois Chromes conectados (Browser 1 e Browser 2, macOS) e nenhum selecionado para a sessão automática. Ficou para amanhã. IndexNow: 15 URLs (12 novas do sitemap + 3 com envio de 7+ dias), HTTP 200. Sitemap: 980 páginas importantes."
   }
  ]
 }
