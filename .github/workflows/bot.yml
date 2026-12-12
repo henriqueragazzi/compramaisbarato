@@ -56,9 +56,13 @@ jobs:
         if: steps.check.outputs.ok == 'true'
         env: { BLUESKY_HANDLE: "${{ secrets.BLUESKY_HANDLE }}", BLUESKY_SENHA: "${{ secrets.BLUESKY_SENHA }}" }
         run: python agents/bluesky.py --fila || echo "::warning::post do Bluesky falhou"
+      - name: Ofertas na página do Facebook (~5 por dia, 9h–22h)
+        if: steps.check.outputs.ok == 'true'
+        env: { FB_TOKEN: "${{ secrets.FB_TOKEN }}", FB_PAGE_ID: "${{ secrets.FB_PAGE_ID }}" }
+        run: python agents/facebook.py --fila || echo "::warning::post do Facebook falhou"
       - name: Salvar
         if: steps.check.outputs.ok == 'true'
         run: |
           git config user.name "robo" && git config user.email "robo@users.noreply.github.com"
-          for f in data/alertas.enc data/telegram_postados.json data/bluesky_postados.json; do [ -e "$f" ] && git add "$f"; done; git commit -qm "bot $(date -u +%F-%H%M)" || exit 0
+          for f in data/alertas.enc data/telegram_postados.json data/bluesky_postados.json data/facebook_postados.json; do [ -e "$f" ] && git add "$f"; done; git commit -qm "bot $(date -u +%F-%H%M)" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done

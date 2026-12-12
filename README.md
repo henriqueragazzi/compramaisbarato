@@ -20,6 +20,8 @@ Casa · Pet · Carro e moto · Presentes. Feito para ser **citado pelo ChatGPT**
 | 13 | Pinterest automático (feeds RSS `/feeds/pinterest-<nicho>.xml`) | `agents/pinterest.py` | Não | a cada 3h |
 | 14 | Ofertas no Bluesky (1 a cada ~2h, precisa de BLUESKY_HANDLE e BLUESKY_SENHA) | `agents/bluesky.py` | Não | a cada 10 min (fila) |
 
+| 15 | Ofertas na página do Facebook (~5 por dia, precisa de FB_TOKEN) | `agents/facebook.py` | Não | a cada 10 min (fila) |
+
 As perguntas novas dos pesquisadores ficam em `data/perguntas_auto.yaml` (pode apagar as ruins) e viram guias na rodada seguinte do robô.
 
 Tudo roda sozinho no **GitHub Actions** (grátis) e o site fica no **GitHub Pages** (grátis).
