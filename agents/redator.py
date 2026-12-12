@@ -15,6 +15,7 @@ import unicodedata
 from comum import GUIAS, PRODUTOS, RAIZ, agora, ler_json, salvar_json, slug
 from comum import perguntas as carregar_perguntas
 from llm import gerar_json
+from qualidade import escolhas_aderentes, motivo_fraco
 
 DIAS_REESCREVER = 21
 
@@ -22,6 +23,7 @@ SISTEMA = """Você é redator de um site brasileiro de guias de compra. Escreve 
 Regras obrigatórias:
 - Use SOMENTE os produtos da lista recebida, pelo "id". Não invente produtos, marcas, medidas ou especificações que não estejam no nome.
 - O "id" serve só para o campo "id": nunca escreva o id nem "(id ...)" nos textos.
+- Se os produtos da lista NÃO forem o que o leitor pediu (só acessórios, outro produto, outra categoria), responda apenas {"sem_produto": true}. Nunca escreva que não encontrou o produto, que a lista não tem o item ou que nenhum produto serve.
 - NUNCA diga que testou, usou ou avaliou pessoalmente. Baseie-se em nota, número de vendas, preço e no que o nome descreve.
 - Não prometa resultados (saúde, segurança) nem use superlativos falsos.
 - "resposta_curta" responde a pergunta em 2 ou 3 frases logo de cara, citando o produto principal e a faixa de preço.
@@ -67,9 +69,13 @@ def nao_citadas():
     return set()
 
 
-def precisa_reescrever(guia, produtos, forcar):
+def precisa_reescrever(guia, produtos, forcar, item=None):
     if forcar or not guia:
         return True
+    escolhidos = [produtos[e["id"]] for e in guia.get("escolhas", []) if e["id"] in produtos]
+    if item and motivo_fraco(guia, escolhidos, item.get("busca", [])):
+        # guia fraco (fora do ar): tenta de novo a cada 2 dias, pode ter chegado produto que sirva
+        return agora() - guia.get("tentado_em", 0) > 2 * 86400
     if agora() - guia.get("escrito_em", 0) > DIAS_REESCREVER * 86400:
         return True
     vivos = [e for e in guia.get("escolhas", []) if e["id"] in produtos]
@@ -83,6 +89,8 @@ def rodar(maximo=15, forcar=False, minutos=0):
     feitos = 0
     # ordem: perguntas ainda sem guia, depois as que o monitor de IA mostrou que não citam o site, depois o resto
     prioridade = nao_citadas()
+    # perguntas duplicadas de outra (o Publicador manda o guia para o que ficou): não gasta IA reescrevendo
+    duplicadas = {s for s, v in ler_json(RAIZ / "data" / "guias_fora.json", {}).items() if "duplicado" in v.get("motivo", "")}
     fila = [(nicho, item) for nicho, itens in perguntas.items() for item in itens]
     fila.sort(key=lambda x: ((GUIAS / f"{slug(x[1]['pergunta'])}.json").exists(), x[1]["pergunta"] not in prioridade))
     for nicho, item in fila:
@@ -93,13 +101,15 @@ def rodar(maximo=15, forcar=False, minutos=0):
                 print(f"Limite de {minutos} min nesta rodada ({feitos} guias escritos); o resto fica para a próxima.")
                 return
             s = slug(item["pergunta"])
+            if s in duplicadas:
+                continue
             caminho = GUIAS / f"{s}.json"
             guia = ler_json(caminho, None)
-            if not precisa_reescrever(guia, produtos, forcar):
+            if not precisa_reescrever(guia, produtos, forcar, item):
                 continue
             cands = candidatos(produtos, item, nicho)
-            if len(cands) < 3:
-                print(f"  - pulando (poucos produtos): {item['pergunta']}")
+            if escolhas_aderentes(cands, item["busca"]) < 3:
+                print(f"  - pulando (menos de 3 produtos com esse nome no catálogo): {item['pergunta']}")
                 continue
             lista = "\n".join(
                 f'- id={p["id"]} | {p["nome"]} | R$ {p["preco"]:.2f} | nota {p["nota"]} | {p["vendas"]} vendidos'
@@ -115,12 +125,25 @@ def rodar(maximo=15, forcar=False, minutos=0):
             except Exception as e:
                 print(f"  ! erro no guia '{item['pergunta']}': {e}")
                 continue
+            def desistir(motivo):
+                print(f"  ! guia descartado ({motivo}): {item['pergunta']}")
+                if guia:  # guarda a tentativa para não gastar IA de novo nas próximas rodadas
+                    guia["tentado_em"] = agora()
+                    salvar_json(caminho, guia)
+            if g.get("sem_produto"):
+                desistir("a IA não achou produto que sirva")
+                continue
             ids_validos = {p["id"] for p in cands}
             g["escolhas"] = [e for e in g.get("escolhas", []) if str(e.get("id")) in ids_validos]
             for e in g["escolhas"]:
                 e["id"] = str(e["id"])
             if len(g["escolhas"]) < 3:
                 print(f"  ! guia descartado (escolhas inválidas): {item['pergunta']}")
+                continue
+            por_id = {p["id"]: p for p in cands}
+            fraco = motivo_fraco(g, [por_id[e["id"]] for e in g["escolhas"]], item["busca"])
+            if fraco:
+                desistir(fraco)
                 continue
             g.update({"slug": s, "pergunta": item["pergunta"], "nicho": nicho,
                       "escrito_em": agora(), "criado_em": (guia or {}).get("criado_em", agora())})

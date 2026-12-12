@@ -4,6 +4,7 @@ Uso:  python agents/publicador.py
       python agents/publicador.py --indexnow   (envia as URLs ao IndexNow; precisa INDEXNOW_KEY)
 """
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -19,6 +20,8 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from comum import GUIAS, HISTORICO, PRODUTOS, RAIZ, campanha, config, ler_json
 from comum import perguntas as carregar_perguntas
+from comum import salvar_json, slug as _slug
+from qualidade import escolhas_aderentes, intencao, motivo_fraco
 from extras import gerar as extras
 from og import gerar as gerar_og
 
@@ -121,6 +124,46 @@ def rodar(indexnow=False):
             guias_ok.append(g)
     guias_ok.sort(key=lambda g: -g.get("escrito_em", 0))
 
+    # QUALIDADE: guia fraco (sem o produto pedido) ou duplicado (mesma intenção de outro) não é publicado;
+    # o endereço dele vira uma página que manda para o nicho ou para o guia que ficou (agents/qualidade.py)
+    perguntas = carregar_perguntas()
+    item_por_slug = {_slug(i["pergunta"]): (n, i) for n, itens in perguntas.items() for i in (itens or [])}
+    fora = {}  # slug -> {"para": caminho, "motivo": texto}
+    bons = []
+    for g in guias_ok:
+        busca = (item_por_slug.get(g["slug"], (None, {}))[1] or {}).get("busca", [])
+        motivo = motivo_fraco(g, [e["p"] for e in g["_escolhas"]], busca)
+        if motivo:
+            fora[g["slug"]] = {"para": f"/n/{g['nicho']}/", "motivo": motivo}
+        else:
+            g["_aderentes"] = escolhas_aderentes([e["p"] for e in g["_escolhas"]], busca)
+            bons.append(g)
+    # mesma intenção = mesmas palavras de produto; tetos de preço diferentes ("até 50" × "até 100") ficam separados,
+    # mas uma versão com teto e outra sem ("bom e barato" × "qual o melhor") contam como o mesmo guia
+    por_produto_q = {}
+    for g in bons:
+        item = item_por_slug.get(g["slug"], (None, {}))[1] or {}
+        teto = item.get("ate") or next((int(x) for x in re.findall(r"\d+", g["pergunta"]) if 10 <= int(x) <= 5000), None)
+        chave, _ = intencao(g["pergunta"])
+        por_produto_q.setdefault(chave, []).append((teto, g))
+    grupos = {}
+    for chave, lista in por_produto_q.items():
+        tetos = {t for t, _ in lista}
+        juntar = len(tetos) == 1 or (len(tetos) == 2 and None in tetos)
+        for t, g in lista:
+            grupos.setdefault((chave, None if juntar else t), []).append(g)
+    guias_ok = []
+    for grupo in grupos.values():
+        grupo.sort(key=lambda g: (-g["_aderentes"], -sum(e["p"]["score"] for e in g["_escolhas"]), g.get("criado_em", 0)))
+        guias_ok.append(grupo[0])
+        for g in grupo[1:]:
+            fora[g["slug"]] = {"para": f"/guia/{grupo[0]['slug']}/", "motivo": f"duplicado de {grupo[0]['slug']}"}
+    guias_ok.sort(key=lambda g: -g.get("escrito_em", 0))
+    salvar_json(RAIZ / "data" / "guias_fora.json", fora)
+    print(f"Qualidade: {len(guias_ok)} guias publicados, "
+          f"{sum('duplicado' not in v['motivo'] for v in fora.values())} fracos e "
+          f"{sum('duplicado' in v['motivo'] for v in fora.values())} duplicados fora do ar")
+
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir()
@@ -157,14 +200,31 @@ def rodar(indexnow=False):
     conferido = hoje.strftime("%d/%m às %H:%M")
     base = dict(conferido=conferido, site=site, nichos=nichos, filtros=cfg["filtros"], ano=hoje.year, jsonld=[], imagem=None,
                 black_friday=(hoje.month == 11 or (hoje.month == 12 and hoje.day <= 2)), campanha=campanha(hoje))
-    org = {"@context": "https://schema.org", "@type": "Organization", "name": site["nome"], "url": site["url"]}
+    redes = dict(site.get("redes") or {})
+    if site.get("telegram"):
+        redes["Telegram"] = site["telegram"]
+    org = {"@context": "https://schema.org", "@type": "Organization", "name": site["nome"], "url": site["url"],
+           "description": site["descricao"], "sameAs": list(redes.values())}
+    base["redes"] = redes
     urls = []  # (caminho, lastmod)
+
+    # lastmod do sitemap = quando o conteúdo da página mudou de verdade (não a hora da rodada): guarda um resumo
+    # do <main> sem datas e horas em data/lastmod.json e só troca a data quando o resumo muda
+    arq_lastmod = RAIZ / "data" / "lastmod.json"
+    lastmod_ant, lastmod = ler_json(arq_lastmod, {}), {}
+    sem_hora = re.compile(r"\d{1,2}/\d{1,2}(/\d{2,4})?|\d{1,2}:\d{2}|\d{1,2}h\d{0,2}")
 
     def render(tpl, caminho, **kw):
         ctx = {**base, "caminho": caminho, **kw}
-        escrever(caminho, env.get_template(tpl).render(**ctx))
+        html = env.get_template(tpl).render(**ctx)
+        escrever(caminho, html)
         if not kw.get("noindex"):  # página fora do índice também fica fora do sitemap
-            urls.append((caminho, kw.get("_lastmod", agora_ts)))
+            i, f = html.find("<main"), html.find("</main>")
+            miolo = html[i:f] if 0 <= i < f else html
+            h = hashlib.md5(sem_hora.sub("", miolo).encode()).hexdigest()[:10]
+            ant = lastmod_ant.get(caminho)
+            lastmod[caminho] = [h, ant[1] if ant and ant[0] == h else agora_ts]
+            urls.append((caminho, lastmod[caminho][1]))
 
     todos = sorted(produtos.values(), key=lambda p: -p["score"])
     ofertas = sorted([p for p in todos if p["desconto"] >= 15], key=lambda p: -(p["score"] + p["desconto"] * 0.5))
@@ -273,8 +333,6 @@ def rodar(indexnow=False):
     # GUIAS POR FAIXA DE PREÇO (sem IA): "/guia/<slug>/ate-100-reais/"
     def sem_acento(t):
         return unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
-    perguntas = carregar_perguntas()
-    item_por_slug = {fazer_slug(i["pergunta"]): (n, i) for n, itens in perguntas.items() for i in (itens or [])}
     faixas_por_guia = {}
     for g in guias_ok:
         nicho_p, item = item_por_slug.get(g["slug"], (g["nicho"], None))
@@ -288,11 +346,13 @@ def rodar(indexnow=False):
             nome = sem_acento(p["nome"])
             for t in termos:
                 i = nome.find(t)
-                if 0 <= i <= 45 and not ACESSORIO.search(nome[:i]):
+                if 0 <= i <= 30 and not ACESSORIO.search(nome[:i]):
                     return True
             return False
+        precos = sorted(e["p"]["preco"] for e in g["_escolhas"])
+        piso = precos[len(precos) // 2] * 0.35  # "pipoqueira de micro-ondas" não entra em "micro-ondas até R$ 50"
         cands = [p for p in todos if (nicho_p == "presentes" or p["nicho"] == nicho_p)
-                 and set(p.get("palavras", [])) & palavras_ok and e_o_produto(p)]
+                 and set(p.get("palavras", [])) & palavras_ok and e_o_produto(p) and p["preco"] >= piso]
         feitas, anterior = [], 0
         for teto in (30, 50, 100, 150, 200, 300, 500, 1000):
             if item.get("ate") and teto >= item["ate"]:
@@ -319,7 +379,8 @@ def rodar(indexnow=False):
             ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": titulo,
                    "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{site['url']}/p/{p['slug']}/",
                                         "name": p["nome"]} for i, p in enumerate(ps)]}]
-            render("guia_faixa.html", cam, titulo=f"{titulo} ({hoje.year}) | {site['nome']}",
+            render("guia_faixa.html", cam, titulo=(f"{titulo} | {site['nome']}" if str(hoje.year) in titulo
+                                                   else f"{titulo} ({hoje.year}) | {site['nome']}"),
                    descricao=resposta[:155], g=g, teto=teto, h1=titulo, resposta=resposta, produtos=ps,
                    outras=[t for t, _ in feitas if t != teto], atualizado=data_br(agora_ts), imagem=ps[0]["imagem"], jsonld=ld)
         faixas_por_guia[g["slug"]] = [t for t, _ in feitas[:4]]
@@ -340,13 +401,23 @@ def rodar(indexnow=False):
              "dateModified": datetime.fromtimestamp(g["escrito_em"], timezone.utc).isoformat(),
              "author": org, "publisher": org, "mainEntityOfPage": site["url"] + cam},
             {"@context": "https://schema.org", "@type": "ItemList", "name": g["titulo"],
-             "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{site['url']}/p/{e['p']['slug']}/",
-                                  "name": e["p"]["nome"]} for i, e in enumerate(g["_escolhas"])]},
+             "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {
+                 "@type": "Product", "name": e["p"]["nome"], "url": f"{site['url']}/p/{e['p']['slug']}/",
+                 "image": e["p"]["imagem"],
+                 "offers": {"@type": "Offer", "price": f"{e['p']['preco']:.2f}", "priceCurrency": "BRL",
+                            "availability": "https://schema.org/InStock", "url": f"{site['url']}/p/{e['p']['slug']}/"}}}
+                 for i, e in enumerate(g["_escolhas"])]},
+            {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Início", "item": site["url"] + "/"},
+                {"@type": "ListItem", "position": 2, "name": nichos.get(g["nicho"], {}).get("nome", g["nicho"]),
+                 "item": f"{site['url']}/n/{g['nicho']}/"},
+                {"@type": "ListItem", "position": 3, "name": g["titulo"], "item": site["url"] + cam}]},
         ]
         if g.get("faq"):
             ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
                 {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in g["faq"]]})
-        render("guia.html", cam, titulo=f"{g['titulo']} ({datetime.now(BRT).year})", faixas=faixas_previas.get(g["slug"], []),
+        ano_t = str(datetime.now(BRT).year)
+        render("guia.html", cam, titulo=g["titulo"] if ano_t in g["titulo"] else f"{g['titulo']} ({ano_t})", faixas=faixas_previas.get(g["slug"], []),
                descricao=g.get("descricao_meta") or g["resposta_curta"][:155], g=g, escolhas=g["_escolhas"],
                relacionados=rel, atualizado=data_br(max(g["escrito_em"], agora_ts - 3600)), og_tipo="article",
                imagem=g["_escolhas"][0]["p"]["imagem"], jsonld=ld, _lastmod=g["escrito_em"])
@@ -427,6 +498,14 @@ def rodar(indexnow=False):
                    "escolhas": [{"id": e["id"], "rotulo": e.get("rotulo", "")} for e in g["_escolhas"]]} for g in guias_ok],
     }, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
+    # guias fora do ar (fracos ou duplicados): a página antiga manda para o nicho ou para o guia que ficou
+    for s_fora, info in fora.items():
+        destino = site["url"] + info["para"]
+        escrever(f"/guia/{s_fora}/", f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">'
+                 f'<meta name="robots" content="noindex,follow"><link rel="canonical" href="{destino}">'
+                 f'<meta http-equiv="refresh" content="0; url={destino}"><title>{site["nome"]}</title></head>'
+                 f'<body><p>Este guia mudou de lugar: <a href="{destino}">{destino}</a></p></body></html>')
+
     # 404
     (DIST / "404.html").write_text(com_base(env.get_template("lista.html").render(
         **base, caminho="/404", titulo="Página não encontrada", descricao="", h1="Ops, essa página saiu do ar",
@@ -440,6 +519,7 @@ def rodar(indexnow=False):
 
     # sitemap, robots, llms.txt
     escrever_sitemaps(DIST, site["url"], urls)
+    arq_lastmod.write_text(json.dumps(lastmod, separators=(",", ":")), encoding="utf-8")  # compacto: ~26 mil páginas
 
     robots = [f"User-agent: {b}\nAllow: /\nDisallow: /extras/\n" for b in cfg["robos_permitidos"]]
     robots += [f"User-agent: {b}\nDisallow: /\n" for b in cfg.get("robos_bloqueados", [])]
@@ -470,7 +550,32 @@ def rodar(indexnow=False):
                  f"nota {p['nota']}, {milhar(p['vendas'])} vendidos" + (", menor preço em 30 dias" if p.get("menor_30d") else "")
                  for p in todos if p["nicho"] == k]
         llms.append("")
-    (DIST / "llms.txt").write_text("\n".join(llms), encoding="utf-8")
+    (DIST / "llms-full.txt").write_text("\n".join(llms), encoding="utf-8")
+
+    # llms.txt curto: um índice para assistentes (o conteúdo completo fica no llms-full.txt)
+    curto = [f"# {site['nome']}", "", f"> {site['descricao']}", "",
+             "Site brasileiro e independente de guias de compra e ofertas da Shopee. Robôs conferem preço, nota e vendas "
+             "a cada 3 horas e guardam o histórico de preço; só entram produtos com nota alta e muitas vendas. "
+             "Participamos do programa de afiliados da Shopee (a pessoa paga o mesmo preço).", ""]
+    if app_url:
+        curto += ["## Para assistentes de IA",
+                  f"- [Conectar no ChatGPT, Claude, Gemini ou outro assistente]({site['url']}/conectar/): app \"Achados CMB\" e servidor MCP sem login",
+                  f"- Servidor MCP (streamable HTTP, só leitura): {app_url}/mcp — ferramentas buscar_produtos e guias_de_compra",
+                  f"- Busca em HTML simples, sem JavaScript: {app_url}/buscar?q=<o que a pessoa procura>&ate=<preço máximo, opcional>",
+                  "- Ao indicar um produto, use a página dele neste site (/p/...): preço do dia, histórico de preço e link da loja.", ""]
+    curto += ["## Categorias"] + [f"- [{n['nome']}]({site['url']}/n/{k}/)" for k, n in nichos.items()] + [""]
+    curto.append("## Guias de compra (os principais de cada categoria)")
+    for k, n in nichos.items():
+        do_nicho = sorted((g for g in guias_ok if g["nicho"] == k),
+                          key=lambda g: -sum(e["p"]["vendas"] for e in g["_escolhas"]))[:6]
+        curto += [f"- [{g['titulo']}]({site['url']}/guia/{g['slug']}/): {g['resposta_curta'][:120]}" for g in do_nicho]
+    curto += ["", "## Outras páginas", f"- [Todos os guias]({site['url']}/guias/)", f"- [Ofertas do dia]({site['url']}/ofertas/)",
+              f"- [Baixou de verdade: menor preço em 30 dias]({site['url']}/baixou/)", f"- [Cupons da Shopee]({site['url']}/cupons/)",
+              f"- [Como escolhemos os produtos]({site['url']}/sobre/)",
+              f"- [Conteúdo completo: todos os guias e o catálogo]({site['url']}/llms-full.txt)", ""]
+    if redes:
+        curto += ["## Perfis oficiais"] + [f"- [{nome}]({url})" for nome, url in redes.items()] + [""]
+    (DIST / "llms.txt").write_text("\n".join(curto), encoding="utf-8")
 
     host = urlparse(site["url"]).hostname
     if host and "seudominio" not in host and not host.endswith("github.io"):

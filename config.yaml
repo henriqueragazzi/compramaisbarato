@@ -9,6 +9,10 @@ site:
   telegram: "https://t.me/comprarmaisbarato"   # link do CANAL de ofertas
   telegram_bot: "CompraMaisBaratoBot"      # usuário do BOT de alertas, sem @, ex: CompraMaisBaratoBot
   whatsapp: ""          # link do canal (opcional)
+  redes:                # perfis oficiais: aparecem no rodapé, no /sobre/ e nos dados estruturados (sameAs)
+    Instagram: "https://www.instagram.com/compramaisbarato.oficial/"
+    Facebook: "https://www.facebook.com/profile.php?id=61597211052753"
+    Bluesky: "https://bsky.app/profile/compramaisbarato.bsky.social"
   email_contato: ""    # e-mail público de suporte (exigido pela OpenAI para o app)
   app_url: "https://compramaisbarato-app.henrique-ragazzi.workers.dev"          # endereço do app (servidor do ChatGPT), preenchido quando ele estiver no ar
   indexnow: "6f6a5c839387da3290c5b73aa7e762bd"   # chave pública do IndexNow (fica visível no site, não é senha)

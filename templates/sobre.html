@@ -14,6 +14,10 @@
 <p>Participamos do programa de afiliados da Shopee. Quando você compra por um link daqui, recebemos uma pequena comissão, sem custo extra para você. Para ordenar as listas, combinamos nota, número de vendas, desconto real, histórico de preço e também a comissão estimada; mas nenhum produto entra sem passar pelos filtros de nota e de vendas acima.</p>
 <h2>Busca com IA, favoritos e vistos</h2>
 <p>A busca com IA do site envia o texto que você digitou ao provedor de IA que usamos, hoje a {{ provedor_ia }}, só para entender o pedido e ordenar os produtos do catálogo. Os produtos que você salva e os que você viu ficam só no seu navegador; não temos acesso a eles. Detalhes na <a href="/privacidade/">política de privacidade</a>.</p>
+<h2>Quem somos e onde nos encontrar</h2>
+<p>O {{ site.nome }} é um projeto brasileiro e independente de curadoria de ofertas da Shopee, sem vínculo com a Shopee além do programa de afiliados. Os mesmos achados saem todos os dias nos nossos perfis oficiais:</p>
+<ul>{% for nome, url in redes.items() %}<li><a href="{{ url }}" rel="me noopener" target="_blank">{{ nome }}</a></li>{% endfor %}{% if site.telegram_bot %}<li><a href="https://t.me/{{ site.telegram_bot }}" rel="noopener" target="_blank">Bot de alertas de preço no Telegram</a></li>{% endif %}</ul>
+<p>Dúvidas, correções ou um produto que saiu do ar? Fale com a gente pela <a href="/contato/">página de contato</a>.</p>
 <h2>Assistentes de IA que podem usar o site</h2>
 <p>O catálogo pode ser consultado, só para leitura e sem login, por: {{ assistentes|join(", ") }}. <a href="/conectar/">Veja como conectar</a>.</p>
 </article>
