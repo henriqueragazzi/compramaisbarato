@@ -1,57 +1,64 @@
 {
- "titulo": "Brinquedos para cachorro ficar sozinho em casa: opções e como escolher",
- "resposta_curta": "Para o cachorro ficar sozinho, a melhor escolha geral da lista é o brinquedo de mastigação para cães com sabor bacon, por R$ 21,99 e nota 4,9. Se o orçamento for menor, a bola interativa automática recarregável por USB (R$ 11,88) é a opção de entrada e também a mais vendida da lista. Os preços das opções ficam entre R$ 11,88 e R$ 21,99.",
- "intro": "Cachorro sozinho pode se entediar, e brinquedos ajudam a ocupar o tempo. As opções abaixo têm perfis de uso diferentes, mas nenhum substitui companhia, passeios ou treino. Considere nota, vendas e preço, e lembre que pelúcias e peças pequenas pedem supervisão.",
+ "titulo": "Brinquedos para cachorro ficar sozinho em casa (2026)",
+ "resposta_curta": "Para um cachorro se entreter sozinho, o kit de 6 brinquedos de corda para cães (R$ 39,90, nota 5.0) oferece variedade e resistência à mastigação. Se o orçamento for menor, a bola com entrada para petisco (R$ 14,89) ou o brinquedo de mastigação com sabor bacon (R$ 21,99) são opções na faixa de R$ 15 a R$ 25.",
+ "intro": "Cachorros que passam horas sozinhos costumam se entediar e destruir objetos. Brinquedos que exigem mastigação, guardam petisco ou se movimentam sozinhos ajudam a ocupar o tempo. Abaixo estão opções para cães, na faixa de R$ 14 a R$ 43.",
  "escolhas": [
   {
+   "id": "55911701003",
+   "rotulo": "Melhor variedade",
+   "porque": "Kit com 6 brinquedos de corda, com nota 5.0 e 296 vendas. O anúncio indica resistência à mastigação e função de limpar os dentes.",
+   "ideal_para": "Quem quer trocar os brinquedos ao longo da semana e manter o interesse do cão."
+  },
+  {
    "id": "23494350892",
-   "rotulo": "Melhor geral",
-   "porque": "Brinquedo de mastigação com sabor bacon, que o nome indica para limpeza dental e remoção de tártaro. Tem nota 4,9, 612 vendidos e custa R$ 21,99.",
-   "ideal_para": "Cães que gostam de roer e precisam de algo para ocupar o tempo por mais tempo."
+   "rotulo": "Para roer e cuidar dos dentes",
+   "porque": "Brinquedo de mastigação com sabor bacon, que segundo o nome ajuda a remover tártaro. Nota 4.9 e 768 vendas, por R$ 21,99.",
+   "ideal_para": "Cães que gostam de roer por bastante tempo e tutores que querem um item de mastigação no dia a dia."
   },
   {
-   "id": "58254297432",
-   "rotulo": "Mais vendido e mais barato",
-   "porque": "Bola interativa automática recarregável por USB, com nota 4,8 e 2525 vendidos, por R$ 11,88. O nome indica uso com cães e gatos.",
-   "ideal_para": "Quem quer a opção de menor preço com alta aceitação de compra."
+   "id": "57168687114",
+   "rotulo": "Mais barato com petisco",
+   "porque": "Bola de corda com entrada para petisco ou ração, por R$ 14,89 e nota 4.9. A recompensa escondida deixa o cão ocupado tentando pegá-la.",
+   "ideal_para": "Quem tem orçamento menor e quer um brinquedo que o cão precise investigar."
   },
   {
-   "id": "44178838862",
-   "rotulo": "Movimento automático",
-   "porque": "Bola inteligente recarregável por USB que, segundo o nome, corre sozinha e alivia o tédio. Tem nota 4,8, 498 vendidos e custa R$ 19,90.",
-   "ideal_para": "Cães que se interessam por brinquedos em movimento e se entediam rápido."
+   "id": "18399868455",
+   "rotulo": "Mais vendido da lista",
+   "porque": "Bola de rolamento automática com 3959 vendas e nota 4.8, por R$ 15,50. O anúncio descreve movimento automático como forma de interação.",
+   "ideal_para": "Cães mais agitados que gostam de perseguir objetos em movimento, inclusive filhotes."
   },
   {
-   "id": "23230411364",
-   "rotulo": "Pelúcia com apito",
-   "porque": "Macaco de pelúcia mordedor com apito e olhos bordados, com nota 4,9 e 587 vendidos, por R$ 18,99. Como toda pelúcia, convém checar costuras e partes soltas com frequência.",
-   "ideal_para": "Cães que gostam de carregar e morder pelúcia, desde que não destruam brinquedos rapidamente."
+   "id": "22098329289",
+   "rotulo": "Bola com sons",
+   "porque": "Bola de 11 cm com sons engraçados de riso, sem pilhas segundo o nome, por R$ 42,99 e nota 4.9. Combina mastigação com um estímulo sonoro.",
+   "ideal_para": "Cães que se animam com sons e tutores que preferem um brinquedo sem pilhas."
   }
  ],
  "como_escolher": [
-  "Tamanho e força: escolha um brinquedo que o cachorro não consiga engolir inteiro e que aguente a mordida dele.",
-  "Peças soltas: olhos, apitos e enchimentos podem ser ingeridos, então prefira brinquedos sem partes pequenas soltas.",
-  "Tempo de interesse: brinquedos de mastigação costumam prolongar a atividade, enquanto os de movimento automático podem cansar o cachorro mais cedo.",
-  "Bateria e carregador: brinquedos recarregáveis devem ficar longe do alcance de cães que roem."
+  "Prefira brinquedos de borracha resistente ou corda trançada a pelúcias, porque cães que rasgam o enchimento podem engolir pedaços.",
+  "Verifique o tamanho: o brinquedo deve ser grande o bastante para não caber inteiro na boca do cão.",
+  "Deixe o brinquedo com petisco só em períodos curtos, para o cão não passar o dia só comendo.",
+  "Faça uma primeira sessão com você em casa antes de deixar o cão sozinho com o brinquedo.",
+  "Troque os brinquedos a cada poucos dias para manter o interesse."
  ],
  "faq": [
   {
-   "q": "Posso deixar o cachorro sozinho com brinquedo elétrico?",
-   "a": "Brinquedos eletrônicos pedem cuidado, porque um cachorro que mastiga pode ter contato com a bateria ou com peças soltas. Deixe-os apenas quando ele já lida bem com o objeto e mantenha o carregador fora do alcance."
+   "q": "Dá para deixar o cachorro sozinho com brinquedos o dia todo?",
+   "a": "Não é recomendado. Mesmo com brinquedos, cães precisam de passeios, companhia e tempo de atividade. Os brinquedos ajudam a reduzir o tédio, mas não substituem essas necessidades."
   },
   {
-   "q": "Quantos brinquedos devo oferecer de uma vez?",
-   "a": "Em geral, dois ou três em rodízio mantêm o interesse melhor do que deixar todos disponíveis ao mesmo tempo. Trocar os brinquedos a cada um ou dois dias ajuda a manter a novidade."
+   "q": "Como saber se o brinquedo está seguro para o meu cão?",
+   "a": "Observe o tamanho, o material e como o cão mastiga. Se ele arrancar partes ou engolir pedaços, retire o brinquedo e escolha outro mais resistente."
   },
   {
-   "q": "Brinquedo resolve a ansiedade de separação?",
-   "a": "Não. Brinquedos ajudam a distrair, mas não substituem treino nem companhia. Se o cachorro late sem parar, destrói tudo ou se machuca ao ficar sozinho, procure um médico veterinário ou um treinador de comportamento."
+   "q": "Brinquedo com som funciona para todos os cães?",
+   "a": "Nem todos reagem bem a sons. Alguns se assustam, outros se animam. Vale observar a reação do seu cão antes de deixá-lo sozinho com esse tipo de brinquedo."
   }
  ],
- "descricao_meta": "Brinquedos para cachorro ficar sozinho em casa: opções de mastigação, bola automática e pelúcia, com preços de R$ 11,88 a R$ 21,99 e dicas de segurança.",
+ "descricao_meta": "Brinquedos para cachorro ficar sozinho em casa: opções de corda, mastigação e petisco, de R$ 14 a R$ 43, com dicas de escolha.",
  "slug": "brinquedos-para-cachorro-ficar-sozinho-em-casa",
  "pergunta": "Brinquedos para cachorro ficar sozinho em casa",
  "nicho": "pet",
- "escrito_em": 1795558321,
+ "escrito_em": 1797115620,
  "criado_em": 1795558321
 }
