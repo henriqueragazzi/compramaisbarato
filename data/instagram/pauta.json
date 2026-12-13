@@ -1,5 +1,5 @@
 {
- "proximo": 49,
+ "proximo": 61,
  "dias": {
   "2026-12-10": [
    {
@@ -979,6 +979,250 @@
       "link": "https://s.shopee.com.br/1W1S1jyu7V",
       "n": 48,
       "curto": "Chapinha"
+     }
+    ]
+   }
+  ],
+  "2026-12-14": [
+   {
+    "hora": 9,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "58261587690",
+      "nome": "Sérum Peptídeo de Cobre GHK-Cu Reduz Rugas Linhas Finas Firmeza e Hidratação Facial Zencial",
+      "preco": 124.11,
+      "preco_antigo": 295.5,
+      "desconto": 58,
+      "nota": 4.9,
+      "vendas": 1334,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mosqg5nsr6yt8c",
+      "nicho": "beleza",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "serum-peptideo-de-cobre-ghk-cu-reduz-rugas-linhas-finas-firmeza-e-hidr-58261587690",
+      "link": "https://s.shopee.com.br/4B2EOZBoIK",
+      "n": 49,
+      "curto": "Sérum Peptídeo de Cobre"
+     }
+    ]
+   },
+   {
+    "hora": 12,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "23298784136",
+      "nome": "Árvore de Natal 2,40m 1450Galhos / 3,00m 1750Galhos",
+      "preco": 159.0,
+      "preco_antigo": 353.33,
+      "desconto": 55,
+      "nota": 4.8,
+      "vendas": 2306,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-821cz-mhaq29vpznrd88",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "arvore-de-natal-2-40m-1450galhos-3-00m-1750galhos-23298784136",
+      "link": "https://s.shopee.com.br/8po0OIgpxl",
+      "n": 50,
+      "curto": "Árvore de Natal"
+     },
+     {
+      "id": "56616230456",
+      "nome": "Decoração Quarto Infantil Menina Unicórnio Nuvem Arco-Íris Mesa Festa Aniversário Premium",
+      "preco": 17.97,
+      "preco_antigo": 46.08,
+      "desconto": 61,
+      "nota": 4.9,
+      "vendas": 265,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-ms1q1ttuyfb8be",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "decoracao-quarto-infantil-menina-unicornio-nuvem-arco-iris-mesa-festa-56616230456",
+      "link": "https://s.shopee.com.br/AUwFAjjTJe",
+      "n": 51,
+      "curto": "Decoração Unicórnio Infantil"
+     },
+     {
+      "id": "23294287504",
+      "nome": "3M Árvore de Natal Tradicional  2,40M 2,1M e 1,8M- 1450 1250 e 850 Galhos Ajustável Hastes Flexíveis BASE DE METAL",
+      "preco": 159.0,
+      "preco_antigo": 353.33,
+      "desconto": 55,
+      "nota": 4.8,
+      "vendas": 849,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824h8-mf4858zfpu6mfa",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "3m-arvore-de-natal-tradicional-2-40m-2-1m-e-1-8m-1450-1250-e-850-galho-23294287504",
+      "link": "https://s.shopee.com.br/6AnIynFVKW",
+      "n": 52,
+      "curto": "Árvore de Natal Tradicional"
+     },
+     {
+      "id": "22099011639",
+      "nome": "Enfeites De Natal Buque Galhos 45cm Bolha De Barba Longa Ouro E Prata Artificial Glitter Haste Decoração Árvore Natalino",
+      "preco": 19.99,
+      "preco_antigo": 60.58,
+      "desconto": 67,
+      "nota": 4.8,
+      "vendas": 4220,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mvhgwfw8rgg1e3",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "enfeites-de-natal-buque-galhos-45cm-bolha-de-barba-longa-ouro-e-prata-22099011639",
+      "link": "https://s.shopee.com.br/6L6jATQ9gU",
+      "n": 53,
+      "curto": "Galhos Decorativos Natalinos"
+     }
+    ],
+    "nicho": "natal"
+   },
+   {
+    "hora": 15,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "22994188484",
+      "nome": "Câmera A8 Externa Ip A Prova D'água - Infravermelho Alarme Wifi Hd Sensor De Movimento Bivolt",
+      "preco": 98.93,
+      "preco_antigo": 290.97,
+      "desconto": 66,
+      "nota": 4.9,
+      "vendas": 722,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra2n-mbnizuqp8fad68",
+      "nicho": "tecnologia",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "camera-a8-externa-ip-a-prova-d-agua-infravermelho-alarme-wifi-hd-senso-22994188484",
+      "link": "https://s.shopee.com.br/5AulmQ1m6a",
+      "n": 54,
+      "curto": "Câmera Externa Wifi"
+     }
+    ]
+   },
+   {
+    "hora": 18,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "16522727271",
+      "nome": "JOGO DE COPOS SYDNEY 350ML 6 PEÇAS",
+      "preco": 30.3,
+      "preco_antigo": 79.74,
+      "desconto": 62,
+      "nota": 4.9,
+      "vendas": 184,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-msbg5mgwb9c690",
+      "nicho": "presentes",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "jogo-de-copos-sydney-350ml-6-pecas-16522727271",
+      "link": "https://s.shopee.com.br/5AuidHEO1m",
+      "n": 55,
+      "curto": "Jogo de Copos"
+     }
+    ]
+   },
+   {
+    "hora": 20,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "19199897210",
+      "nome": "Lâmpada Led H4 Super Branca Para Moto Cg Fan Titan Start Cargo 125 150 160 Xre Farol 6500k Projetor",
+      "preco": 32.4,
+      "preco_antigo": 79.02,
+      "desconto": 59,
+      "nota": 4.8,
+      "vendas": 110,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823qk-moubqz4hnymmf7",
+      "nicho": "carro",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "lampada-led-h4-super-branca-para-moto-cg-fan-titan-start-cargo-125-150-19199897210",
+      "link": "https://s.shopee.com.br/2qWpQHwohp",
+      "n": 56,
+      "curto": "Lâmpada LED H4 Moto"
+     },
+     {
+      "id": "22694811438",
+      "nome": "Capa Protetora Pet 5 em 1 Impermeável para Banco de Carro com Cinto de Segurança QUEIMA ESTOQUE",
+      "preco": 119.99,
+      "preco_antigo": 199.98,
+      "desconto": 40,
+      "nota": 4.9,
+      "vendas": 144,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk032zp1getf13",
+      "nicho": "carro",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "capa-protetora-pet-5-em-1-impermeavel-para-banco-de-carro-com-cinto-de-22694811438",
+      "link": "https://s.shopee.com.br/6fjVnesn5k",
+      "n": 57,
+      "curto": "Capa Protetora Pet"
+     },
+     {
+      "id": "21898099575",
+      "nome": "Suporte Veicular Carro Para Celular 360 ° Giratório Universal Multifuncional Ventilacao Ar JE-12",
+      "preco": 10.81,
+      "preco_antigo": 34.87,
+      "desconto": 69,
+      "nota": 4.9,
+      "vendas": 2253,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7reo2-m82d3ghzzngx0d",
+      "nicho": "carro",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "suporte-veicular-carro-para-celular-360-giratorio-universal-multifunci-21898099575",
+      "link": "https://s.shopee.com.br/gSIecStSk",
+      "n": 58,
+      "curto": "Suporte Veicular para Celular"
+     },
+     {
+      "id": "23493055433",
+      "nome": "Suporte de celular magnetico para motos com 6 imãs",
+      "preco": 22.99,
+      "preco_antigo": 40.33,
+      "desconto": 43,
+      "nota": 4.9,
+      "vendas": 448,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvw02sewkmfm75",
+      "nicho": "carro",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "suporte-de-celular-magnetico-para-motos-com-6-imas-23493055433",
+      "link": "https://s.shopee.com.br/1159Ge3v0N",
+      "n": 59,
+      "curto": "Suporte Magnético para Moto"
+     }
+    ],
+    "nicho": "carro"
+   },
+   {
+    "hora": 22,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "52800534444",
+      "nome": "Espelho Quadrado 90x90 cm com LED e Botão Touch – Ideal para Camarim Penteadeira Banheiro",
+      "preco": 255.51,
+      "preco_antigo": 594.21,
+      "desconto": 57,
+      "nota": 4.8,
+      "vendas": 426,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mggiyth3usqo53",
+      "nicho": "casa",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "espelho-quadrado-90x90-cm-com-led-e-botao-touch-ideal-para-camarim-pen-52800534444",
+      "link": "https://s.shopee.com.br/9pgcAD8ByR",
+      "n": 60,
+      "curto": "Espelho Quadrado LED"
      }
     ]
    }
