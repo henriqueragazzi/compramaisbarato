@@ -1,9 +1,9 @@
 {
- "rodada": 47,
- "ultima": 1797137929,
- "minutos": 12.6,
+ "rodada": 48,
+ "ultima": 1797149220,
+ "minutos": 12.5,
  "chamadas": 656,
- "erros": 5,
+ "erros": 4,
  "puladas": 0,
  "categorias": {
   "casa": [
@@ -73,8 +73,8 @@
    101100,
    101998,
    101999,
-   101991,
-   101987
+   101987,
+   101991
   ],
   "presentes": [
    101240,
