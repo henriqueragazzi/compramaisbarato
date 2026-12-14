@@ -1,5 +1,5 @@
 {
- "proximo": 61,
+ "proximo": 73,
  "dias": {
   "2026-12-10": [
    {
@@ -1223,6 +1223,250 @@
       "link": "https://s.shopee.com.br/9pgcAD8ByR",
       "n": 60,
       "curto": "Espelho Quadrado LED"
+     }
+    ]
+   }
+  ],
+  "2026-12-15": [
+   {
+    "hora": 9,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "58201064566",
+      "nome": "Arranhador Adesivo Premium Gatos Carpete Protetor Sofá Cama Box Móveis Alta Aderência Envio Imediato",
+      "preco": 15.5,
+      "preco_antigo": 50.0,
+      "desconto": 69,
+      "nota": 4.8,
+      "vendas": 107,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh24b6nyul1j01",
+      "nicho": "pet",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "arranhador-adesivo-premium-gatos-carpete-protetor-sofa-cama-box-moveis-58201064566",
+      "link": "https://s.shopee.com.br/W8ye31jkc",
+      "n": 61,
+      "curto": "Arranhador Adesivo para Gatos"
+     }
+    ]
+   },
+   {
+    "hora": 12,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "58217738240",
+      "nome": "Kit 2pcs Blusa Halter Frente Única Suplex Academia",
+      "preco": 39.99,
+      "preco_antigo": 99.97,
+      "desconto": 60,
+      "nota": 4.7,
+      "vendas": 1044,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-msq0xeftibk736",
+      "nicho": "esporte",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "kit-2pcs-blusa-halter-frente-unica-suplex-academia-58217738240",
+      "link": "https://s.shopee.com.br/9pgcMdVBfA",
+      "n": 62,
+      "curto": "Blusa Halter Frente Única"
+     },
+     {
+      "id": "58268104351",
+      "nome": "KIT 3pcs Blusa Feminina Top Halter Costas Nua Suplex Tecido Duplo Academia",
+      "preco": 22.99,
+      "preco_antigo": 62.14,
+      "desconto": 63,
+      "nota": 4.8,
+      "vendas": 971,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-msyivyr7d9fo2c",
+      "nicho": "esporte",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "kit-3pcs-blusa-feminina-top-halter-costas-nua-suplex-tecido-duplo-acad-58268104351",
+      "link": "https://s.shopee.com.br/8AYONZkkAZ",
+      "n": 63,
+      "curto": "Top Halter Costas Nua"
+     },
+     {
+      "id": "22994681220",
+      "nome": "Kit 4 o 1 Cropped Femenino Com Bojo, Argolha Blusinha Caimento Perfeito, Elegante  Confortavel",
+      "preco": 19.98,
+      "preco_antigo": 39.96,
+      "desconto": 50,
+      "nota": 4.9,
+      "vendas": 144,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-ms8kt1xwivif5c",
+      "nicho": "esporte",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "kit-4-o-1-cropped-femenino-com-bojo-argolha-blusinha-caimento-perfeito-22994681220",
+      "link": "https://s.shopee.com.br/6VQBn1xhpw",
+      "n": 64,
+      "curto": "Cropped Feminino com Bojo"
+     },
+     {
+      "id": "58265732157",
+      "nome": "Blusa Feminina Cropped Top Halter Frente Única Costas Nua Suplex",
+      "preco": 22.99,
+      "preco_antigo": 40.33,
+      "desconto": 43,
+      "nota": 4.8,
+      "vendas": 2576,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mrklwegrgq9x5d",
+      "nicho": "esporte",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "blusa-feminina-cropped-top-halter-frente-unica-costas-nua-suplex-58265732157",
+      "link": "https://s.shopee.com.br/3LT8cgtvqE",
+      "n": 65,
+      "curto": "Cropped Halter Frente Única"
+     }
+    ],
+    "nicho": "esporte"
+   },
+   {
+    "hora": 15,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "22497296469",
+      "nome": "Protetor Solar 60g Facial Clareador FPS 90 - Anasol",
+      "preco": 49.77,
+      "preco_antigo": 113.11,
+      "desconto": 56,
+      "nota": 4.9,
+      "vendas": 271,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbn2-lqkgovck9k68e8",
+      "nicho": "beleza",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "protetor-solar-60g-facial-clareador-fps-90-anasol-22497296469",
+      "link": "https://s.shopee.com.br/3B9jBTLJIK",
+      "n": 66,
+      "curto": "Protetor Solar Facial Clareador"
+     }
+    ]
+   },
+   {
+    "hora": 18,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "58258835617",
+      "nome": "Caixa Amplificada Cm-400-l 400w Rms Preta Mondial Bivolt Preto",
+      "preco": 359.9,
+      "preco_antigo": 799.78,
+      "desconto": 55,
+      "nota": 4.9,
+      "vendas": 298,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zue-mn1uupr41mgy83",
+      "nicho": "presentes",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "caixa-amplificada-cm-400-l-400w-rms-preta-mondial-bivolt-preto-58258835617",
+      "link": "https://s.shopee.com.br/5fr2NpVkXk",
+      "n": 67,
+      "curto": "Caixa Amplificada Preta"
+     }
+    ]
+   },
+   {
+    "hora": 20,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "57318363626",
+      "nome": "Kit 5 Casinhas Vila de Natal em MDF Cru | Enfeite Decoração Natalina | Casinha Natal MDF para Pintar e Decorar",
+      "preco": 25.0,
+      "preco_antigo": 50.0,
+      "desconto": 50,
+      "nota": 4.8,
+      "vendas": 1349,
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820l8-mti1liga1jpde9",
+      "nicho": "natal",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "kit-5-casinhas-vila-de-natal-em-mdf-cru-enfeite-decoracao-natalina-cas-57318363626",
+      "link": "https://s.shopee.com.br/4Vf1RI3M3V",
+      "n": 68,
+      "curto": "Casinhas Natalinas MDF"
+     },
+     {
+      "id": "50869781188",
+      "nome": "Papai Noel Escalador na Escada 90cm Grande Decoração de Natal Enfeite Pendente Porta Janela Varanda",
+      "preco": 49.94,
+      "preco_antigo": 99.88,
+      "desconto": 50,
+      "nota": 4.8,
+      "vendas": 553,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-munjns5kni8045",
+      "nicho": "natal",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "papai-noel-escalador-na-escada-90cm-grande-decoracao-de-natal-enfeite-50869781188",
+      "link": "https://s.shopee.com.br/8KrmN92yw0",
+      "n": 69,
+      "curto": "Papai Noel Escalador"
+     },
+     {
+      "id": "43983526897",
+      "nome": "Guirlanda de Natal MDF 25cm Placa Enfeite de Porta Decoração Natalina Presépio Papai Noel Sagrada Família",
+      "preco": 19.9,
+      "preco_antigo": 37.55,
+      "desconto": 47,
+      "nota": 4.9,
+      "vendas": 1117,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mru609t8rvgn79",
+      "nicho": "natal",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "guirlanda-de-natal-mdf-25cm-placa-enfeite-de-porta-decoracao-natalina-43983526897",
+      "link": "https://s.shopee.com.br/2qWsEddTj1",
+      "n": 70,
+      "curto": "Guirlanda de Natal MDF"
+     },
+     {
+      "id": "20399893362",
+      "nome": "Árvore De Natal 1,20 metros Decorada 100 Enfeites Pisca Pisca Completa 120 galhos kit tradicional",
+      "preco": 40.31,
+      "preco_antigo": 69.5,
+      "desconto": 42,
+      "nota": 4.8,
+      "vendas": 852,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mutx51yg2m0wcf",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "arvore-de-natal-1-20-metros-decorada-100-enfeites-pisca-pisca-completa-20399893362",
+      "link": "https://s.shopee.com.br/9fNDKblcGy",
+      "n": 71,
+      "curto": "Árvore de Natal Decorada"
+     }
+    ],
+    "nicho": "natal"
+   },
+   {
+    "hora": 22,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "22697063003",
+      "nome": "1/2/3 Unidades Luminárias Solares Impermeáveis Prova De Chuva 100 Led Sensor Courtyard Light Promoção",
+      "preco": 14.35,
+      "preco_antigo": 39.86,
+      "desconto": 64,
+      "nota": 4.8,
+      "vendas": 4386,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ab-mvo62enquarrf9",
+      "nicho": "casa",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "1-2-3-unidades-luminarias-solares-impermeaveis-prova-de-chuva-100-led-22697063003",
+      "link": "https://s.shopee.com.br/7fc7mBKpjA",
+      "n": 72,
+      "curto": "Luminária Solar Impermeável"
      }
     ]
    }
