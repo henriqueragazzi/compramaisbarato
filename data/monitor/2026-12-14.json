@@ -1,0 +1,282 @@
+[
+ {
+  "nicho": "casa",
+  "pergunta": "Qual o melhor escorredor de louça?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Como fazer o gato parar de arranhar o sofá?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Qual a melhor fonte de água para gato?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Como tirar pelo de cachorro do sofá e da roupa?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Comedouro lento funciona para cachorro que come rápido?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Melhor caixa de areia para gato que não espalha areia",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Peitoral ou coleira: qual o melhor para passear com cachorro?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Brinquedos para cachorro ficar sozinho em casa",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Tapete higiênico lavável vale a pena?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Melhor escova para cachorro que solta muito pelo",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Cama para gato ou cachorro: qual comprar?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Coleira com GPS para cachorro funciona?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Presente para quem tem pet",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Qual o melhor arranhador para gato?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Fonte de água para gato vale a pena?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Comedouro lento para cachorro: qual comprar?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Qual a melhor caixa de areia para gato?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Peitoral para cachorro bom e barato",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Brinquedo interativo para cachorro: qual comprar?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Escova tira pelo de pet: qual a melhor?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Brinquedo para gato bom e barato",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Comedouro automático para gato e cachorro vale a pena?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Qual a melhor areia sanitária para gato?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Roupa para cachorro de frio boa e barata",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Qual o melhor shampoo para cachorro?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Casinha para gato: qual comprar?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Escada para cachorro subir na cama ou sofá",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "pet",
+  "pergunta": "Bolsa de transporte para pet: qual a melhor?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "carro",
+  "pergunta": "Qual o melhor suporte de celular para carro que não cai?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "carro",
+  "pergunta": "Melhor aspirador automotivo portátil",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "carro",
+  "pergunta": "Carregador veicular turbo: qual comprar?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "carro",
+  "pergunta": "Compressor de ar portátil para pneu vale a pena?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "carro",
+  "pergunta": "Como instalar câmera de ré barata?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "carro",
+  "pergunta": "Organizador de porta-malas: qual o melhor?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "carro",
+  "pergunta": "Lâmpada LED para farol: qual a melhor?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "carro",
+  "pergunta": "Kit de limpeza automotiva para lavar o carro em casa",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "carro",
+  "pergunta": "Melhor suporte de celular para moto",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "carro",
+  "pergunta": "Central multimídia com CarPlay barata vale a pena?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "carro",
+  "pergunta": "Capa de banco de carro: qual comprar?",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ },
+ {
+  "nicho": "carro",
+  "pergunta": "Presente para quem gosta de carro",
+  "chatgpt": {
+   "erro": "404 Client Error: Not Found for url: https://api.openai.com/v1/responses"
+  }
+ }
+]
