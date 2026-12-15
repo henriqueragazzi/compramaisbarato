@@ -1,5 +1,5 @@
 {
- "proximo": 73,
+ "proximo": 85,
  "dias": {
   "2026-12-10": [
    {
@@ -1467,6 +1467,250 @@
       "link": "https://s.shopee.com.br/7fc7mBKpjA",
       "n": 72,
       "curto": "Luminária Solar Impermeável"
+     }
+    ]
+   }
+  ],
+  "2026-12-16": [
+   {
+    "hora": 9,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "23798527612",
+      "nome": "Cuia 350ML Inox Com Tampa Ovo Personalizado Time Nome Tampa De Vedação",
+      "preco": 32.88,
+      "preco_antigo": null,
+      "desconto": 0,
+      "nota": 4.9,
+      "vendas": 158,
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lm-mr5zb6m1xy4l11",
+      "nicho": "presentes",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "21-cuia-350ml-inox-com-tampa-ovo-personalizado-time-nome-tampa-de-veda-23798527612",
+      "link": "https://s.shopee.com.br/5AunyFVueR",
+      "n": 73,
+      "curto": "Cuia Inox com Tampa"
+     }
+    ]
+   },
+   {
+    "hora": 12,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "56764065234",
+      "nome": "Comedouro Duplo Elevado Alto Ajustável Regulável pra Cachorro P, M, G e Mini Gatos/Filhotes",
+      "preco": 20.99,
+      "preco_antigo": 69.97,
+      "desconto": 70,
+      "nota": 4.9,
+      "vendas": 259,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mqp4aqoipjb51b",
+      "nicho": "pet",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "comedouro-duplo-elevado-alto-ajustavel-regulavel-pra-cachorro-p-m-g-e-56764065234",
+      "link": "https://s.shopee.com.br/2qWtBs3HoZ",
+      "n": 74,
+      "curto": "Comedouro Duplo Elevado"
+     },
+     {
+      "id": "22198156794",
+      "nome": "Rampinha Escadinha Escada Para Pet Cachorro Gato Animais De Estimação Ração Golden Brinquedo Pet - GF Moveis",
+      "preco": 78.0,
+      "preco_antigo": 150.0,
+      "desconto": 48,
+      "nota": 4.7,
+      "vendas": 199,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-msj9a5sle4nb7e",
+      "nicho": "pet",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "rampinha-escadinha-escada-para-pet-cachorro-gato-animais-de-estimacao-22198156794",
+      "link": "https://s.shopee.com.br/5fr5avLZVo",
+      "n": 75,
+      "curto": "Rampinha Escadinha Pet"
+     },
+     {
+      "id": "23498810233",
+      "nome": "Kit Jornal Pet Higiênico 50/100/150/200 Folhas Biodegradável Atóxico Não Mancha",
+      "preco": 17.8,
+      "preco_antigo": 49.44,
+      "desconto": 64,
+      "nota": 4.8,
+      "vendas": 4067,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mddbabnmy2peb8",
+      "nicho": "pet",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "kit-jornal-pet-higienico-50-100-150-200-folhas-biodegradavel-atoxico-n-23498810233",
+      "link": "https://s.shopee.com.br/1gKudBtaI8",
+      "n": 76,
+      "curto": "Jornal Higiênico Pet"
+     },
+     {
+      "id": "23998628177",
+      "nome": "Ração Quatree Life Gatos Filhotes, Adultos e Castrados 3kg e 10,1kg - Frango / Salmão",
+      "preco": 71.97,
+      "preco_antigo": 99.96,
+      "desconto": 28,
+      "nota": 4.9,
+      "vendas": 106,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-ms1at2x4p9fp97",
+      "nicho": "pet",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "racao-quatree-life-gatos-filhotes-adultos-e-castrados-3kg-e-10-1kg-fra-23998628177",
+      "link": "https://s.shopee.com.br/5LEFDR3IPw",
+      "n": 77,
+      "curto": "Ração Quatree Gatos"
+     }
+    ],
+    "nicho": "pet"
+   },
+   {
+    "hora": 15,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "58263538030",
+      "nome": "Mesa Mutiuso Mesinha Notebook Com Altura Regulavel e Rodinhas Tablet Cama Sofá Ajustavel",
+      "preco": 94.0,
+      "preco_antigo": 303.23,
+      "desconto": 69,
+      "nota": 4.8,
+      "vendas": 1074,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mqq1kfokpgjk4d",
+      "nicho": "tecnologia",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "mesa-mutiuso-mesinha-notebook-com-altura-regulavel-e-rodinhas-tablet-c-58263538030",
+      "link": "https://s.shopee.com.br/2Vu3pld41n",
+      "n": 78,
+      "curto": "Mesa Mutiuso Notebook"
+     }
+    ]
+   },
+   {
+    "hora": 18,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "46719043416",
+      "nome": "Kit Hama Beads 2,6mm Pixel Art 24 a 192 Cores com Acessórios DIY",
+      "preco": 67.99,
+      "preco_antigo": 161.88,
+      "desconto": 58,
+      "nota": 4.8,
+      "vendas": 703,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258j-mu51z5gu5ero05",
+      "nicho": "bebe",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "kit-hama-beads-2-6mm-pixel-art-24-a-192-cores-com-acessorios-diy-46719043416",
+      "link": "https://s.shopee.com.br/8VBGc0np1F",
+      "n": 79,
+      "curto": "Hama Beads Pixel Art"
+     }
+    ]
+   },
+   {
+    "hora": 20,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "58261592902",
+      "nome": "Sérum GHK-Cu Copper Peptide + Exossomos Bioestimulação Facial Dermocosmético Anvisa",
+      "preco": 137.9,
+      "preco_antigo": 299.78,
+      "desconto": 54,
+      "nota": 4.9,
+      "vendas": 520,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mosqg5nsveo590",
+      "nicho": "beleza",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "serum-ghk-cu-copper-peptide-exossomos-bioestimulacao-facial-dermocosme-58261592902",
+      "link": "https://s.shopee.com.br/6fjbLtqWZy",
+      "n": 80,
+      "curto": "Sérum GHK-Cu Peptídeo"
+     },
+     {
+      "id": "58211598574",
+      "nome": "Sérum Facial Anti-Idade GHK-Cu Peptídeo de Cobre + Exossomos Firmeza Regeneração Zencial 30ml",
+      "preco": 137.9,
+      "preco_antigo": 299.78,
+      "desconto": 54,
+      "nota": 4.9,
+      "vendas": 328,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mosqg5nocgsm8b",
+      "nicho": "beleza",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "serum-facial-anti-idade-ghk-cu-peptideo-de-cobre-exossomos-firmeza-reg-58211598574",
+      "link": "https://s.shopee.com.br/9AQwKUh0Vl",
+      "n": 81,
+      "curto": "Sérum Facial Anti-Idade"
+     },
+     {
+      "id": "58269945898",
+      "nome": "Celimax Retinal Shot Tightening Booster Original Coreano 15ml - Sérum Retinol Anti-idade Importado",
+      "preco": 75.0,
+      "preco_antigo": 150.0,
+      "desconto": 50,
+      "nota": 4.9,
+      "vendas": 2120,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mv1tacykk8hvc0",
+      "nicho": "beleza",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "celimax-retinal-shot-tightening-booster-original-coreano-15ml-serum-re-58269945898",
+      "link": "https://s.shopee.com.br/6VQ9NATA7L",
+      "n": 82,
+      "curto": "Sérum Retinal Celimax"
+     },
+     {
+      "id": "41528852004",
+      "nome": "[OFFICIAL] SKIN1004 Centella Teca Ampoule 30ml / 50ml",
+      "preco": 44.55,
+      "preco_antigo": null,
+      "desconto": 0,
+      "nota": 5.0,
+      "vendas": 211,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134207-825aq-msz6gebkvnd31d",
+      "nicho": "beleza",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "official-skin1004-centella-teca-ampoule-30ml-50ml-41528852004",
+      "link": "https://s.shopee.com.br/5AulmiKYft",
+      "n": 83,
+      "curto": "Ampola Centella Skin1004"
+     }
+    ],
+    "nicho": "beleza"
+   },
+   {
+    "hora": 22,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "22194260861",
+      "nome": "Cortina Blackout Persiana para portas e janelas de quarto, sala, cozinha escritório varanda",
+      "preco": 106.9,
+      "preco_antigo": 201.7,
+      "desconto": 47,
+      "nota": 4.8,
+      "vendas": 1184,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-malaikstflanb1",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "cortina-blackout-persiana-para-portas-e-janelas-de-quarto-sala-cozinha-22194260861",
+      "link": "https://s.shopee.com.br/5VXdy0jxwW",
+      "n": 84,
+      "curto": "Cortina Blackout"
      }
     ]
    }
