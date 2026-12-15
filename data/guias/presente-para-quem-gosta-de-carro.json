@@ -1,68 +1,63 @@
 {
- "titulo": "Presente para quem gosta de carro até R$ 150",
- "resposta_curta": "Para quem gosta de carro, um mini compressor de ar sem fio é um presente útil e bem avaliado: o Mini Compressor de Ar Sem Fio 4000mAh sai por R$ 79,98 e tem nota 4.9. Se quiser gastar menos, há suportes de celular e kits de limpeza entre R$ 12,49 e R$ 26,90, todos com nota acima de 4.8. Assim dá para escolher entre um presente de maior valor ou várias opções de baixo custo.",
- "intro": "Quem gosta de carro costuma valorizar acessórios práticos para o dia a dia, como algo para calibrar pneus, manter o celular firme no painel ou deixar o carro limpo. Abaixo estão cinco opções dentro de R$ 150, escolhidas por faixa de preço e perfil de uso, com base na nota dos vendedores, no número de vendas e no que cada nome descreve.",
+ "titulo": "Presentes para quem gosta de carro até R$ 150 em 2026",
+ "resposta_curta": "Para quem gosta de carro e tem até R$ 150, a Bomba de Ar Calibrador Digital Portátil com powerbank, por R$ 59,76, é o presente mais útil no dia a dia. Se quiser gastar menos, a Caneta Paint para retoques custa R$ 18,72. As opções da lista vão de R$ 18,72 a R$ 109,99.",
+ "intro": "Acessórios automotivos costumam agradar quem cuida do carro e gosta de detalhes. Reunimos opções em faixas de preço diferentes, todas dentro do orçamento. Antes de comprar peças específicas, vale confirmar o modelo do carro de quem vai receber.",
  "escolhas": [
   {
-   "id": "23297742238",
-   "rotulo": "Melhor presente de uso prático",
-   "porque": "Mini compressor sem fio de 4000mAh, com indicação de inflador digital LED automático. Tem nota 4.9 e 1693 vendidos, e R$ 79,98 cabe no orçamento.",
-   "ideal_para": "Quem quer um presente útil para calibrar pneus de carro, moto ou bike sem depender de tomada."
+   "id": "58200560185",
+   "rotulo": "Melhor presente útil",
+   "porque": "Calibra pneus de carro, moto e bicicleta e traz função powerbank, conforme o nome do produto. Tem nota 4,9 e mais de 2.200 vendas por R$ 59,76.",
+   "ideal_para": "Quem roda com frequência ou pedala e gosta de manter tudo em ordem."
   },
   {
-   "id": "19499545730",
-   "rotulo": "Alternativa recarregável por USB",
-   "porque": "Mini compressor portátil recarregável por USB, com calibragem digital e modo automático. Tem nota 4.9 e custa R$ 65,99.",
-   "ideal_para": "Quem quer um compressor mais barato que o sem fio de 4000mAh, mantendo o uso prático."
-  },
-  {
-   "id": "22993693932",
+   "id": "19698331679",
    "rotulo": "Mais vendido",
-   "porque": "Suporte de celular universal com trava automática e rotação de 360°. É o item com mais vendas da lista (4083 unidades), tem nota 4.8 e custa R$ 21,99.",
-   "ideal_para": "Quem usa GPS ou celular no carro e quer um presente barato e bem vendido."
+   "porque": "Suporte de celular com ventosa, trava anti queda e rotação de 360º para o painel. Tem nota 4,9 e mais de 4.200 vendas por R$ 28,49.",
+   "ideal_para": "Quem usa o celular como GPS nas viagens."
   },
   {
-   "id": "19797416287",
+   "id": "21399069053",
    "rotulo": "Mais barato",
-   "porque": "Suporte de celular e GPS com fixação na saída do ar-condicionado e grampo ajustável de 360°. Tem nota 4.9 e custa R$ 12,49.",
-   "ideal_para": "Quem quer um mimo de baixo custo para completar o presente."
+   "porque": "Caneta reparadora de pintura automotiva para riscos e retoques, com várias cores listadas. Tem nota 4,7 e mais de 6.200 vendas por R$ 18,72.",
+   "ideal_para": "Quem quer um presente simples e prático para cuidar da lataria."
   },
   {
-   "id": "22793412477",
-   "rotulo": "Kit de limpeza automotiva",
-   "porque": "Kit com flanela de microfibra 30x40cm, luva e 5 pincéis para detalhamento. Tem nota 4.9 e custa R$ 26,90.",
-   "ideal_para": "Quem gosta de lavar e cuidar da aparência do carro."
+   "id": "23394420107",
+   "rotulo": "Toque de capricho",
+   "porque": "Aromatizante automotivo de luxo com alta fixação, nota 4,8 e mais de 2.100 vendas por R$ 19,99.",
+   "ideal_para": "Quem gosta de deixar o carro com aroma agradável."
+  },
+  {
+   "id": "55809370555",
+   "rotulo": "Upgrade de iluminação",
+   "porque": "Par de lâmpadas LED para farol, 6500K e 22000LM, com bases como H1, H4, H7 e 9005. Tem nota 4,9 e mais de 500 vendas por R$ 109,99.",
+   "ideal_para": "Quem já sabe qual base de lâmpada o carro usa, para não errar a compra."
   }
  ],
  "como_escolher": [
-  "Antes de comprar, veja se a pessoa já tem o acessório. Um suporte de celular, por exemplo, pode ser repetido à toa se ela já usa um modelo que gosta.",
-  "Para compressores, confira a voltagem e a forma de carregamento (bateria recarregável por USB ou ligação no acendedor de cigarro). Isso evita surpresas na hora de usar.",
-  "Suportes de celular de ventosa funcionam melhor em superfícies lisas e limpas. Já os de grampo na saída do ar-condicionado dependem do formato da grade de ventilação do carro.",
-  "Em kits de limpeza, a microfibra de maior gramatura costuma absorver mais água e deixar menos marcas. Vale verificar as medidas e o que vem no kit antes de comprar.",
-  "Se o presente for para alguém que nunca comprou acessórios de carro, um kit de limpeza ou um compressor costuma ser mais útil do que um item de decoração."
+  "Confirme o modelo e o ano do carro antes de comprar peças específicas, como capas de banco e lâmpadas.",
+  "Nas lâmpadas de farol, verifique a base (H1, H4, H7, 9005 etc.), porque cada uma encaixa em um tipo de farol.",
+  "Para presentes gerais, acessórios de uso diário, como calibrador e suporte de celular, agradam mais gente.",
+  "Veja se a cor ou o aroma combina com o gosto de quem vai receber."
  ],
  "faq": [
   {
-   "q": "Qual é o presente mais útil para quem gosta de carro até R$ 150?",
-   "a": "Depende do uso. Um mini compressor de ar é prático para calibrar pneus, e um kit de limpeza serve para quem gosta de cuidar do carro. Os dois ficam dentro do orçamento."
+   "q": "Qual presente é mais seguro se não sei o modelo do carro?",
+   "a": "Acessórios universais, como bomba de ar, suporte de celular ou caneta de retoque, costumam servir em quase qualquer veículo. Capas de banco e lâmpadas exigem compatibilidade com o carro."
   },
   {
-   "q": "Vale mais a pena comprar um compressor com bateria ou um ligado no carro?",
-   "a": "O recarregável por USB ou com bateria é mais flexível, porque funciona sem estar ligado ao carro. O ligado no acendedor depende do veículo ter essa tomada e de o motor estar em funcionamento."
+   "q": "Como saber qual lâmpada de farol comprar?",
+   "a": "Consulte o manual do carro ou a lâmpada atual para ver a base, como H4 ou H7. Os anúncios costumam listar as bases compatíveis, e vale conferir antes de pagar."
   },
   {
-   "q": "Posso dar um suporte de celular como presente?",
-   "a": "Sim, mas confirme antes qual tipo de suporte a pessoa prefere. Há modelos de ventosa, de grampo no ar-condicionado e magnéticos, e cada um se adapta a um tipo de painel."
-  },
-  {
-   "q": "Como saber se o presente foi bem avaliado?",
-   "a": "Verifique a nota e o número de vendas na página do produto. As opções desta lista têm nota entre 4.7 e 4.9, o que indica boa aceitação, mas vale ler os comentários recentes."
+   "q": "Aromatizante é um bom presente?",
+   "a": "Sim, é um presente de baixo custo e fácil de acertar. Só evite se a pessoa tiver sensibilidade a perfumes fortes, e um kit com aromas variados dá mais opções de escolha."
   }
  ],
- "descricao_meta": "Presentes para quem gosta de carro até R$ 150: compressor de ar, suportes de celular e kits de limpeza automotiva, com nota e preço.",
+ "descricao_meta": "Presentes para quem gosta de carro até R$ 150: bomba de ar, suporte de celular, caneta de retoque, aromatizante e lâmpadas LED. Veja opções e preços.",
  "slug": "presente-para-quem-gosta-de-carro",
  "pergunta": "Presente para quem gosta de carro",
  "nicho": "carro",
- "escrito_em": 1795546664,
+ "escrito_em": 1797364714,
  "criado_em": 1795546664
 }
