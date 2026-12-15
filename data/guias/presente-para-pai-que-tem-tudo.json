@@ -1,57 +1,63 @@
 {
- "titulo": "Presente para pai que tem tudo: 4 ideias úteis de R$ 11,96 a R$ 43,99",
- "resposta_curta": "Para o pai que tem tudo, o melhor caminho é dar algo que ele use no dia a dia ou ligado a um hábito dele. Uma opção sólida é o copo térmico Romantic Crown de 1200ml com tampa e canudo, por R$ 34,98, com nota 5.0 e mais de 6 mil vendas. Se preferir algo mais simples, há opções entre R$ 11,96 e R$ 43,99.",
- "intro": "Quem já tem de tudo costuma valorizar presentes práticos, que entram na rotina, ou que combinam com um hobby. Abaixo estão quatro ideias de perfis diferentes, com preço, nota e número de vendas da lista disponível. Vale comparar com o que ele realmente usa.",
+ "titulo": "Presente para pai que tem tudo: 5 garrafas térmicas úteis (2026)",
+ "resposta_curta": "Para um pai que já tem de tudo, uma garrafa térmica é um presente prático, que ele usa todo dia. A opção com mais vendas é o Copo Térmico ROMANTIC CROWN 1200ml/600ml, com tampa e canudo, por R$ 34,99. As opções da lista vão de R$ 28,99 a R$ 79,99.",
+ "intro": "Quem já tem tudo costuma ganhar presentes que ficam na gaveta. Uma garrafa térmica tem uso diário, no trabalho, na academia ou no carro. Abaixo estão cinco opções em faixas de preço diferentes.",
  "escolhas": [
   {
    "id": "45963749827",
-   "rotulo": "Melhor opção geral",
-   "porque": "Copo térmico de inox de 1200ml, portátil, com tampa e canudo. Tem nota 5.0 e 6.464 vendidos, por R$ 34,98.",
-   "ideal_para": "Pai que anda sempre com garrafa na mão ou que toma muita água ao longo do dia."
+   "rotulo": "Melhor geral (mais vendido)",
+   "porque": "Copo térmico de inox com capacidades de 1200ml e 600ml, tampa e canudo, com nota 5.0 e 8.945 vendidos. Por R$ 34,99, é uma escolha segura para o dia a dia.",
+   "ideal_para": "Pai que bebe muita água e quer uma opção prática para casa e trabalho."
   },
   {
-   "id": "52858085838",
-   "rotulo": "Para quem gosta de café",
-   "porque": "Garrafa térmica de 1 litro com cabo de madeira, por R$ 43,99. Tem nota 4.8 e 6.292 vendidos.",
-   "ideal_para": "Pai que toma café em casa ou leva café para o trabalho."
+   "id": "58254276264",
+   "rotulo": "Mais barato",
+   "porque": "Garrafa térmica de 532ml sem BPA, com alça portátil, nota 5.0 e 3.465 vendidos. Sai por R$ 28,99, o menor preço da lista.",
+   "ideal_para": "Quem quer um presente simples e de baixo custo."
   },
   {
-   "id": "58263587985",
-   "rotulo": "Para quem cuida do churrasco",
-   "porque": "Kit com 4 acendedores elétricos USB recarregáveis, com haste flexível de 360°, por R$ 39,88. Tem nota 4.9 e 692 vendidos.",
-   "ideal_para": "Pai que acende o carvão, o fogão ou as velas e quer algo prático para ter sempre à mão."
+   "id": "23998897441",
+   "rotulo": "Personalizada com nome",
+   "porque": "Garrafa de inox disponível em 420ml, 750ml e 1050ml, com opção de personalização com nome e alça. Por R$ 59,90, o nome dá um toque pessoal ao presente.",
+   "ideal_para": "Pai que já tem tudo e vai gostar de algo com a sua marca pessoal."
   },
   {
-   "id": "23399440017",
-   "rotulo": "Mais vendido e mais barato da seleção",
-   "porque": "Kit com 2 facas de cozinha e churrasco, com bainha, por R$ 11,96. Tem nota 4.8 e é o item com mais vendas desta lista, com 11.710 unidades.",
-   "ideal_para": "Pai que gosta de churrasco e quer um presente simples, de baixo custo, para usar na cozinha."
+   "id": "22894286824",
+   "rotulo": "Mais completa (inox com cerâmica)",
+   "porque": "Copo de 770ml em aço inox com revestimento interno cerâmico, antivazamento e anti-poeira, nota 5.0. Custa R$ 79,99 e tem 1.129 vendidos.",
+   "ideal_para": "Pai que quer um modelo de linha mais caprichada para usar no carro ou no escritório."
+  },
+  {
+   "id": "55666184367",
+   "rotulo": "Para viagem e esporte",
+   "porque": "Garrafa de inox 304 de 800ml, com duas formas de beber, nota 5.0 e 5.692 vendidos. Sai por R$ 44,99.",
+   "ideal_para": "Pai que pratica esportes ou viaja com frequência."
   }
  ],
  "como_escolher": [
-  "Pense no hábito dele: café, churrasco, água, viagens ou trabalho. Presentes ligados ao que ele já faz tendem a ser mais úteis do que objetos que ele nunca usaria.",
-  "Confira o tamanho antes de comprar garrafas e copos térmicos. Opções de 350ml servem para bolsa e academia, enquanto as de 1 litro ou mais atendem melhor quem bebe muito durante o dia.",
-  "Para facas, verifique se o kit inclui bainha, o que ajuda a guardar e transportar com segurança.",
-  "Use a nota e o número de vendas como referência, mas leia a descrição completa do produto para confirmar o que está incluído."
+  "Pense na rotina: casa, trabalho, academia ou viagem. Isso define se vale mais uma garrafa grande, com canudo, ou uma menor e leve.",
+  "Confira a capacidade em mililitros (ml). Modelos de 500 a 600ml cabem na bolsa, e os de 1 litro ou mais são melhores para ficar o dia todo na mesa.",
+  "Prefira aço inox e tampa com vedação antivazamento, para não estragar a mochila ou o carro.",
+  "Personalizar com o nome é um bom toque, mas confirme antes da compra se o serviço está disponível no produto escolhido."
  ],
  "faq": [
   {
-   "q": "Vale a pena dar um presente simples para um pai que tem tudo?",
-   "a": "Sim. Um presente de baixo custo, mas útil e bem escolhido, costuma ser bem recebido. O detalhe de pensar no que ele usa faz mais diferença do que o preço."
+   "q": "Garrafa térmica é um bom presente para pai que já tem tudo?",
+   "a": "Sim, desde que seja um item de uso diário. Garrafa térmica tem utilidade real e ele vai usar com frequência, sem ocupar espaço."
   },
   {
-   "q": "Como escolher entre garrafa térmica e copo térmico?",
-   "a": "A garrafa de 1 litro costuma servir para quem fica muito tempo fora de casa ou bebe muito. O copo portátil com tampa e canudo é mais prático para carregar no dia a dia."
+   "q": "Como cuidar de uma garrafa térmica de inox?",
+   "a": "Lave com água morna e detergente neutro, e evite esponjas abrasivas, que podem riscar o revestimento. Deixe secar de boca para baixo para não acumular odor."
   },
   {
-   "q": "Como fazer o presente ficar mais pessoal?",
-   "a": "Escolha um item ligado a um hobby dele, como churrasco ou café, e acrescente um bilhete. Alguns produtos da lista, como a garrafa WATERSY de 350ml, mencionam tampa personalizada no nome, o que pode ser um detalhe a mais."
+   "q": "Qual o erro mais comum ao comprar garrafa térmica?",
+   "a": "Escolher só pelo preço ou pela estética, sem checar a capacidade e o tipo de tampa. Antes de comprar, confirme se o tamanho combina com o uso e se a tampa é antivazamento."
   }
  ],
- "descricao_meta": "Presente para pai que tem tudo: ideias úteis de R$ 11,96 a R$ 43,99, com garrafa térmica, copo térmico, acendedores e facas para churrasco.",
+ "descricao_meta": "Presente para pai que tem tudo: 5 garrafas térmicas úteis, de R$ 28,99 a R$ 79,99, com opções para casa, trabalho, viagem e personalização.",
  "slug": "presente-para-pai-que-tem-tudo",
  "pergunta": "Presente para pai que tem tudo",
  "nicho": "presentes",
- "escrito_em": 1795559951,
+ "escrito_em": 1797374852,
  "criado_em": 1795559951
 }

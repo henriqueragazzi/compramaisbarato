@@ -15,6 +15,10 @@
   "para": "/n/presentes/",
   "motivo": "menos de 3 escolhas são o produto pedido"
  },
+ "mop-giratorio-bom-e-barato": {
+  "para": "/guia/qual-o-melhor-mop-giratorio-para-comprar/",
+  "motivo": "duplicado de qual-o-melhor-mop-giratorio-para-comprar"
+ },
  "capa-de-banco-de-carro-qual-comprar": {
   "para": "/guia/capa-de-banco-de-carro-boa-e-barata/",
   "motivo": "duplicado de capa-de-banco-de-carro-boa-e-barata"
@@ -58,10 +62,6 @@
  "qual-o-melhor-jogo-de-lencol-casal-custo-beneficio": {
   "para": "/guia/qual-o-melhor-jogo-de-lencol-casal/",
   "motivo": "duplicado de qual-o-melhor-jogo-de-lencol-casal"
- },
- "mop-giratorio-bom-e-barato": {
-  "para": "/guia/qual-o-melhor-mop-giratorio-para-comprar/",
-  "motivo": "duplicado de qual-o-melhor-mop-giratorio-para-comprar"
  },
  "qual-a-melhor-air-fryer-custo-beneficio": {
   "para": "/guia/air-fryer-boa-e-barata-qual-comprar/",
