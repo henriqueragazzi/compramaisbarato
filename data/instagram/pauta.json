@@ -1,5 +1,5 @@
 {
- "proximo": 85,
+ "proximo": 97,
  "dias": {
   "2026-12-10": [
    {
@@ -1711,6 +1711,250 @@
       "link": "https://s.shopee.com.br/5VXdy0jxwW",
       "n": 84,
       "curto": "Cortina Blackout"
+     }
+    ]
+   }
+  ],
+  "2026-12-17": [
+   {
+    "hora": 9,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "22211785091",
+      "nome": "Painel Tecido Sublimado Natal 3x2",
+      "preco": 47.97,
+      "preco_antigo": 159.9,
+      "desconto": 70,
+      "nota": 4.8,
+      "vendas": 564,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mua3a479xuyrc9",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "painel-tecido-sublimado-natal-3x2-22211785091",
+      "link": "https://s.shopee.com.br/1qeNb779Zi",
+      "n": 85,
+      "curto": "Painel Natal Sublimado"
+     }
+    ]
+   },
+   {
+    "hora": 12,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "23094846011",
+      "nome": "JOGO DE LENÇOL 2 E 3 PEÇAS 180 FIOS 100% ALGODÃO SOLTEIRO CASAL QUEEN KING TOQUE MACIO",
+      "preco": 52.43,
+      "preco_antigo": 149.8,
+      "desconto": 65,
+      "nota": 4.8,
+      "vendas": 244,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mveoypzbj4e8e8",
+      "nicho": "casa",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "jogo-de-lencol-2-e-3-pecas-180-fios-100-algodao-solteiro-casal-queen-k-23094846011",
+      "link": "https://s.shopee.com.br/8KrqovYduX",
+      "n": 86,
+      "curto": "Jogo de Lençol Algodão"
+     },
+     {
+      "id": "43466532593",
+      "nome": "Espelho LED Quadrado 50x50 cm Jateado com Botão Touch e 3 Tons de Luz",
+      "preco": 121.41,
+      "preco_antigo": 346.89,
+      "desconto": 65,
+      "nota": 4.8,
+      "vendas": 205,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mo8je3xmhcle8e",
+      "nicho": "casa",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "espelho-led-quadrado-50x50-cm-jateado-com-botao-touch-e-3-tons-de-luz-43466532593",
+      "link": "https://s.shopee.com.br/1W1YE9Sf3r",
+      "n": 87,
+      "curto": "Espelho LED Quadrado"
+     },
+     {
+      "id": "21098316397",
+      "nome": "Varal de Parede Alumínio Retrátil Reforçado Roupas Pesadas 80kg",
+      "preco": 42.99,
+      "preco_antigo": 89.56,
+      "desconto": 52,
+      "nota": 4.8,
+      "vendas": 193,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mm7zfk19huyvbb",
+      "nicho": "casa",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "varal-de-parede-aluminio-retratil-reforcado-roupas-pesadas-80kg-21098316397",
+      "link": "https://s.shopee.com.br/4fyYDUcDqT",
+      "n": 88,
+      "curto": "Varal de Parede Retrátil"
+     },
+     {
+      "id": "58250609716",
+      "nome": "Escorredor de Louças Rack Aço Carbono Organizador Preto, 11 Pratos",
+      "preco": 68.75,
+      "preco_antigo": 196.43,
+      "desconto": 65,
+      "nota": 4.9,
+      "vendas": 147,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh0xpcjivmytea",
+      "nicho": "casa",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "escorredor-de-loucas-rack-aco-carbono-organizador-preto-11-pratos-58250609716",
+      "link": "https://s.shopee.com.br/1W1VT4Akew",
+      "n": 89,
+      "curto": "Escorredor de Louças"
+     }
+    ],
+    "nicho": "casa"
+   },
+   {
+    "hora": 15,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "58206612939",
+      "nome": "Kit 2 Body Splash Ameixa Negra, Maracujá, ou Uva Merlot Cereja 200ml BELKIT Alta Projeção e Fixação",
+      "preco": 36.9,
+      "preco_antigo": 80.22,
+      "desconto": 54,
+      "nota": 4.8,
+      "vendas": 2767,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mlmms06ewtmt08",
+      "nicho": "beleza",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "kit-2-body-splash-ameixa-negra-maracuja-ou-uva-merlot-cereja-200ml-bel-58206612939",
+      "link": "https://s.shopee.com.br/60TxZuG05U",
+      "n": 90,
+      "curto": "Body Splash Perfumado"
+     }
+    ]
+   },
+   {
+    "hora": 18,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "18997739301",
+      "nome": "Brinquedo Caranguejo Fujão Musical Som Luz E Movimento Infantil Crianças ENVIO IMEDIATO",
+      "preco": 20.99,
+      "preco_antigo": 49.98,
+      "desconto": 58,
+      "nota": 4.9,
+      "vendas": 1823,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mmvv1xhnod8i17",
+      "nicho": "bebe",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "brinquedo-caranguejo-fujao-musical-som-luz-e-movimento-infantil-crianc-18997739301",
+      "link": "https://s.shopee.com.br/AAJTWc539L",
+      "n": 91,
+      "curto": "Caranguejo Musical Infantil"
+     }
+    ]
+   },
+   {
+    "hora": 20,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "15505129136",
+      "nome": "Farol Celta 2006 2007 2008 2009 2010 2011",
+      "preco": 164.11,
+      "preco_antigo": 372.98,
+      "desconto": 56,
+      "nota": 4.9,
+      "vendas": 130,
+      "imagem": "https://cf.shopee.com.br/file/f5b334fd91b4d6f04e8c685dcbf3e842",
+      "nicho": "carro",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "farol-celta-2006-2007-2008-2009-2010-2011-15505129136",
+      "link": "https://s.shopee.com.br/8KrqAiCdE1",
+      "n": 92,
+      "curto": "Farol Celta"
+     },
+     {
+      "id": "23194019066",
+      "nome": "Espuma Multiuso Mágica Limpeza Automotiva a Seco 300 ML Limpa Estofados  Tecido Tapete",
+      "preco": 29.94,
+      "preco_antigo": 54.44,
+      "desconto": 45,
+      "nota": 4.8,
+      "vendas": 851,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mafqhy287hmh3e",
+      "nicho": "carro",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "espuma-multiuso-magica-limpeza-automotiva-a-seco-300-ml-limpa-estofado-23194019066",
+      "link": "https://s.shopee.com.br/AUwJMUXsi6",
+      "n": 93,
+      "curto": "Espuma Multiuso Automotiva"
+     },
+     {
+      "id": "57111429690",
+      "nome": "Cheirinho Para Carro Kit Com 3 Aromatizantes Automotivos Gel KAN",
+      "preco": 19.99,
+      "preco_antigo": 39.98,
+      "desconto": 50,
+      "nota": 4.8,
+      "vendas": 345,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mown1l1mnuh268",
+      "nicho": "carro",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "cheirinho-para-carro-kit-com-3-aromatizantes-automotivos-gel-kan-57111429690",
+      "link": "https://s.shopee.com.br/9AQzLWzzfS",
+      "n": 94,
+      "curto": "Aromatizante Gel Carro"
+     },
+     {
+      "id": "58254125849",
+      "nome": "Suporte Celular Bike e Algumas Motos Capa à Prova de Chuva Rotação 360° Tela Sensível",
+      "preco": 29.9,
+      "preco_antigo": 38.83,
+      "desconto": 23,
+      "nota": 4.8,
+      "vendas": 262,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztl-ml22islhrk76ca",
+      "nicho": "carro",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "suporte-celular-bike-e-algumas-motos-capa-a-prova-de-chuva-rotacao-360-58254125849",
+      "link": "https://s.shopee.com.br/8AYPLLEox4",
+      "n": 95,
+      "curto": "Suporte Celular Bike"
+     }
+    ],
+    "nicho": "carro"
+   },
+   {
+    "hora": 22,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "54308194635",
+      "nome": "Bicicleta Bike Ergometrica Spinning Academia Casa Fitness Profissional Portátil Rodinhas 150kg",
+      "preco": 449.99,
+      "preco_antigo": 1285.69,
+      "desconto": 65,
+      "nota": 4.9,
+      "vendas": 1196,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mw9280kbk2dc4d",
+      "nicho": "esporte",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "bicicleta-bike-ergometrica-spinning-academia-casa-fitness-profissional-54308194635",
+      "link": "https://s.shopee.com.br/AUwJuySFzZ",
+      "n": 96,
+      "curto": "Bicicleta Ergométrica Spinning"
      }
     ]
    }
