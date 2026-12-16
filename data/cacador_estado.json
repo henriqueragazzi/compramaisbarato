@@ -1,9 +1,9 @@
 {
- "rodada": 73,
- "ultima": 1797393070,
- "minutos": 12.1,
+ "rodada": 74,
+ "ultima": 1797404632,
+ "minutos": 12.6,
  "chamadas": 656,
- "erros": 5,
+ "erros": 3,
  "puladas": 0,
  "categorias": {
   "casa": [
@@ -59,8 +59,8 @@
   "pet": [
    100920,
    100916,
-   100908,
    100923,
+   100908,
    100919,
    100929,
    100926,
