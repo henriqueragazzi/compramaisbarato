@@ -1,64 +1,58 @@
 {
- "titulo": "Decoração de Natal barata e bonita para casa: 5 opções até R$ 80",
- "resposta_curta": "Para decorar a casa de Natal sem passar de R$ 80, a cortina de luz 5m com 148 LEDs (R$ 69,99) é a opção mais vendida da lista, com nota 4.9. Se quiser gastar menos, o pisca pisca de 10m com 100 LEDs sai por R$ 16,90.",
- "intro": "Uma decoração de Natal bonita não precisa custar caro. Os itens abaixo variam de cerca de R$ 17 a R$ 70 e foram escolhidos pela nota, pelo número de vendas e pelo que cada nome descreve. Veja qual se encaixa no seu espaço e no seu orçamento.",
+ "titulo": "Decoração de Natal barata e bonita para casa até R$ 80 (2026)",
+ "resposta_curta": "A melhor escolha de custo-benefício é a Cascata LED com estrelas, rena e pinheiro, de R$ 41,99, com nota 4.9 e luz branco quente, que dá um toque bonito sem estourar o orçamento. Se quiser gastar menos, o Pisca Pisca de 100 LEDs sai por R$ 17,49. Os demais itens da lista ficam entre R$ 32,99 e R$ 64,90, todos dentro dos R$ 80.",
+ "intro": "Com R$ 80 dá para montar uma decoração de Natal completa, misturando iluminação e enfeites. Uma boa cortina ou cascata de luz já muda o visual da casa, e enfeites soltos completam o conjunto. Abaixo estão opções de faixas de preço diferentes.",
  "escolhas": [
   {
-   "id": "58269228792",
-   "rotulo": "Mais vendido: cortina de luz para janela e parede",
-   "porque": "É o item com mais vendas da lista (9886 unidades), nota 4.9 e preço de R$ 69,99. Tem 5m e 148 LEDs, indicado no nome para janela, porta ou parede.",
-   "ideal_para": "Quem quer destacar uma janela ou parede e aceita gastar um pouco mais."
+   "id": "23094491440",
+   "rotulo": "Melhor custo-benefício",
+   "porque": "Cascata de LED com estrelas, rena e pinheiro, com 8 funções e luz branco quente. Tem nota 4.9 e R$ 41,99, sobrando margem no orçamento.",
+   "ideal_para": "Quem quer um efeito de luz natalino bonito e completo gastando pouco."
   },
   {
-   "id": "58251737363",
-   "rotulo": "Melhor custo-benefício: kit com 2 cortinas",
-   "porque": "Por R$ 50,00 vêm duas cortinas, com 8 modos de piscagem ajustáveis e 10 ganchos para fixação, segundo o anúncio. Nota 4.9 com 1683 vendidos.",
-   "ideal_para": "Quem quer cobrir mais de uma janela ou área sem ultrapassar R$ 50."
+   "id": "22093433759",
+   "rotulo": "Mais barato",
+   "porque": "Pisca pisca de 100 LEDs branco quente, 10 metros e 8 funções, por R$ 17,49. É a opção de entrada da lista.",
+   "ideal_para": "Quem tem orçamento apertado ou quer iluminar apenas um canto da casa."
   },
   {
-   "id": "58220901761",
-   "rotulo": "Mais barato: pisca pisca de 10m",
-   "porque": "Custa R$ 16,90 e tem 10m com 100 LEDs e 8 funções. Está disponível nas cores colorido ou amarelo e funciona em 110V/220V, segundo o nome. Nota 4.9 com 5632 vendidos.",
-   "ideal_para": "Quem tem pouco orçamento ou quer enfeitar árvore, guirlanda ou escada com um item simples."
+   "id": "46716892371",
+   "rotulo": "Mais vendido",
+   "porque": "Enfeites de flores para árvore de Natal, com nota 4.9 e mais de 12 mil vendas. Custa R$ 32,99.",
+   "ideal_para": "Quem quer renovar a árvore com um detalhe diferente dos enfeites tradicionais."
   },
   {
-   "id": "58219091157",
-   "rotulo": "Temático: estrela, floco de neve e rena",
-   "porque": "Por R$ 39,80, traz motivos natalinos (estrela, floco de neve e rena) em 3m, bivolt, com 8 funções e luz quente ou colorida. Nota 4.9 com 3570 vendidos.",
-   "ideal_para": "Quem quer uma decoração com temas de Natal para janela ou sacada."
-  },
-  {
-   "id": "58271004687",
-   "rotulo": "Para árvore: bola de gelo com USB",
-   "porque": "Por R$ 37,80, é um pisca pisca LED USB com 8 modos de luz, em 3m ou 6m, nas opções branco quente, branco frio ou colorido. Nota 4.9 com 2608 vendidos.",
-   "ideal_para": "Quem quer iluminar a árvore de Natal com um item que funciona na USB."
+   "id": "22394461600",
+   "rotulo": "Kit de enfeites para a árvore",
+   "porque": "Kit com 100 bolas com estrela ou 50 enfeites nas cores vermelha, dourada e mista, em versões fosca e glitter, por R$ 64,90.",
+   "ideal_para": "Quem está montando a árvore do zero e quer um conjunto de enfeites variados."
   }
  ],
  "como_escolher": [
-  "Defina primeiro o local: janela ou parede pede cortina de luz; árvore, guirlanda ou escada pedem fio ou pisca pisca.",
-  "Confira o comprimento antes de comprar. Meça o espaço e some uns 20% para folga na fixação.",
-  "Veja a alimentação: itens com tomada precisam de ponto próximo; os de USB dependem de uma fonte ou carregador compatível.",
-  "Escolha a cor de luz pelo clima que quer criar: branco quente é mais aconchegante; branco frio e colorido são mais festivos.",
-  "Se for usar do lado de fora, procure no anúncio a indicação de proteção contra água, como IP44."
+  "Confira a voltagem antes de comprar: alguns produtos são bivolt (110V–220V), outros indicam uma voltagem específica.",
+  "Para iluminar sacadas, janelas ou muros, prefira cortinas e cascatas de LED. Para envolver árvores ou corrimãos, prefira fios pisca pisca.",
+  "Escolha a cor da luz pelo ambiente: branco quente deixa o clima mais aconchegante, enquanto as cores mais vivas combinam com decorações coloridas.",
+  "Pense no conjunto: uma boa iluminação com poucos enfeites bonitos costuma ficar mais elegante do que muitos enfeites misturados.",
+  "Compare o comprimento e a quantidade de LEDs com o local onde pretende usar, para não faltar luz nem sobrar fio."
  ],
  "faq": [
   {
-   "q": "Vale a pena comprar um kit em vez de uma peça só?",
-   "a": "Depende do espaço. Um kit costuma render mais quando você precisa cobrir várias janelas ou áreas, e o preço por unidade tende a ficar menor."
+   "q": "Dá para montar uma decoração bonita gastando só R$ 80?",
+   "a": "Sim. Uma cascata ou pisca pisca de LED junto com um kit de enfeites já compõe um visual natalino completo. O segredo é escolher poucas peças com boa aparência e repetir cores."
   },
   {
-   "q": "Como evitar que a decoração de Natal fique com cara de improvisada?",
-   "a": "Escolha uma ou duas cores e mantenha o mesmo tom de luz em toda a casa. Use poucos pontos bem distribuídos em vez de muitos pontos espalhados."
+   "q": "Como evitar gastar mais do que o planejado?",
+   "a": "Faça uma lista com o que já tem em casa e compre só o que falta. Verifique também se o produto é um kit ou peças avulsas, pois o preço pode mudar bastante."
   },
   {
-   "q": "Quais cuidados ter com as luzes de Natal?",
-   "a": "Não sobrecarregue tomadas e extensões, desligue os itens ao sair de casa e não deixe fios em locais de passagem. Antes de instalar, confira na embalagem ou no anúncio se o produto é adequado para uso interno ou externo."
+   "q": "Quais erros são comuns na decoração de Natal?",
+   "a": "Os mais comuns são usar luz colorida demais em um ambiente pequeno, comprar enfeites de tamanhos muito diferentes e não planejar onde ficarão as tomadas e os fios. Antes de comprar, meça o espaço e pense na posição das extensões."
   }
  ],
- "descricao_meta": "Decoração de Natal barata e bonita até R$ 80: 5 opções de cortinas e pisca pisca LED, com preço, vendas e dicas para escolher.",
+ "descricao_meta": "Decoração de Natal barata e bonita até R$ 80: cascatas de LED, pisca pisca e kits de enfeites com preços, notas e dicas para escolher.",
  "slug": "decoracao-de-natal-barata-e-bonita-para-casa",
  "pergunta": "Decoração de Natal barata e bonita para casa",
  "nicho": "natal",
- "escrito_em": 1795563002,
+ "escrito_em": 1797385315,
  "criado_em": 1795563002
 }

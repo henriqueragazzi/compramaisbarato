@@ -1,64 +1,58 @@
 {
  "titulo": "Guarda-roupa barato e resistente: qual comprar em 2026",
- "resposta_curta": "Para quem quer economizar sem abrir mão de praticidade, o Guarda-Roupa Solteiro Madesa Denver 2 Portas de Correr (nota 4.9, 426 vendidos) costuma ser a escolha mais segura, por R$ 760,86. Se o orçamento for menor, o Madesa Milano Branco sai por R$ 630,42. Os modelos listados variam de cerca de R$ 630 a R$ 1.087.",
- "intro": "Guarda-roupa barato e resistente depende de material, sistema de abertura e acabamento. Abaixo estão opções da lista com preços e avaliações diferentes. O nome do anúncio é a principal fonte de informação sobre o material, então confira a descrição completa antes de fechar a compra.",
+ "resposta_curta": "Para casal com orçamento menor, o Guarda-Roupa Casal 6 Portas Easy Slim Amendoa Clean/Off White sai por R$ 793,60, com nota 4.8. Se o quarto é individual, o Guarda-Roupa Solteiro Madesa Denver 2 Portas de Correr com Espelho custa R$ 771,73 e tem nota 4.9. Modelos com 100% MDF no nome, como o Zurique, ficam perto de R$ 1.978,25.",
+ "intro": "Guarda-roupa barato e resistente costuma significar equilíbrio entre preço, material e tamanho. Os modelos abaixo variam de R$ 771,73 a R$ 1.978,25 e têm notas entre 4.8 e 4.9. Veja o que cada um oferece antes de decidir.",
  "escolhas": [
   {
+   "id": "22998310712",
+   "rotulo": "Mais barato para casal",
+   "porque": "Guarda-roupa casal de 6 portas por R$ 793,60, com 43% de desconto e nota 4.8 com 422 vendidos. É a opção de menor preço entre os modelos de casal da lista.",
+   "ideal_para": "Quem quer um guarda-roupa casal com bom custo-benefício e não precisa de portas de correr."
+  },
+  {
    "id": "22593925633",
-   "rotulo": "Melhor custo-benefício (mais vendido)",
-   "porque": "Tem nota 4.9 e 426 vendidos, o maior volume entre as opções da lista. Por R$ 760,86, traz duas portas de correr com espelho.",
-   "ideal_para": "Quartos pequenos ou médios, em que portas de correr economizam espaço."
+   "rotulo": "Melhor para quarto solteiro",
+   "porque": "Guarda-roupa solteiro com 2 portas de correr e espelho, por R$ 771,73, nota 4.9 e 527 vendidos. Portas de correr ajudam a economizar espaço de abertura.",
+   "ideal_para": "Quartos pequenos ou individuais, onde o espaço para abrir portas é limitado."
   },
   {
-   "id": "22793269270",
-   "rotulo": "Mais barato",
-   "porque": "É o menor preço da lista, R$ 630,42, com nota 4.8 e 102 vendidos. Também tem duas portas de correr e acabamento branco.",
-   "ideal_para": "Quem tem orçamento apertado e precisa de um guarda-roupa simples."
+   "id": "20999662937",
+   "rotulo": "Mais vendido",
+   "porque": "Guarda-roupa casal de 8 portas com espelho, na cor amêndoa clean com off white, por R$ 1.189,90. É o modelo com mais unidades vendidas da lista (910), com nota 4.8.",
+   "ideal_para": "Quem quer muito espaço de armazenamento e prefere um modelo muito comprado."
   },
   {
-   "id": "22398707017",
-   "rotulo": "Material 100% MDF",
-   "porque": "O nome indica 100% MDF, com quatro portas e nota 4.9 em 100 vendidos. Por R$ 1.039,90, está entre as opções mais caras da lista sem ser o topo de linha.",
-   "ideal_para": "Quem prioriza o material declarado e precisa de mais espaço de guardar."
-  },
-  {
-   "id": "19060743730",
-   "rotulo": "Com gavetas",
-   "porque": "O Madesa Tokio tem duas portas de correr e duas gavetas, com nota 4.8 e 64 vendidos. Custa R$ 858,68.",
-   "ideal_para": "Quem quer guardar roupas dobradas e miudezas no mesmo móvel."
-  },
-  {
-   "id": "27544884485",
-   "rotulo": "Mais portas (pouca avaliação)",
-   "porque": "Tem quatro portas batentes e nota 5.0, mas apenas 20 vendidos, então há menos opiniões para comparar. Custa R$ 1.086,95.",
-   "ideal_para": "Quem precisa de mais divisões internas e aceita um modelo com menos histórico de vendas."
+   "id": "20360740790",
+   "rotulo": "100% MDF com portas de correr",
+   "porque": "Guarda-roupa casal de 3 portas de correr, branco, anunciado como 100% MDF, da Madesa, por R$ 1.978,25. Tem nota 4.9, embora com menos vendas (101).",
+   "ideal_para": "Quem quer o material MDF indicado no nome e portas de correr, e aceita pagar mais."
   }
  ],
  "como_escolher": [
-  "Confira o material na descrição: itens com \"100% MDF\" no nome deixam o material explícito. Quando o anúncio não informa, peça ou procure a ficha técnica antes de comprar.",
-  "Veja o tipo de porta: as de correr economizam espaço em corredores e quartos pequenos, enquanto as de batente (abrir) facilitam o acesso a todo o interior.",
-  "Compare nota e número de vendas juntos: uma nota alta com muitas vendas indica um padrão mais consistente do que uma nota alta com poucas avaliações.",
-  "Meça o espaço antes de comprar, principalmente a altura e a profundidade disponíveis na parede.",
-  "Compare o preço final com frete e montagem, já que o valor do produto nem sempre inclui tudo."
+  "Confira no anúncio se o material é MDF e qual a espessura das peças. Modelos com 100% MDF no nome deixam essa informação clara.",
+  "Meça o vão da parede e a altura do teto antes de comprar. Um guarda-roupa pode não caber por causa de rodapés ou tomadas.",
+  "Portas de correr economizam espaço, mas dificultam o acesso às peças do fundo. Portas de abrir são mais práticas para quem tem espaço livre na frente.",
+  "Compare o preço final com frete e montagem. Um modelo mais barato pode sair mais caro se a entrega for cara.",
+  "Veja a nota e o número de avaliações. Uma nota alta com muitas avaliações indica mais segurança na escolha."
  ],
  "faq": [
   {
-   "q": "Guarda-roupa de MDF é mais resistente que os outros?",
-   "a": "Depende do material real do produto, e não só do nome. O anúncio deve informar o material; quando aparece \"100% MDF\", é possível conferir essa informação na descrição antes de comprar."
+   "q": "Guarda-roupa de MDF é mais resistente que outros materiais?",
+   "a": "MDF é um material comum em móveis de quarto e tem boa estabilidade. A durabilidade também depende da espessura das peças, da qualidade da ferragem e de como o móvel é montado e usado."
   },
   {
-   "q": "Vale a pena pagar mais por portas de batente?",
-   "a": "Vale se você precisa de acesso total ao interior e tem espaço para abrir as portas. Para ambientes pequenos, as portas de correr costumam ser mais práticas."
+   "q": "Como evitar erros ao comprar um guarda-roupa barato?",
+   "a": "Meça o espaço antes, confira as medidas internas e externas e veja se o anúncio informa o material. Também vale checar garantia e prazo de entrega."
   },
   {
-   "q": "Qual erro mais comum na compra de guarda-roupa barato?",
-   "a": "Comprar sem medir o espaço e sem conferir o material e a ficha técnica. Também é comum ignorar o custo de frete e montagem, que pode mudar bastante o valor final."
+   "q": "Vale a pena escolher um guarda-roupa com espelho?",
+   "a": "O espelho ajuda a conferir a roupa antes de sair, mas aumenta um pouco o preço. Se o quarto for pequeno, ele também pode dar sensação de mais espaço."
   }
  ],
- "descricao_meta": "Guarda-roupa barato e resistente: veja opções de R$ 630 a R$ 1.087, com nota, vendas e dicas para escolher material e tipo de porta.",
+ "descricao_meta": "Veja guarda-roupas baratos e de material MDF, com preços, notas e dicas para escolher o modelo certo para casal ou solteiro.",
  "slug": "guarda-roupa-barato-e-resistente-qual-comprar",
  "pergunta": "Guarda-roupa barato e resistente: qual comprar",
  "nicho": "moveis",
- "escrito_em": 1795570546,
+ "escrito_em": 1797385427,
  "criado_em": 1795570546
 }

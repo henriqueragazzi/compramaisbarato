@@ -1,64 +1,64 @@
 {
  "titulo": "Cafeteira elétrica: qual comprar em 2026",
- "resposta_curta": "Para uso diário com coador de pó, a Cafeteira Elétrica Programável Mallory 1,5 Litros (R$ 199,90, nota 4,9 e 606 vendidos) é a opção mais equilibrada da lista. Se você quer espresso, a Mondial Dolce Crema 20 Bar (R$ 569,99) é a faixa mais alta, e o kit Dolce Gusto Mini Me (R$ 420,94) serve a quem prefere cápsulas.",
- "intro": "A escolha depende de como você costuma preparar o café: no coador, em cápsulas ou no espresso. Abaixo estão opções de faixas de preço diferentes, com o perfil de cada uma. Os dados são de nota, vendas e preço informados na listagem.",
+ "resposta_curta": "Para a maioria das pessoas, a Cafeteira Elétrica de Filtro 127V 650W, com jarra de vidro, é a escolha mais segura, por R$ 89,90 e nota 4.9. Se você quer café tipo espresso em casa, a Mondial Dolce Crema 20 Bar Inox 1200W custa R$ 569,99. As opções listadas vão de R$ 89,90 a cerca de R$ 570.",
+ "intro": "Cafeteira elétrica pode significar modelos de filtro, espresso ou de cápsulas, e cada tipo serve a um jeito de tomar café. Abaixo estão opções da lista com perfis diferentes de uso e orçamento. Os critérios são nota, número de vendas, preço e o que o nome do produto descreve.",
  "escolhas": [
   {
-   "id": "22594221605",
-   "rotulo": "Melhor custo-benefício para o dia a dia",
-   "porque": "Cafeteira elétrica de 1,5 litros, programável, com nota 4,9 e 606 vendidos. Está na faixa de R$ 199,90 e é compatível com 127V/220V, segundo o nome do produto.",
-   "ideal_para": "Quem quer uma cafeteira elétrica tradicional para preparar café para a casa ou o escritório."
+   "id": "58220660869",
+   "rotulo": "Melhor custo-benefício para café de coador",
+   "porque": "É uma cafeteira elétrica de filtro de 650W, com jarra de vidro e indicador de nível de água. Tem nota 4.9 e mais de 2.100 unidades vendidas, por R$ 89,90.",
+   "ideal_para": "Quem quer um café do dia a dia, em volume, gastando pouco."
+  },
+  {
+   "id": "45614259743",
+   "rotulo": "Mais barata com opção de espresso",
+   "porque": "É uma cafeteira expresso portátil elétrica, compatível com cápsulas e café. Custa R$ 169,00 e tem nota 4.8.",
+   "ideal_para": "Quem quer experimentar espresso sem gastar com uma máquina grande."
+  },
+  {
+   "id": "58213895899",
+   "rotulo": "Mais vendida para cápsulas",
+   "porque": "É a Nescafé Dolce Gusto Mini Me 2.0, com mais de 1.300 vendidas e nota 4.9. Sai por R$ 431,47.",
+   "ideal_para": "Quem prefere praticidade, com cápsulas e preparo rápido."
+  },
+  {
+   "id": "58270563756",
+   "rotulo": "Espresso com painel digital",
+   "porque": "É uma cafeteira espresso Philco de 20 bar com painel digital (modelo PCFE07A). Tem nota 4.9 e custa R$ 449,90.",
+   "ideal_para": "Quem quer uma máquina de espresso com controles digitais e gosta de café mais encorpado."
   },
   {
    "id": "56108296641",
-   "rotulo": "Para quem quer espresso",
-   "porque": "Cafeteira espresso de 20 bar e 1200W, em inox, nota 5,0 e 213 vendidos. Custa R$ 569,99.",
-   "ideal_para": "Quem quer café tipo espresso em casa e está disposto a pagar mais por esse tipo de preparo."
-  },
-  {
-   "id": "58215949856",
-   "rotulo": "Para quem usa cápsulas",
-   "porque": "Kit com cafeteira Dolce Gusto Mini Me 2.0 e 30 cápsulas, nota 5,0 e 490 vendidos. Custa R$ 420,94.",
-   "ideal_para": "Quem prefere praticidade, com cápsulas prontas, e aceita o custo por xícara das cápsulas."
-  },
-  {
-   "id": "21497992290",
-   "rotulo": "Opção mais barata (sem eletricidade)",
-   "porque": "Cafeteira de vidro borossilicato com tampa e filtro, de 600 ml, nota 4,9 e 392 vendidos. Custa R$ 69,99. Não é elétrica, mas é uma alternativa de baixo custo para preparar café.",
-   "ideal_para": "Quem quer experimentar o café de filtro sem gastar com uma máquina elétrica."
-  },
-  {
-   "id": "22494499643",
-   "rotulo": "Acessório de manutenção",
-   "porque": "Descalcificante em embalagem de 250 ml, pronto para uso, nota 4,9 e 740 vendidos. Custa R$ 29,80 e é compatível com máquinas Philips Saeco e outras, segundo o nome.",
-   "ideal_para": "Quem tem uma cafeteira que usa água e quer fazer a manutenção periódica."
+   "rotulo": "Melhor opção geral para espresso",
+   "porque": "É a Mondial Dolce Crema 20 Bar em inox, com 1200W e nota 5.0. Custa R$ 569,99 e tem 219 unidades vendidas.",
+   "ideal_para": "Quem quer uma máquina de espresso de acabamento inox e está disposto a pagar mais."
   }
  ],
  "como_escolher": [
-  "Defina o tipo de café: coador de pó (cafeteira elétrica tradicional), espresso (máquina com pressão) ou cápsulas (sistema fechado).",
-  "Calcule o volume: 1,5 litros atende bem a família pequena. Para uma pessoa, modelos menores costumam bastar.",
-  "Verifique a voltagem (127V ou 220V) antes de comprar, principalmente em produtos que informam as duas opções.",
-  "Compare o custo por xícara: cápsulas costumam ser mais caras que o café em pó a longo prazo.",
-  "Considere a manutenção: máquinas que aquecem água precisam de descalcificação periódica para durar mais."
+  "Defina o tipo de café: coador/filtro para volume e preço baixo, cápsulas para praticidade e espresso para bebidas mais intensas.",
+  "Considere o custo por xícara: cápsulas costumam sair mais caras por porção que o café moído, então veja o preço das cápsulas antes de comprar.",
+  "Confira a voltagem (127V ou 220V) antes de finalizar a compra, pois ela muda conforme a sua tomada.",
+  "Pense no espaço e na rotina: modelos portáteis ocupam menos espaço, enquanto as máquinas de 20 bar e os modelos com painel exigem mais bancada.",
+  "Verifique se o modelo é de fato elétrico e confira a descrição, pois alguns itens da mesma busca são acessórios ou cafeteiras manuais."
  ],
  "faq": [
   {
-   "q": "Vale mais a pena uma cafeteira elétrica ou uma cafeteira espresso?",
-   "a": "Depende do seu gosto e do orçamento. A elétrica de coador costuma custar menos e faz café em volume maior. A espresso faz uma bebida mais concentrada, com preço mais alto e um preparo que exige um pouco mais de atenção."
+   "q": "Vale mais a pena uma cafeteira de filtro ou uma de cápsulas?",
+   "a": "Depende do seu uso. A de filtro costuma ter o menor custo por xícara e é boa para servir várias pessoas. A de cápsulas é mais prática e rápida, mas cada porção sai mais cara."
   },
   {
-   "q": "Com que frequência devo descalcificar a cafeteira?",
-   "a": "Siga o manual do fabricante, que indica a periodicidade para cada modelo. Em regiões com água mais dura, a descalcificação tende a ser necessária com mais frequência."
+   "q": "Cafeteira espresso precisa de cuidados especiais?",
+   "a": "Sim. Convém fazer a descalcificação conforme o manual do fabricante, trocar a água com frequência e limpar o filtro e o reservatório de borra, para manter o sabor e o bom funcionamento."
   },
   {
-   "q": "Posso usar qualquer cápsula reutilizável no sistema Dolce Gusto?",
-   "a": "As cápsulas reutilizáveis são pensadas para o sistema Dolce Gusto, mas o resultado depende do pó usado e do encaixe. Confira a compatibilidade descrita na listagem antes de comprar."
+   "q": "Qual erro mais comum ao comprar cafeteira elétrica?",
+   "a": "Escolher só pelo preço sem olhar o tipo de café que você consome. Também é comum esquecer de checar a voltagem e o custo das cápsulas, quando for o caso."
   }
  ],
- "descricao_meta": "Cafeteira elétrica: compare modelos de coador, espresso e cápsulas, com preços, notas e vendas. Veja qual opção faz sentido para o seu café.",
+ "descricao_meta": "Guia de cafeteira elétrica: opções de filtro, espresso e cápsulas, de R$ 89,90 a R$ 570, com critérios de nota, preço e perfil de uso.",
  "slug": "cafeteira-eletrica-qual-comprar",
  "pergunta": "Cafeteira elétrica: qual comprar",
  "nicho": "moveis",
- "escrito_em": 1795563178,
+ "escrito_em": 1797385506,
  "criado_em": 1795563178
 }

@@ -1,58 +1,64 @@
 {
- "titulo": "Luz de fada LED para decorar: vale a pena?",
- "resposta_curta": "Sim, para decoração de festas, Natal e ambientes internos, a luz de fada LED costuma ser uma opção barata e prática. Nesta lista, os preços vão de R$ 15,99 a R$ 69,99, e o Kit 15 Unidades (R$ 29,90) é um bom ponto de partida por reunir quantidade e preço equilibrados. Para ambientes externos, vale considerar o modelo solar, indicado no anúncio para uso ao ar livre.",
- "intro": "A luz de fada LED é um jeito simples de dar charme a janelas, paredes, mesas e árvores sem gastar muito. Os produtos abaixo foram escolhidos pela nota, pelo número de vendas e pelo que cada nome descreve. Compare sempre a quantidade de unidades e o comprimento antes de comprar.",
+ "titulo": "Luz de fada LED para decorar: vale a pena? Veja os modelos",
+ "resposta_curta": "Sim, vale a pena para decorar quartos, janelas e festas, porque são baratas e têm bom volume de vendas. O Kit 10 Corda de Luz Fio de Fada 2M, nota 4,9, sai por R$ 19,02 e é uma boa escolha para começar. Os preços da lista vão de R$ 7,99 a R$ 58,80, conforme o tamanho e o tipo.",
+ "intro": "A luz de fada LED é uma forma simples de criar um clima aconchegante sem gastar muito. Ela serve tanto para o Natal quanto para o uso durante o ano todo. Veja abaixo os modelos da lista e o que observar antes de comprar.",
  "escolhas": [
   {
-   "id": "21199322913",
+   "id": "58252605065",
    "rotulo": "Melhor custo-benefício",
-   "porque": "Kit com 15 unidades de fio de LED de 2 m, nota 4.9 e mais de 6 mil vendidos, por R$ 29,90. Indicado para uso em festas e Natal.",
-   "ideal_para": "Quem quer decorar vários cantos da casa com um único kit."
+   "porque": "Kit com 2, 5, 10 ou 20 fios de 2 metros, com baterias, nota 4,9 e mais de 12 mil vendidos por R$ 15,99.",
+   "ideal_para": "Quem quer decorar vários pontos da casa, como janelas, cabeceira e prateleiras, sem depender de tomada."
   },
   {
-   "id": "19297259007",
+   "id": "26673082121",
    "rotulo": "Mais barato",
-   "porque": "Kit com opções de 5, 10 ou 20 unidades, a partir de R$ 15,99, com nota 4.9 e mais de 6 mil vendidos. Confira no anúncio a quantidade de cada opção.",
-   "ideal_para": "Quem busca o menor preço possível para testar ou decorar um espaço pequeno."
+   "porque": "Fio de 2 metros por R$ 7,99, nota 4,8 e quase 15 mil vendidos, o preço mais baixo da lista.",
+   "ideal_para": "Quem quer testar a ideia ou fazer uma decoração pontual, como uma festa ou um canto da casa."
   },
   {
-   "id": "58269228792",
-   "rotulo": "Mais vendido (cortina)",
-   "porque": "Cortina de LED de 5 m com 148 LEDs, para natal, nota 4.9 e quase 10 mil vendidos. Anuncia uso em janela, porta e parede.",
-   "ideal_para": "Quem quer um efeito de cortina de luz em janelas ou paredes, principalmente no Natal."
+   "id": "22493404856",
+   "rotulo": "Melhor para janelas e paredes",
+   "porque": "Cortina de LED com 300 ou 360 LEDs, alimentação USB, controle remoto e opções de luz quente, fria ou colorida. Nota 4,9 por R$ 25,59.",
+   "ideal_para": "Quem quer cobrir uma janela ou parede inteira no quarto ou na sala."
   },
   {
-   "id": "22494435635",
-   "rotulo": "Uso externo (solar)",
-   "porque": "Conjunto de 10 m ou 20 m com LEDs solares, que o anúncio indica para uso ao ar livre e à prova d'água, nota 4.8 e mais de 2 mil vendidos.",
-   "ideal_para": "Quem quer iluminar jardim, varanda, árvores ou áreas externas."
+   "id": "58221055051",
+   "rotulo": "Maior área de iluminação",
+   "porque": "São 30 metros com 900 LEDs, bivolt, controle com 8 funções e opção de luz quente ou colorida. Nota 4,9, por R$ 58,80.",
+   "ideal_para": "Quem precisa cobrir espaços grandes, como varanda, jardim ou uma árvore, e aceita pagar mais."
+  },
+  {
+   "id": "21697463452",
+   "rotulo": "Enfeite de porta",
+   "porque": "Guirlanda de 33 cm com fio de fada, nota 4,8 e mais de 4 mil vendidos por R$ 22,99.",
+   "ideal_para": "Quem quer decorar a porta de entrada, principalmente no Natal."
   }
  ],
  "como_escolher": [
-  "Defina onde vai usar: dentro de casa, em janelas ou ao ar livre. Modelos para uso externo costumam ser a melhor opção para áreas abertas.",
-  "Confira o comprimento e a quantidade de LEDs. Um fio de 2 m cobre bem uma mesa ou prateleira, enquanto uma cortina de 5 m serve melhor para janelas e paredes.",
-  "Compare as opções de cor. Modelos brancos quentes criam um clima mais aconchegante, e os coloridos ou RGB servem para festas e Natal.",
-  "Verifique se é bivolt ou se indica a alimentação. Para modelos de fio com tomada, confirme a voltagem indicada no anúncio antes da compra.",
-  "Prefira produtos com nota alta e muitas avaliações, e leia os comentários sobre durabilidade e facilidade de instalação."
+  "Defina onde vai usar e meça o espaço: fios de 2 metros servem para cantos pequenos, e cortinas ou modelos de 30 metros cobrem áreas maiores.",
+  "Confira como a luz é alimentada: pilha ou bateria, USB ou tomada bivolt. Escolha de acordo com o lugar onde terá energia por perto.",
+  "Verifique se o produto é indicado para área externa antes de usar em varanda ou jardim, lendo a descrição do anúncio.",
+  "Escolha a cor da luz: a branca quente deixa o ambiente mais aconchegante, a fria é mais clara, e a colorida é mais festiva.",
+  "Prefira modelos com controle ou modos de piscar se quiser variar o efeito sem mexer na instalação."
  ],
  "faq": [
   {
-   "q": "Luz de fada LED consome muita energia?",
-   "a": "Em geral, LEDs consomem pouca energia, mas o consumo exato depende do modelo e da potência informada no anúncio. Quando possível, confira essa informação antes de comprar."
+   "q": "Luz de fada serve só para o Natal?",
+   "a": "Não. Ela funciona bem o ano todo em quartos, salas, varandas e festas. Para usar fora da época natalina, escolha luz quente ou branca, que combina com qualquer decoração."
   },
   {
-   "q": "Posso usar luz de fada do lado de fora?",
-   "a": "Só use modelos que o anúncio indique para uso externo. Os de uso interno podem não resistir a chuva e umidade, por isso siga sempre as orientações do fabricante."
+   "q": "Luz de fada LED gasta muita energia?",
+   "a": "Em geral, o LED consome menos energia do que lâmpadas tradicionais. Ainda assim, vale conferir a potência indicada no produto e evitar deixar acesa sem necessidade."
   },
   {
-   "q": "Como evitar erros ao comprar?",
-   "a": "Não compre só pelo preço. Confira o comprimento, a quantidade de unidades, o tipo de alimentação (tomada, pilha ou solar) e se o modelo é para uso interno ou externo."
+   "q": "Quais erros evitar ao comprar?",
+   "a": "Não compre só pelo menor preço: confira o comprimento, a alimentação e se o produto é para uso interno ou externo. Também evite prender os fios com pregos ou cola forte em superfícies delicadas."
   }
  ],
- "descricao_meta": "Luz de fada LED para decorar: veja se vale a pena, como escolher entre kits, cortinas e modelos solares e os mais vendidos a partir de R$ 15,99.",
+ "descricao_meta": "Luz de fada LED vale a pena para decorar? Veja modelos de R$ 7,99 a R$ 58,80, como escolher o melhor e dicas para usar em casa e festas.",
  "slug": "luz-de-fada-led-para-decorar-vale-a-pena",
  "pergunta": "Luz de fada LED para decorar: vale a pena?",
  "nicho": "natal",
- "escrito_em": 1795563055,
+ "escrito_em": 1797385378,
  "criado_em": 1795563055
 }
