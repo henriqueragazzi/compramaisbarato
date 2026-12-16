@@ -1,64 +1,58 @@
 {
  "titulo": "Carregador veicular turbo: qual comprar em 2026",
- "resposta_curta": "Para a maioria das pessoas, o Carregador Veicular Turbo 87.5W USB-C USB-A (id 58252016104), por R$ 38,39, é a opção mais completa da lista, com duas portas e nota 4.9. Se o orçamento é menor, o modelo com 3 USB e QC3.0 (id 22499533305) sai por R$ 12,50 e é o mais vendido entre os listados. Os preços desta lista vão de R$ 12,50 a R$ 38,39.",
- "intro": "Carregadores veiculares turbo variam bastante em potência, tipo de porta e preço. Abaixo estão cinco opções da lista, cada uma para um tipo de necessidade. As informações vêm do nome do produto, da nota e do número de vendas.",
+ "resposta_curta": "O melhor equilíbrio da lista é o Kit Carregador Veicular Turbo 60W PD + USB-C, com cabos Tipo-C/Tipo-C/Lightning, por R$ 27,98, nota 4.9 e 1.021 vendidos. Os preços dos carregadores vão de R$ 17,49 a R$ 49,90, então dá para escolher conforme seu orçamento e o tipo de celular.",
+ "intro": "Carregador veicular turbo é o modelo que ligue no acendedor do carro e promete carga mais rápida que os carregadores comuns. Os itens abaixo têm nota alta e preços diferentes, para você comparar sem complicação. A escolha certa depende de quantas portas você precisa e de qual cabo o seu celular usa.",
  "escolhas": [
   {
-   "id": "58252016104",
-   "rotulo": "Melhor geral",
-   "porque": "Traz 87.5W com portas USB-C e USB-A, o que permite carregar dois aparelhos ao mesmo tempo. O nome indica acabamento em metal aeronáutico e a nota é 4.9 com 2.178 vendidos.",
-   "ideal_para": "Quem quer uma opção completa para carregar celular e outro dispositivo com um único carregador."
+   "id": "58253336520",
+   "rotulo": "Melhor equilíbrio",
+   "porque": "Traz potência de 60W com entrada PD e USB-C e vem com cabos Tipo-C/Tipo-C e Lightning. Custa R$ 27,98, com nota 4.9.",
+   "ideal_para": "Quem tem iPhone ou Android e quer um kit completo sem gastar muito."
   },
   {
-   "id": "22499533305",
-   "rotulo": "Mais barato e mais vendido",
-   "porque": "Tem três portas USB e uma QC3.0 por R$ 12,50, o menor preço da lista. É também o produto com mais vendas (4.501) e nota 4.9.",
-   "ideal_para": "Quem busca um carregador simples e barato para o carro, com várias portas."
+   "id": "58270575827",
+   "rotulo": "Mais vendido",
+   "porque": "É o carregador mais vendido da lista, com 1.153 unidades, e anuncia 120W com 4 em 1 e dois cabos. Custa R$ 39,99, com nota 4.9.",
+   "ideal_para": "Quem quer mais potência e um carregador com várias opções de conexão."
   },
   {
-   "id": "58207551093",
-   "rotulo": "Com cabos inclusos",
-   "porque": "Vem com cabo Lightning e cabo Tipo-C, e tem potência de 60W com portas USB e Tipo-C. Custa R$ 24,99 e tem nota 4.9.",
-   "ideal_para": "Quem tem iPhone ou Android e não quer comprar cabos à parte."
+   "id": "48468324137",
+   "rotulo": "Mais barato",
+   "porque": "Kit de 30W com entradas USB e Tipo-C, compatível com iPhone e Android, por R$ 17,49. Tem nota 4.9 e 229 vendidos.",
+   "ideal_para": "Quem quer um carregador simples para uso básico e gasta o mínimo possível."
   },
   {
-   "id": "23197767167",
-   "rotulo": "Com tela digital",
-   "porque": "Tem potência de 38W, tela digital LED para acompanhar a carga e porta USB. Custa R$ 19,99 e tem nota 4.8.",
-   "ideal_para": "Quem gosta de acompanhar a tensão ou a corrente de carga no painel."
-  },
-  {
-   "id": "58270812614",
-   "rotulo": "Com suporte para celular",
-   "porque": "Combina carregador turbo com suporte de celular que gira 360°, pensado para deixar o aparelho visível durante o uso. Custa R$ 35,99 e tem nota 4.9.",
-   "ideal_para": "Quem usa o celular como GPS dentro do carro e quer deixá-lo fixo."
+   "id": "58216878955",
+   "rotulo": "Retrátil com luz LED",
+   "porque": "Versão 4 em 1 retrátil de 120W com luz LED e carga rápida para iPhone e Android. Custa R$ 49,90, o preço mais alto da lista, com nota 4.9.",
+   "ideal_para": "Quem quer praticidade e não se importa em pagar mais por um cabo retrátil."
   }
  ],
  "como_escolher": [
-  "Confira a potência (em W) e o tipo de porta: USB-C costuma ser usado por celulares mais novos, e USB-A por aparelhos mais antigos ou acessórios.",
-  "Veja se o carregador tem mais de uma porta se você precisa carregar dois dispositivos ao mesmo tempo.",
-  "Verifique se o cabo já vem incluso ou se você precisa de um cabo compatível com seu aparelho (Lightning para iPhone, USB-C para Android etc.).",
-  "Considere a tomada do carro: confirme se o produto indica compatibilidade com 12V/24V, caso o veículo seja diferente do padrão comum.",
-  "Compare nota e número de vendas, mas leve em conta que a avaliação não garante desempenho específico; leia comentários recentes antes de decidir."
+  "Confira o cabo do seu celular: iPhone mais antigo usa Lightning, e a maioria dos Androids atuais usa Tipo-C. Kits com os dois cabos evitam compra extra.",
+  "Veja quantas portas você precisa. Se você carrega dois aparelhos ao mesmo tempo, escolha um modelo com duas saídas.",
+  "Considere a potência em watts como referência: quanto maior o número, maior a potência máxima. Só que o carregamento real também depende do celular e do cabo.",
+  "Prefira produtos com nota alta e muitas vendas, pois costumam ter mais avaliações para consulta.",
+  "Compre de vendedores com boa reputação e confirme no anúncio o tipo de conexão antes de fechar o pedido."
  ],
  "faq": [
   {
    "q": "Carregador turbo estraga a bateria do celular?",
-   "a": "Um carregador compatível com o aparelho segue o padrão de carga que ele aceita. O uso de cabos de baixa qualidade e o aquecimento excessivo são fatores que merecem atenção no dia a dia."
+   "a": "Carregadores rápidos são feitos para carregar o celular com segurança, desde que o aparelho aceite a potência. Use cabos de boa qualidade e evite deixar o carregador exposto ao calor do carro."
   },
   {
-   "q": "Preciso de um carregador com mais watts?",
-   "a": "Depende do aparelho. Celulares carregam apenas até a potência que suportam, então um carregador de alta potência não fará o celular carregar mais rápido do que ele permite. Para tablets e notebooks, potência maior costuma ser necessária."
+   "q": "Preciso de um carregador com mais de 60W?",
+   "a": "Para a maioria dos celulares, 30W a 60W já atende bem. Potências maiores ajudam mais quando você carrega notebook ou tablet ou quando quer carregar dois aparelhos ao mesmo tempo."
   },
   {
-   "q": "Vale a pena pagar mais por um carregador veicular?",
-   "a": "Nem sempre. Modelos mais baratos podem atender bem quem usa o celular de forma simples. Pague mais quando precisa de duas portas, cabos inclusos, tela ou acabamento específico."
+   "q": "Como saber se o carregador é compatível com meu celular?",
+   "a": "Verifique o tipo de conexão do seu aparelho (Lightning ou Tipo-C) e leia no anúncio quais aparelhos são compatíveis. Carregadores com USB e Tipo-C aceitam mais tipos de celular."
   }
  ],
- "descricao_meta": "Carregador veicular turbo: compare opções de R$ 12,50 a R$ 38,39 com portas USB-C, cabos inclusos e tela digital. Veja qual vale a pena comprar.",
+ "descricao_meta": "Veja qual carregador veicular turbo comprar em 2026: opções de R$ 17,49 a R$ 49,90, com nota alta, cabos inclusos e dicas para escolher.",
  "slug": "carregador-veicular-turbo-qual-comprar",
  "pergunta": "Carregador veicular turbo: qual comprar?",
  "nicho": "carro",
- "escrito_em": 1795558381,
+ "escrito_em": 1797393834,
  "criado_em": 1795558381
 }

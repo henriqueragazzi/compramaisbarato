@@ -250,5 +250,23 @@
   "id": "56764065234",
   "nome": "Comedouro Duplo Elevado",
   "variante": "musica"
+ },
+ {
+  "data": "2026-12-16",
+  "id": "18397477770",
+  "nome": "Painel Natal",
+  "variante": "narracao"
+ },
+ {
+  "data": "2026-12-16",
+  "id": "20098202552",
+  "nome": "Cadeira Gamer",
+  "variante": "narracao"
+ },
+ {
+  "data": "2026-12-16",
+  "id": "23094846011",
+  "nome": "Jogo de Lençol",
+  "variante": "musica"
  }
 ]

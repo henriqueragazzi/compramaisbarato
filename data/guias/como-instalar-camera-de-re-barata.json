@@ -1,57 +1,56 @@
 {
- "titulo": "Como instalar câmera de ré barata: guia e opções de compra",
- "resposta_curta": "Para instalar uma câmera de ré barata, a opção mais em conta da lista é a Câmera Veicular De Ré Borboleta 8 LED Visão Noturna (id 23894138305), por R$ 33,90, com nota 4.9 e 388 vendidos. Se você quiser uma tela junto, as alternativas vão de R$ 88,99 (retrovisor com LCD) a cerca de R$ 230 (central multimídia com câmera). Confirme se o seu aparelho ou tela tem entrada de câmera de ré antes de comprar.",
- "intro": "Instalar uma câmera de ré é mais simples do que parece, mas exige atenção à ligação elétrica e à passagem dos cabos. Abaixo estão opções de compra da lista e um passo a passo geral para você planejar a instalação.",
+ "titulo": "Câmera de ré barata: como instalar e quais kits custam menos em 2026",
+ "resposta_curta": "A forma mais barata de ter câmera de ré é comprar um kit que já vem com a câmera, como a central multimídia de 7 polegadas por R$ 170,97, que tem nota 4.8 e 509 vendidos. Se você quer só o retrovisor com câmera, o modelo de R$ 87,50 é a opção de menor preço da lista. A instalação típica envolve fixar a câmera na placa, passar o cabo até o painel e ligar o fio de ré.",
+ "intro": "Para instalar uma câmera de ré sem gastar muito, o caminho mais comum é comprar um kit que já inclui a câmera e um monitor. Abaixo estão opções de preço baixo, com indicação de para quem cada uma faz mais sentido e algumas orientações gerais de instalação.",
  "escolhas": [
   {
-   "id": "23894138305",
-   "rotulo": "Mais barata",
-   "porque": "Custa R$ 33,90 e tem nota 4.9 com 388 vendidos. O nome indica modelo borboleta com 8 LEDs e visão noturna, para uso com multimídia universal.",
-   "ideal_para": "Quem já tem uma tela compatível e quer gastar pouco só com a câmera."
-  },
-  {
-   "id": "22497893980",
-   "rotulo": "Mais vendida",
-   "porque": "Central de 7 polegadas com CarPlay, Android e câmera de ré por R$ 194,99, nota 4.8 e 1014 vendidos, o maior volume de vendas da lista.",
-   "ideal_para": "Quem quer trocar o som do carro e já sair com câmera incluída, sem comprar peças separadas."
-  },
-  {
    "id": "23693475398",
-   "rotulo": "Retrovisor com tela",
-   "porque": "Retrovisor com tela LCD e câmera de ré por R$ 88,99, nota 4.8 e 165 vendidos. Não exige trocar o rádio do carro.",
-   "ideal_para": "Quem quer manter o rádio original e só adicionar a visualização de ré."
+   "rotulo": "Mais barato: retrovisor com tela e câmera de ré",
+   "porque": "Tem o menor preço da lista, R$ 87,50, com nota 4.8 e 158 vendidos. Substitui o retrovisor interno e dispensa painel multimídia.",
+   "ideal_para": "Quem quer só a visualização da ré com o menor investimento possível e não precisa de outros recursos."
   },
   {
-   "id": "58260850770",
-   "rotulo": "Melhor avaliada com câmera",
-   "porque": "Central Multimídia 1 DIN de 7 polegadas com Bluetooth, MP5 e câmera de ré, por R$ 256,00, nota 4.9 e 128 vendidos.",
-   "ideal_para": "Quem tem painel 1 DIN e quer uma central completa com câmera pelo preço médio da lista."
+   "id": "58269262574",
+   "rotulo": "Mais vendida em multimídia barata",
+   "porque": "Custa R$ 170,97, com 509 vendidos e nota 4.8. É a central de 7 polegadas com câmera de ré mais vendida da lista.",
+   "ideal_para": "Quem quer trocar o rádio do carro e ganhar câmera de ré gastando pouco."
+  },
+  {
+   "id": "23094899962",
+   "rotulo": "Kit 2 DIN com câmera e MP5",
+   "porque": "Sai por R$ 218,99, com nota 4.8 e 228 vendidos. Traz tela de 7 polegadas com Bluetooth, USB e SD, além da câmera.",
+   "ideal_para": "Quem quer um kit completo com câmera e reprodução de mídia por um preço ainda contido."
+  },
+  {
+   "id": "23299521915",
+   "rotulo": "Melhor avaliação com tela touch",
+   "porque": "Custa R$ 249,37, com nota 4.9 e 135 vendidos. Inclui CarPlay, Android Auto, Bluetooth, USB e tela full touch.",
+   "ideal_para": "Quem usa o celular no carro e quer espelhamento com a câmera de ré incluída."
   }
  ],
  "como_escolher": [
-  "Veja primeiro se o seu carro tem painel 1 DIN ou 2 DIN, pois isso define qual central cabe no painel.",
-  "Confirme se a tela ou o aparelho tem entrada de câmera de ré (geralmente um conector RCA amarelo) antes de comprar só a câmera.",
-  "Para a câmera, observe o tipo de fixação (placa, borboleta ou embutida) e se o cabo é longo o suficiente para chegar até o porta-malas ou tampa traseira.",
-  "Procure conferir a nota e o número de vendas, mas também as fotos e a descrição do produto para entender o que vem na caixa."
+  "Confirme se o kit é 1 DIN (tela pequena) ou 2 DIN (tela maior), e se cabe no painel do seu carro.",
+  "Veja se a câmera é colorida e se vem com cabo suficiente para chegar do para-choque traseiro até o painel.",
+  "Verifique se o kit tem entrada para câmera de ré e se o modelo aceita o fio de ré do seu veículo.",
+  "Prefira produtos com nota alta e número de vendas maior, pois indicam mais compras e avaliações, mas confira sempre a descrição antes de comprar."
  ],
  "faq": [
   {
-   "q": "Como ligar a câmera de ré ao fio de luz de ré?",
-   "a": "Em geral, o fio positivo da câmera é ligado ao fio da luz de ré do carro, que recebe energia só quando você engata a marcha. Assim a câmera liga automaticamente. Confira no manual do veículo qual fio é o da luz de ré antes de cortar ou emendar qualquer cabo."
+   "q": "Como instalar a câmera de ré sozinho?",
+   "a": "Em geral, você fixa a câmera na placa traseira ou acima dela, passa o cabo pelo acabamento do carro até o painel e liga o fio de ré (o que recebe energia ao engatar a marcha à ré) na tela. Desligue a bateria antes de mexer na fiação e use fusível. Se não tiver experiência com elétrica automotiva, vale pedir ajuda a um instalador."
   },
   {
-   "q": "Preciso de ferramenta especial para instalar?",
-   "a": "Geralmente é preciso chave de fenda, alicate de crimpagem ou conectores, fita isolante, fita de vedação e um multímetro para testar os fios. Para remover painéis internos, pode ser necessário um kit de desmontagem plástica, que evita arranhar o acabamento."
+   "q": "Preciso trocar o rádio do carro para usar a câmera?",
+   "a": "Depende do modelo. O retrovisor com câmera substitui o espelho interno sem trocar o rádio. Já os kits multimídia substituem o rádio original, então é preciso verificar se o tamanho encaixa no painel."
   },
   {
-   "q": "Quais erros comuns devo evitar na instalação?",
-   "a": "Os mais comuns são: não testar a câmera antes de fechar o painel, deixar o cabo preso ou esticado perto de partes móveis, fazer emendas sem isolamento e ligar o positivo em um fio errado. Também evite furar a carroceria sem verificar o que há atrás. Se não se sentir seguro com a parte elétrica, procure um instalador de som automotivo."
+   "q": "Qual erro é mais comum na instalação?",
+   "a": "Um erro comum é cortar ou emendar a fiação original sem isolamento adequado, o que pode causar mau funcionamento. Outro é passar o cabo da câmera perto de fios de alta potência ou deixá-lo solto, sujeito a dobras e danos."
   }
  ],
- "descricao_meta": "Veja como instalar câmera de ré barata, com passo a passo geral, dicas de compatibilidade e opções de R$ 33,90 a R$ 256 para comparar.",
  "slug": "como-instalar-camera-de-re-barata",
  "pergunta": "Como instalar câmera de ré barata?",
  "nicho": "carro",
- "escrito_em": 1795563205,
+ "escrito_em": 1797393859,
  "criado_em": 1795558403
 }

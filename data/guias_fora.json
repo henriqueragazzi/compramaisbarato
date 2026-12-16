@@ -15,6 +15,10 @@
   "para": "/n/presentes/",
   "motivo": "menos de 3 escolhas são o produto pedido"
  },
+ "carregador-veicular-turbo-qual-comprar": {
+  "para": "/guia/carregador-veicular-turbo-bom-e-barato/",
+  "motivo": "duplicado de carregador-veicular-turbo-bom-e-barato"
+ },
  "qual-a-melhor-air-fryer-custo-beneficio": {
   "para": "/guia/air-fryer-boa-e-barata-qual-comprar/",
   "motivo": "duplicado de air-fryer-boa-e-barata-qual-comprar"
@@ -46,10 +50,6 @@
  "central-multimidia-com-carplay-barata-vale-a-pena": {
   "para": "/guia/central-multimidia-com-carplay-qual-comprar/",
   "motivo": "duplicado de central-multimidia-com-carplay-qual-comprar"
- },
- "carregador-veicular-turbo-bom-e-barato": {
-  "para": "/guia/carregador-veicular-turbo-qual-comprar/",
-  "motivo": "duplicado de carregador-veicular-turbo-qual-comprar"
  },
  "qual-a-melhor-fonte-de-agua-para-gato": {
   "para": "/guia/fonte-de-agua-para-gato-vale-a-pena/",
