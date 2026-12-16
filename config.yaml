@@ -75,6 +75,9 @@ nichos:
       - garrafa de água 2 litros
       - escorredor de louça
       - organizador de gaveta
+      - umidificador vulcão
+      - seladora a vácuo
+      - relógio projetor parede
   pet:
     nome: "Pet"
     emoji: "🐾"
@@ -284,6 +287,7 @@ nichos:
       - roupa de academia feminina
       - tênis de corrida
       - vara de pesca carretilha
+      - tênis puma masculino
   bebe:
     nome: "Bebê e criança"
     curto: "Bebê"
