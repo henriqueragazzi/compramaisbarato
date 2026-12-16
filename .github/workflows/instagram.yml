@@ -36,8 +36,9 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - if: steps.check.outputs.ok == 'true'
         run: pip install -q -r requirements.txt
+      # Postagem automática desligada a pedido do Henrique (16/12/2026). Para religar: variável IG_POSTAR=sim no repositório.
       - id: devido
-        if: steps.check.outputs.ok == 'true'
+        if: steps.check.outputs.ok == 'true' && vars.IG_POSTAR == 'sim'
         run: echo "formato=$(python agents/instagram.py --devido | tail -1)" >> $GITHUB_OUTPUT
       - name: ffmpeg (Reels)
         if: steps.devido.outputs.formato == 'reels'
