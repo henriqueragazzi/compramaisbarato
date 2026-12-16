@@ -422,7 +422,7 @@
   "https://www.compramaisbarato.com.br/guia/amigo-secreto-ate-30-reais/": "2026-12-16",
   "https://www.compramaisbarato.com.br/guia/amigo-secreto-ate-50-reais/": "2026-12-16",
   "https://www.compramaisbarato.com.br/guia/qual-arvore-de-natal-comprar-tamanho-e-modelo-ideais/": "2026-12-05",
-  "https://www.compramaisbarato.com.br/guia/melhor-pisca-pisca-de-natal-led-cor-e-tamanho/": "2026-12-05",
+  "https://www.compramaisbarato.com.br/guia/melhor-pisca-pisca-de-natal-led-cor-e-tamanho/": "2026-12-16",
   "https://www.compramaisbarato.com.br/guia/cortina-de-led-de-natal-para-janela-vale-a-pena/": "2026-12-07",
   "https://www.compramaisbarato.com.br/guia/guirlanda-de-natal-para-porta-qual-escolher/": "2026-12-07",
   "https://www.compramaisbarato.com.br/guia/papai-noel-decorativo-qual-comprar/": "2026-12-07",
@@ -1613,9 +1613,9 @@
    "bing_indexadas": 78,
    "google_indexadas": 136,
    "enviadas_bing": 100,
-   "enviadas_google": 7,
+   "enviadas_google": 8,
    "enviadas_indexnow": 30,
-   "obs": "Chrome 'Browser 2' com deviceId novo: 67298b2d-646c-44e5-a2a7-437cee3d1690 (o c38872de... agora se chama 'Browser 1'); logado nos dois painéis. Bing: 78 indexadas (igual a 14/12): raiz, 25 em /guia/, 18 em /c/ e o resto em /p/; nada em /n/; 1 aviso, 11 excluídas. Cota 100 usada toda com Natal/presentes (categorias /c/, guias principais e variações /ate-N-reais/). Google: 136 indexadas (igual; relatório do Google ainda com dados de 10/12); não indexadas 1,09 mil (845 rastreadas mas não indexadas, 122 noindex, 114 404, 7 redirecionamento, 1 canônica, 0 detectadas). 8 guias inspecionados, todos 'não está no Google'; 7 solicitados com confirmação. O 8º (melhor-pisca-pisca-de-natal-led-cor-e-tamanho) ficou sem confirmação porque o Chrome desconectou no meio do pedido; não registrado como enviado. IndexNow: 30 URLs (HTTP 200). Sitemap: 851 páginas importantes."
+   "obs": "Chrome 'Browser 2' com deviceId novo: 67298b2d-646c-44e5-a2a7-437cee3d1690 (o c38872de... agora se chama 'Browser 1'); logado nos dois painéis. Bing: 78 indexadas (igual a 14/12): raiz, 25 em /guia/, 18 em /c/ e o resto em /p/; nada em /n/; 1 aviso, 11 excluídas. Cota 100 usada toda com Natal/presentes (categorias /c/, guias principais e variações /ate-N-reais/). Google: 136 indexadas (igual; relatório do Google ainda com dados de 10/12); não indexadas 1,09 mil (845 rastreadas mas não indexadas, 122 noindex, 114 404, 7 redirecionamento, 1 canônica, 0 detectadas). 8 guias inspecionados, todos 'não está no Google'; 8 solicitados com confirmação, sem aviso de cota. IndexNow: 30 URLs (HTTP 200). Sitemap: 851 páginas importantes."
   }
  ]
 }
