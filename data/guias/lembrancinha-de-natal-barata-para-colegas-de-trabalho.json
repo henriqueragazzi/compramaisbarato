@@ -1,63 +1,58 @@
 {
- "titulo": "Lembrancinha de Natal barata para colegas de trabalho até R$ 25",
- "resposta_curta": "Para lembrancinha de Natal até R$ 25, o kit com 3 fios de luz de fada LED de 1 metro sai por R$ 10,59, tem nota 4,9 e é a opção mais barata com tema natalino. Se quiser algo útil no dia a dia, a Colmeia Organizadora Maison Plus custa R$ 19,90 e também tem nota 4,9. Os produtos desta lista ficam entre R$ 10,59 e R$ 23,99.",
- "intro": "Uma lembrancinha para colegas precisa ser simples, caber no orçamento e agradar pessoas com gostos diferentes. Reunimos opções abaixo de R$ 25 que combinam com o fim de ano ou com o uso no dia a dia. Os critérios são preço, nota e número de vendas informados em cada anúncio.",
+ "titulo": "Lembrancinha de Natal barata para colegas de trabalho até R$ 25 (2026)",
+ "resposta_curta": "Para colegas de trabalho, o Kit 2 Enfeites de Natal Arranjos Natalinos Vasos Decoração (R$ 18,90, nota 4.8) é uma escolha segura e natalina. Se quiser algo mais útil no dia a dia, a Bolsa Térmica para Marmita Portátil 6L (R$ 10,49, nota 4.9) custa pouco e serve para o trabalho. Dá para ficar bem dentro de R$ 25 com qualquer uma das opções.",
+ "intro": "Lembrancinha para colegas precisa ser simples, combinar com o grupo e caber no orçamento. Reunimos opções de decoração natalina e de utilidade prática, todas com preço entre R$ 10 e R$ 19. Escolha pelo perfil da equipe e pela quantidade de pessoas que vai presentear.",
  "escolhas": [
   {
-   "id": "23998199372",
-   "rotulo": "Mais barato e com tema de Natal",
-   "porque": "Custa R$ 10,59 e vem como kit com 3 fios de luz de fada LED de 1 metro, indicados pelo nome para decoração de Natal. Tem nota 4,9 e 1.106 vendidos.",
-   "ideal_para": "Colegas que gostam de decoração ou quem quer um presente natalino sem gastar muito."
+   "id": "41113844681",
+   "rotulo": "Melhor escolha natalina",
+   "porque": "Kit com 2 arranjos natalinos para decoração, nota 4.8 e 2262 vendidos. Fica bem em mesa de trabalho ou em casa e tem clima de Natal.",
+   "ideal_para": "Equipes que gostam de decoração e querem um presente com cara de festa."
   },
   {
-   "id": "23798178107",
-   "rotulo": "Útil no dia a dia",
-   "porque": "Por R$ 19,90, o kit traz organizadores de gavetas e guarda-roupa nos tamanhos P, M, G e GG. Tem nota 4,9 e 3.701 vendidos.",
-   "ideal_para": "Colegas que costumam comentar sobre bagunça em gavetas ou armário."
+   "id": "23198749662",
+   "rotulo": "Mais barato e útil",
+   "porque": "Bolsa térmica para marmita portátil de 6 L, com nota 4.9 e 1604 vendidos. É um presente prático para quem almoça no trabalho ou leva lanche de casa.",
+   "ideal_para": "Colegas que levam marmita e querem algo que usem no dia a dia."
   },
   {
-   "id": "58207663151",
-   "rotulo": "Mais vendido da lista",
-   "porque": "Com 7.171 vendidos e nota 4,8, o kit de formas descartáveis para airfryer custa R$ 19,99 e tem de 50 a 300 unidades, conforme a opção escolhida.",
-   "ideal_para": "Quem usa airfryer em casa e quer um presente prático."
+   "id": "58252605065",
+   "rotulo": "Mais vendido",
+   "porque": "Fio de fada de 2 metros para decoração, nota 4.9 e 12341 vendidos. O anúncio traz opções de 2, 5, 10 ou 20 unidades, então confira a quantidade antes de comprar.",
+   "ideal_para": "Quem quer dar um presente de decoração de Natal para vários colegas e aproveitar a opção de kit maior."
   },
   {
-   "id": "58202325443",
-   "rotulo": "Para quem recebe visitas",
-   "porque": "Por R$ 13,89, traz petisqueiras em formato de barquinha ou canoa, em kits de 5 ou 10 unidades. Tem nota 4,8 e 6.160 vendidos.",
-   "ideal_para": "Colegas que gostam de churrasco, festas ou de receber gente em casa."
-  },
-  {
-   "id": "22591222586",
-   "rotulo": "Para quem gosta de jogos",
-   "porque": "O kit com 2 baralhos dourado 24k e prova d'água sai por R$ 23,99, com nota 4,9 e 1.115 vendidos. É a opção mais próxima do teto de R$ 25.",
-   "ideal_para": "Quem curte jogos de cartas e reuniões com amigos."
+   "id": "22994046086",
+   "rotulo": "Para quem tem iPhone",
+   "porque": "Capinha transparente em TPU, compatível com iPhone 11 a 16, nota 4.9 e 3220 vendidos. Preço de R$ 12,99 deixa a lembrança dentro do orçamento.",
+   "ideal_para": "Presentear colegas que usam iPhone nas linhas 11 a 16. Antes de comprar, confirme o modelo do aparelho."
   }
  ],
  "como_escolher": [
-  "Confira a quantidade de unidades no kit, já que alguns variam de 5 a 10, de 5 a 20 ou de 50 a 300 peças.",
-  "Pense no perfil de cada colega, como decoração, cozinha, jogos ou organização, antes de escolher.",
-  "Some o frete ao preço do produto para ver o valor final e não ultrapassar seu orçamento.",
-  "Prefira itens úteis para quase qualquer pessoa, como de cozinha ou decoração, para reduzir o risco de presente sem uso."
+  "Confirme o número de colegas e divida o orçamento de R$ 25 por pessoa, considerando frete se houver.",
+  "Prefira itens que funcionem para qualquer pessoa, como bolsa térmica ou decoração natalina, em vez de algo muito pessoal.",
+  "Antes de comprar capinha de celular, confirme o modelo do aparelho de cada colega.",
+  "Nos kits com várias quantidades, verifique quantas unidades vêm no pedido para não comprar mais do que precisa.",
+  "Se for presentear em grupo, combine o valor máximo antes para ninguém ficar constrangido."
  ],
  "faq": [
   {
-   "q": "Vale a pena dar o mesmo presente para todos?",
-   "a": "Sim, é a forma mais justa e simples. Um item igual para todos evita comparações e facilita a compra em quantidade."
+   "q": "Quanto gastar em lembrancinha de Natal para colegas?",
+   "a": "Não há regra fixa. Para a maioria dos grupos, valores entre R$ 10 e R$ 25 por pessoa são comuns e fazem sentido em presentes simples."
   },
   {
-   "q": "Como fazer uma lembrancinha barata parecer atenciosa?",
-   "a": "Use uma embalagem simples e acrescente um bilhete curto e educado. Um detalhe pessoal costuma pesar mais que o preço."
+   "q": "Qual lembrancinha é mais segura para o ambiente de trabalho?",
+   "a": "Itens neutros, como decoração natalina ou bolsa térmica, costumam agradar mais, porque não exigem conhecer o gosto de cada pessoa."
   },
   {
-   "q": "Como definir o valor por colega?",
-   "a": "Combine o limite com o grupo antes de comprar, como os R$ 25 do seu orçamento. Manter o mesmo valor para todos evita constrangimentos."
+   "q": "Como evitar erro ao comprar um presente para vários colegas?",
+   "a": "Compare a quantidade do kit com o número de pessoas e confira as especificações do anúncio antes de finalizar a compra."
   }
  ],
- "descricao_meta": "Lembrancinha de Natal barata para colegas de trabalho até R$ 25: opções com fio de luz LED, organizadores, petisqueiras e baralhos, com preço e nota.",
+ "descricao_meta": "Lembrancinha de Natal barata para colegas de trabalho até R$ 25: opções de decoração e utilidades com preço entre R$ 10 e R$ 19.",
  "slug": "lembrancinha-de-natal-barata-para-colegas-de-trabalho",
  "pergunta": "Lembrancinha de Natal barata para colegas de trabalho",
  "nicho": "presentes",
- "escrito_em": 1795721784,
+ "escrito_em": 1797545405,
  "criado_em": 1795721784
 }

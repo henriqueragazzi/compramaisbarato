@@ -15,6 +15,10 @@
   "para": "/n/presentes/",
   "motivo": "menos de 3 escolhas são o produto pedido"
  },
+ "papai-noel-decorativo-bonito-e-barato": {
+  "para": "/guia/papai-noel-decorativo-qual-comprar/",
+  "motivo": "duplicado de papai-noel-decorativo-qual-comprar"
+ },
  "qual-o-melhor-umidificador-de-ar-para-quarto": {
   "para": "/guia/melhor-umidificador-de-ar-para-quarto/",
   "motivo": "duplicado de melhor-umidificador-de-ar-para-quarto"
@@ -27,9 +31,9 @@
   "para": "/guia/air-fryer-boa-e-barata-qual-comprar/",
   "motivo": "duplicado de air-fryer-boa-e-barata-qual-comprar"
  },
- "mop-giratorio-bom-e-barato": {
-  "para": "/guia/qual-o-melhor-mop-giratorio-para-comprar/",
-  "motivo": "duplicado de qual-o-melhor-mop-giratorio-para-comprar"
+ "qual-o-melhor-mop-giratorio-para-comprar": {
+  "para": "/guia/mop-giratorio-bom-e-barato/",
+  "motivo": "duplicado de mop-giratorio-bom-e-barato"
  },
  "capa-de-banco-de-carro-qual-comprar": {
   "para": "/guia/capa-de-banco-de-carro-boa-e-barata/",
@@ -66,9 +70,5 @@
  "qual-o-melhor-jogo-de-lencol-casal-custo-beneficio": {
   "para": "/guia/qual-o-melhor-jogo-de-lencol-casal/",
   "motivo": "duplicado de qual-o-melhor-jogo-de-lencol-casal"
- },
- "papai-noel-decorativo-bonito-e-barato": {
-  "para": "/guia/papai-noel-decorativo-qual-comprar/",
-  "motivo": "duplicado de papai-noel-decorativo-qual-comprar"
  }
 }

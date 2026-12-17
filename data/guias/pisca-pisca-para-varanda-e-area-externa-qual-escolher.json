@@ -1,58 +1,58 @@
 {
- "titulo": "Pisca-pisca para varanda e área externa: qual escolher",
- "resposta_curta": "Para varanda e área externa, a escolha mais segura é o Strobo Pisca Pisca Cordão Natal 500 Leds 50m Prova D'Água Bivolt, na faixa de R$ 299,99, por ser o único da lista com indicação de prova d'água no nome. Se o orçamento for menor, o Cortina de Luz LED Natal 3M Bivolt, por R$ 42,99, é uma opção intermediária, mas confira antes se ela é adequada ao tempo.",
- "intro": "Pisca-pisca para área externa precisa resistir a chuva, umidade e variação de temperatura, por isso vale olhar a proteção indicada antes do preço. Os produtos abaixo vão de opções baratas para ambientes cobertos até um modelo com indicação de prova d'água. A escolha depende de onde ficará instalado e do tamanho do espaço.",
+ "titulo": "Pisca-pisca para varanda e área externa em 2026: qual escolher",
+ "resposta_curta": "Para varanda e área externa, o melhor equilíbrio entre preço e avaliação é o Cascata 400 LEDs de 10m bivolt (110V/220V), com nota 4.9 e R$ 62,97. Se o orçamento for menor, o pisca-pisca de 10m com 100 LEDs sai por R$ 13,99, mas só existe em 127V. A faixa vai de R$ 13,99 a R$ 62,97.",
+ "intro": "Pisca-pisca de varanda precisa de comprimento suficiente para o espaço e de tensão compatível com a tomada da sua casa. Abaixo estão quatro opções da lista com perfis diferentes de preço e uso. Antes de comprar, confira no anúncio se há indicação de grau de proteção contra chuva (IP).",
  "escolhas": [
   {
-   "id": "44667747739",
-   "rotulo": "Melhor para área externa",
-   "porque": "É o único da lista com 'Prova D'Água' no nome, com 500 LEDs e 50 metros de cordão. Tem nota 4.9 e mais de 3.600 unidades vendidas.",
-   "ideal_para": "Varandas grandes, jardins e fachadas que ficam expostas ao tempo."
-  },
-  {
-   "id": "58267468674",
-   "rotulo": "Melhor custo-benefício",
-   "porque": "Tem nota 4.9, mais de 6.500 vendas e preço de R$ 42,99, com bivolt 110V–220V. O nome não informa proteção contra água, então verifique as instruções antes de usar ao ar livre.",
-   "ideal_para": "Varandas cobertas e áreas semiabertas, com quem quer um modelo de cortina por pouco dinheiro."
-  },
-  {
    "id": "22492474605",
-   "rotulo": "Maior quantidade de LEDs",
-   "porque": "Traz 400 LEDs em 10 metros, 8 funções e conexão macho para emendar com outros cordões. Custa R$ 123,99 e tem nota 4.9.",
-   "ideal_para": "Quem quer cobrir muros, grades ou beirais com iluminação mais densa."
+   "rotulo": "Melhor geral",
+   "porque": "Tem 10m, 400 LEDs, 8 funções, bivolt 110V/220V e conexão macho para emendar. Está com nota 4.9 e 4.594 vendidos, e custa R$ 62,97.",
+   "ideal_para": "Varandas maiores ou quem quer cobrir beiral, pergolado ou mais de um lado da casa."
+  },
+  {
+   "id": "19199382343",
+   "rotulo": "Mais vendido",
+   "porque": "É o produto mais vendido da lista, com 11.524 unidades, e tem efeito de cascata com motivos natalinos como estrela, lua e Papai Noel. Custa R$ 31,99, mas a nota é 4.8, a menor entre as opções.",
+   "ideal_para": "Quem quer o efeito de cortina de luz com preço intermediário e segue a escolha de muitos compradores."
+  },
+  {
+   "id": "58221744116",
+   "rotulo": "Cortina de gelo com controle",
+   "porque": "Vem em 5m ou 10m, é bivolt, tem 8 modos e controle no fio, além de conector para emendas. A nota é 4.9 e o preço é R$ 49,78.",
+   "ideal_para": "Quem quer uma cortina de luz presa em grade, toldo ou beiral e prefere controlar os modos pelo fio."
   },
   {
    "id": "43924823754",
    "rotulo": "Mais barato",
-   "porque": "Custa R$ 16,99 e traz 100 LEDs em 10 metros com 8 funções, com nota 4.9. O nome não indica proteção contra água, então use em local coberto.",
-   "ideal_para": "Quem quer testar a decoração em varanda coberta gastando pouco."
+   "porque": "Tem 10m, 100 LEDs, 8 funções e fio transparente, com nota 4.9. Custa R$ 13,99, o menor preço da lista, mas é de 127V.",
+   "ideal_para": "Quem tem orçamento apertado ou uma área menor, desde que a tomada seja de 127V."
   }
  ],
  "como_escolher": [
-  "Confira a indicação de proteção contra água na descrição do produto. Só use em área externa exposta à chuva se o fabricante indicar isso expressamente.",
-  "Calcule o comprimento necessário medindo o espaço, como grades, beirais e janelas, e prefira deixar uma folga.",
-  "Verifique a voltagem (110V, 127V ou bivolt) para a tomada da sua casa antes de comprar.",
-  "Se for usar cordões de vários metros, veja se o produto permite conexão com outros, para não precisar de muitas tomadas.",
-  "Considere um timer ou tomada com temporizador para acender e apagar automaticamente, economizando energia e evitando o uso noturno contínuo."
+  "Confira a tensão da tomada: 127V, 110V ou 220V. Produtos bivolt funcionam nas duas tensões mais comuns, mas um de 127V só deve ser usado em tomada de 127V.",
+  "Procure o grau de proteção (IP) na ficha técnica. Se o anúncio não informar, trate o produto como de uso coberto, como em varanda com teto.",
+  "Calcule o comprimento antes de comprar. Veja quantos metros precisa, some uns 20% de folga e confira o limite de emendas indicado pelo fabricante.",
+  "Escolha o fio pela cor do que aparece: transparente some mais no dia, enquanto verde ou branco combina com a estrutura.",
+  "Fixe com ganchos ou presilhas adequadas, sem pregos que possam furar o fio."
  ],
  "faq": [
   {
-   "q": "Pisca-pisca comum pode ficar do lado de fora?",
-   "a": "Depende do produto. Modelos sem indicação de proteção contra água devem ficar em áreas cobertas, longe da chuva e de respingos. Em caso de dúvida, consulte o fabricante ou a descrição do produto."
+   "q": "Pisca-pisca de Natal pode ficar ligado do lado de fora?",
+   "a": "Depende do grau de proteção do produto. Se a ficha não mostrar IP, o ideal é usar apenas em locais cobertos, como varanda com teto, e não deixar exposto à chuva."
   },
   {
-   "q": "Qual a diferença entre cortina de luz e fio de fada?",
-   "a": "A cortina de luz tem vários fios paralelos, cobrindo uma área maior, como janelas e paredes. O fio de fada é mais fino e serve para contornar superfícies, como corrimãos e vasos."
+   "q": "Quantos metros dá para emendar?",
+   "a": "Isso depende do modelo e de cada fabricante. Veja a indicação no anúncio ou no manual. Em geral, emendar muitos conjuntos aumenta a carga na tomada."
   },
   {
-   "q": "Como evitar erros comuns na instalação?",
-   "a": "Não emende cordões além do limite indicado pelo fabricante, não deixe fios encostados em superfícies quentes e prefira tomadas com proteção. Evite também fixar os fios com pregos ou grampos que possam danificar a fiação."
+   "q": "Vale a pena pagar mais por controle no fio ou mais modos?",
+   "a": "Se você vai deixar a luz ligada sempre no mesmo modo, não faz muita diferença. Controle no fio ajuda quando você quer trocar o efeito sem subir na escada."
   }
  ],
- "descricao_meta": "Pisca-pisca para varanda e área externa: veja opções com e sem prova d'água, preços de R$ 16,99 a R$ 299,99 e dicas para escolher.",
+ "descricao_meta": "Pisca-pisca para varanda e área externa: veja quatro opções de 10m e cortinas bivolt, com preço de R$ 13,99 a R$ 62,97 e dicas de escolha.",
  "slug": "pisca-pisca-para-varanda-e-area-externa-qual-escolher",
  "pergunta": "Pisca-pisca para varanda e área externa: qual escolher",
  "nicho": "natal",
- "escrito_em": 1795721818,
+ "escrito_em": 1797545454,
  "criado_em": 1795721818
 }

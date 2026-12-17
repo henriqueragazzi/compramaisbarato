@@ -1,57 +1,64 @@
 {
- "titulo": "Presente de Natal para sogra até R$ 150: 4 ideias práticas",
- "resposta_curta": "Para uma sogra, o kit de potes de vidro herméticos com tampa de bambu (R$ 72,99, nota 5.0) é uma escolha segura, útil no dia a dia. Se quiser algo menor, a garrafa térmica de 532 ml sai por R$ 28,99. Entre essas opções, a faixa vai de R$ 25,99 a R$ 72,99.",
- "intro": "Presente para sogra costuma ser mais acertado quando é útil e combina com a rotina dela. As opções abaixo ficam bem abaixo do seu limite e cobrem presentes para cozinha, uso diário e decoração.",
+ "titulo": "Presente de Natal para sogra até R$ 150: 5 opções em 2026",
+ "resposta_curta": "Para uma sogra, o Kit Facial Kokeshi Completo 3 Passos (Hidratação e Colágeno) é a escolha mais segura: sai por R$ 69,90, tem nota 4.9 e mais de 13 mil vendas. Se quiser gastar mais perto do teto, o Kit Principia Completo para Peles Sensíveis custa R$ 105,68 e o Kit Skincare Kokeshi de 6 itens, R$ 124,90.",
+ "intro": "Kits de cuidado facial costumam agradar, porque são presentes práticos e fáceis de usar no dia a dia. As opções abaixo ficam dentro de R$ 150 e cada uma serve a um perfil diferente de presente. Vale confirmar o tipo de pele antes de escolher.",
  "escolhas": [
   {
-   "id": "58268747783",
+   "id": "22494941454",
    "rotulo": "Melhor escolha geral",
-   "porque": "Kit de potes de vidro herméticos com tampa de bambu, para mantimentos, grãos e café. Tem nota 5.0 e mais de 2.900 vendas.",
-   "ideal_para": "Quem gosta de cozinha organizada e quer um presente útil."
+   "porque": "Kit de 3 passos com foco em hidratação e colágeno, segundo o nome. Tem nota 4.9 e é um dos mais vendidos da lista, com 13.804 unidades.",
+   "ideal_para": "Quem quer um presente de skincare completo e fácil de usar, sem gastar muito."
+  },
+  {
+   "id": "58257901118",
+   "rotulo": "Mais em conta em skincare",
+   "porque": "Kit com colágeno voltado a hidratação e firmeza, por R$ 59,90 e nota 4.9. É a opção de menor preço nessa linha de cuidado facial.",
+   "ideal_para": "Quem busca um presente simples e barato, mas ainda com cara de cuidado com a pele."
+  },
+  {
+   "id": "23099869803",
+   "rotulo": "Kit mais completo para o rosto",
+   "porque": "Traz sabonete, sérum multicorretivo, hidratante e protetor solar FPS 70, com nota 4.9 e R$ 99,90. Ter os quatro itens num só kit facilita a rotina.",
+   "ideal_para": "Quem quer um kit com etapas variadas de cuidado diário, incluindo proteção solar."
+  },
+  {
+   "id": "23394690451",
+   "rotulo": "Para peles sensíveis",
+   "porque": "Gel de limpeza, creme hidratante e protetor solar FPS 60 pensados para peles sensíveis, com nota 4.9 e R$ 105,68. A proposta é uma rotina básica e suave.",
+   "ideal_para": "Quem sabe que a sogra tem pele sensível ou reage fácil a produtos."
   },
   {
    "id": "58254276264",
-   "rotulo": "Mais barato e com cara de presente",
-   "porque": "Garrafa térmica de 532 ml com alça portátil, sem BPA, com nota 5.0. Fica bem na faixa de presente simples.",
-   "ideal_para": "Quem usa a rua, o trabalho ou a academia no dia a dia."
-  },
-  {
-   "id": "58266410132",
-   "rotulo": "Mais vendido",
-   "porque": "Jogo com 2 peças de tapete antiderrapante para cozinha, tipo passadeira. Tem nota 4.9 e mais de 6.000 vendas.",
-   "ideal_para": "Quem quer um presente prático para a casa, sem arriscar em estilo."
-  },
-  {
-   "id": "15494293737",
-   "rotulo": "Para decorar",
-   "porque": "Cordão de luz tipo fio de fada, com 2 metros e 10 luzes LED, em opções colorida e branco quente. Nota 4.9 e mais de 5.000 vendas.",
-   "ideal_para": "Quem gosta de decorar a casa ou a varanda nas festas de fim de ano."
+   "rotulo": "Presente de baixo custo",
+   "porque": "Garrafa térmica de 532 ml, sem BPA e com alça portátil, por R$ 28,99 e nota 5.0. Não é cosmético, mas é um presente útil e barato para o dia a dia.",
+   "ideal_para": "Quem quer um mimo prático e leve, sem depender do tipo de pele."
   }
  ],
  "como_escolher": [
-  "Pense na rotina da pessoa: cozinha, uso pessoal ou decoração. Presentes que se encaixam no dia a dia costumam ser mais bem recebidos.",
-  "Veja a nota e o número de vendas, mas confira também se o produto descrito combina com o gosto dela.",
-  "Se for presentear junto com outro item, deixe uma parte do orçamento para um cartão ou embalagem simples.",
-  "Evite comprar itens muito específicos (cores ou tamanhos) sem saber a preferência dela; opções neutras são mais seguras."
+  "Confirme se a sogra usa cosméticos e qual é o tipo de pele (seca, oleosa, sensível). Isso evita comprar algo que ela não usa.",
+  "Kits com protetor solar são úteis para uso diário, mas pergunte se ela já tem um de que gosta.",
+  "Verifique a validade do produto e as instruções na embalagem antes de comprar, sobretudo em presentes de skincare.",
+  "Se não tiver certeza sobre a pele, prefira um kit de hidratação básica ou um item sem cosmético, como a garrafa térmica.",
+  "Compare o preço final com o frete e o prazo de entrega, já que a data de Natal está próxima."
  ],
  "faq": [
   {
-   "q": "Qual presente é mais seguro para sogra?",
-   "a": "Itens úteis e neutros, como potes de vidro com tampa ou uma garrafa térmica, costumam agradar mais por servirem no dia a dia."
+   "q": "Vale a pena dar um kit de skincare de presente?",
+   "a": "Sim, desde que você saiba um pouco sobre a pele da pessoa. Kits completos são práticos e agradam quem já tem uma rotina de cuidado. Se ela não usa cosméticos, um item útil como a garrafa térmica pode ser mais adequado."
   },
   {
-   "q": "Vale a pena dar um kit com várias peças?",
-   "a": "Sim, se ela cozinha com frequência. Kits de potes ajudam a organizar despensa, mas confira se o número de peças faz sentido para o espaço dela."
+   "q": "Como saber se um kit é para pele sensível?",
+   "a": "Procure no nome ou na descrição indicações como \"peles sensíveis\". Ainda assim, a melhor forma de ter certeza é perguntar à pessoa ou a alguém próximo que conheça a rotina dela."
   },
   {
-   "q": "Como evitar um presente que fique parado?",
-   "a": "Escolha algo que ela provavelmente já usa, como utensílios de cozinha ou itens de uso pessoal. Se houver dúvida, um presente prático e de tamanho médio costuma ser mais acertado."
+   "q": "Preciso comprar um presente mais caro para a sogra?",
+   "a": "Não necessariamente. Um presente de R$ 60 a R$ 100 bem escolhido costuma ser bem recebido. O mais importante é que ele combine com o gosto e a rotina dela."
   }
  ],
- "descricao_meta": "Presente de Natal para sogra até R$ 150: potes herméticos, garrafa térmica, tapete de cozinha e luz decorativa. Opções úteis e com boa nota.",
+ "descricao_meta": "Presente de Natal para sogra até R$ 150: 5 opções de kits de skincare e mimos práticos, com preço, nota e dicas para escolher em 2026.",
  "slug": "presente-de-natal-para-sogra",
  "pergunta": "Presente de Natal para sogra",
  "nicho": "presentes",
- "escrito_em": 1795721753,
+ "escrito_em": 1797545377,
  "criado_em": 1795721753
 }
