@@ -1,5 +1,5 @@
 {
- "proximo": 97,
+ "proximo": 109,
  "dias": {
   "2026-12-10": [
    {
@@ -1955,6 +1955,250 @@
       "link": "https://s.shopee.com.br/AUwJuySFzZ",
       "n": 96,
       "curto": "Bicicleta Ergométrica Spinning"
+     }
+    ]
+   }
+  ],
+  "2026-12-18": [
+   {
+    "hora": 9,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "18397477770",
+      "nome": "Painel Fundo de decoração tema Natal Em Tecido 2,20x1,70m",
+      "preco": 20.97,
+      "preco_antigo": 69.9,
+      "desconto": 70,
+      "nota": 4.8,
+      "vendas": 1184,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mt40p2bkz4zobd",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "painel-fundo-de-decoracao-tema-natal-em-tecido-2-20x1-70m-18397477770",
+      "link": "https://s.shopee.com.br/3B9jBj6347",
+      "n": 97,
+      "curto": "Painel Fundo Natal"
+     }
+    ]
+   },
+   {
+    "hora": 12,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "20098202552",
+      "nome": "Cadeira Gamer Ergonômica - Escritório, Casa e Universitário com Reclinação e Altura Ajustável-F19",
+      "preco": 499.99,
+      "preco_antigo": 1515.12,
+      "desconto": 67,
+      "nota": 4.8,
+      "vendas": 1008,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mu7744w88r9c6f",
+      "nicho": "moveis",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "cadeira-gamer-ergonomica-escritorio-casa-e-universitario-com-reclinaca-20098202552",
+      "link": "https://s.shopee.com.br/Lpapdu4eS",
+      "n": 98,
+      "curto": "Cadeira Gamer Ergonômica"
+     },
+     {
+      "id": "58220150378",
+      "nome": "Ar Condicionado Split Hi Wall Inverter Midea AI Ecomaster 9.000 Btus Frio 220v R-32",
+      "preco": 2169.0,
+      "preco_antigo": 4016.67,
+      "desconto": 46,
+      "nota": 4.9,
+      "vendas": 648,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mtjxi8x5m2o396",
+      "nicho": "moveis",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "ar-condicionado-split-hi-wall-inverter-midea-ai-ecomaster-9-000-btus-f-58220150378",
+      "link": "https://s.shopee.com.br/9pgbKo27k0",
+      "n": 99,
+      "curto": "Ar Condicionado Split Inverter"
+     },
+     {
+      "id": "22197393717",
+      "nome": "Placa sinalização banheiro Mdf acrílico",
+      "preco": 17.75,
+      "preco_antigo": 30.08,
+      "desconto": 41,
+      "nota": 4.9,
+      "vendas": 595,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mohhynx9k1z92e",
+      "nicho": "moveis",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "placa-sinalizacao-banheiro-mdf-acrilico-22197393717",
+      "link": "https://s.shopee.com.br/3qPR3FEpnG",
+      "n": 100,
+      "curto": "Placa Sinalização Banheiro"
+     },
+     {
+      "id": "58217546788",
+      "nome": "Kit 2 Cadeira Poltrona Para Mesa de Jantar Salão Decoração",
+      "preco": 188.97,
+      "preco_antigo": 629.9,
+      "desconto": 70,
+      "nota": 4.8,
+      "vendas": 392,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mspj7zrwrlz8b0",
+      "nicho": "moveis",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "kit-2-cadeira-poltrona-para-mesa-de-jantar-salao-decoracao-58217546788",
+      "link": "https://s.shopee.com.br/A007U5Ua0O",
+      "n": 101,
+      "curto": "Cadeira Poltrona Mesa Jantar"
+     }
+    ],
+    "nicho": "moveis"
+   },
+   {
+    "hora": 15,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "23398554550",
+      "nome": "Lanterna de Emergência Portátil Recarregável Manual com Dínamo e Alça de Pulso para Camping Trilha Viagem e Doméstico",
+      "preco": 11.8,
+      "preco_antigo": 30.26,
+      "desconto": 61,
+      "nota": 4.9,
+      "vendas": 474,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rauu-mae5qxmbg3o0b7",
+      "nicho": "esporte",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "lanterna-de-emergencia-portatil-recarregavel-manual-com-dinamo-e-alca-23398554550",
+      "link": "https://s.shopee.com.br/8VBKILTBUX",
+      "n": 102,
+      "curto": "Lanterna de Emergência Recarregá"
+     }
+    ]
+   },
+   {
+    "hora": 18,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "23899873017",
+      "nome": "Kit Clareador Diário Hidrabene Protetor - FPS70 + Hidratante Clareador",
+      "preco": 59.9,
+      "preco_antigo": 119.8,
+      "desconto": 50,
+      "nota": 4.9,
+      "vendas": 757,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mvw0dzpt61vm4c",
+      "nicho": "beleza",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "kit-clareador-diario-hidrabene-protetor-fps70-hidratante-clareador-23899873017",
+      "link": "https://s.shopee.com.br/qltAFIMRG",
+      "n": 103,
+      "curto": "Clareador Diário Hidrabene"
+     }
+    ]
+   },
+   {
+    "hora": 20,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "16692338189",
+      "nome": "Jogo de Lençol 400 Fios Micropercal Com Fronha em Ponto Palito",
+      "preco": 15.9,
+      "preco_antigo": 30.0,
+      "desconto": 47,
+      "nota": 4.9,
+      "vendas": 58990,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mo7pypmcmww19c",
+      "nicho": "casa",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "jogo-de-lencol-400-fios-micropercal-com-fronha-em-ponto-palito-16692338189",
+      "link": "https://s.shopee.com.br/2LacBkGCQd",
+      "n": 104,
+      "curto": "Jogo de Lençol Micropercal"
+     },
+     {
+      "id": "23198895893",
+      "nome": "Jogo Sobremesa Taças Bowl 6 a 18 Peças 170ml Vidro Diamond Doce Sorvete Aperitivo Mesa Posta Natal",
+      "preco": 24.97,
+      "preco_antigo": 46.24,
+      "desconto": 46,
+      "nota": 4.8,
+      "vendas": 954,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhjoxvbe1ddu3b",
+      "nicho": "casa",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "jogo-sobremesa-tacas-bowl-6-a-18-pecas-170ml-vidro-diamond-doce-sorvet-23198895893",
+      "link": "https://s.shopee.com.br/AUwOrMfFDr",
+      "n": 105,
+      "curto": "Jogo Taças Sobremesa Vidro"
+     },
+     {
+      "id": "58254700982",
+      "nome": "Espelho LED Retangular 80x50 cm Jateado | Espelho para Banheiro Lavabo Penteadeira",
+      "preco": 136.8,
+      "preco_antigo": 240.0,
+      "desconto": 43,
+      "nota": 4.9,
+      "vendas": 332,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkbhh1jdk5xd0b",
+      "nicho": "casa",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "espelho-led-retangular-80x50-cm-jateado-espelho-para-banheiro-lavabo-p-58254700982",
+      "link": "https://s.shopee.com.br/qltA16pWO",
+      "n": 106,
+      "curto": "Espelho LED Retangular"
+     },
+     {
+      "id": "22898373049",
+      "nome": "Espelho Orgânico 120X50cm e 95x40cm Lapidado Moderno Grande Forms C/ SUPORTE ou LED TOUCH (FORM SUPORTE) OU LED",
+      "preco": 79.99,
+      "preco_antigo": 119.39,
+      "desconto": 33,
+      "nota": 4.9,
+      "vendas": 9546,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mslrmo2fppfq1b",
+      "nicho": "casa",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "espelho-organico-120x50cm-e-95x40cm-lapidado-moderno-grande-forms-c-su-22898373049",
+      "link": "https://s.shopee.com.br/8fUk5HzCJv",
+      "n": 107,
+      "curto": "Espelho Orgânico Lapidado"
+     }
+    ],
+    "nicho": "casa"
+   },
+   {
+    "hora": 22,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "58213230968",
+      "nome": "Mouse Sem Fio Wireless 2.4GHz 1000 DPI USB Plug And Play Notebook PC Computador Windows Mac Linux",
+      "preco": 19.97,
+      "preco_antigo": 39.94,
+      "desconto": 50,
+      "nota": 4.9,
+      "vendas": 348,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mq946t2fs2rkd1",
+      "nicho": "tecnologia",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "mouse-sem-fio-wireless-2-4ghz-1000-dpi-usb-plug-and-play-notebook-pc-c-58213230968",
+      "link": "https://s.shopee.com.br/4qI27ju5N7",
+      "n": 108,
+      "curto": "Mouse Sem Fio"
      }
     ]
    }
