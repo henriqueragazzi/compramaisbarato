@@ -1,9 +1,9 @@
 {
- "rodada": 81,
- "ultima": 1797479344,
- "minutos": 11.3,
+ "rodada": 82,
+ "ultima": 1797491173,
+ "minutos": 12.7,
  "chamadas": 664,
- "erros": 3,
+ "erros": 5,
  "puladas": 0,
  "categorias": {
   "casa": [
