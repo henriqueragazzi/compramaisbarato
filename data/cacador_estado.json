@@ -1,15 +1,15 @@
 {
- "rodada": 80,
- "ultima": 1797469503,
- "minutos": 22.1,
+ "rodada": 81,
+ "ultima": 1797479344,
+ "minutos": 11.3,
  "chamadas": 664,
- "erros": 54,
+ "erros": 3,
  "puladas": 0,
  "categorias": {
   "casa": [
    101220,
-   101163,
    101148,
+   101163,
    101136,
    101224,
    101200,
