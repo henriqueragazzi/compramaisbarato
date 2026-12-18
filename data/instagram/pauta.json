@@ -1,5 +1,5 @@
 {
- "proximo": 109,
+ "proximo": 121,
  "dias": {
   "2026-12-10": [
    {
@@ -2199,6 +2199,250 @@
       "link": "https://s.shopee.com.br/4qI27ju5N7",
       "n": 108,
       "curto": "Mouse Sem Fio"
+     }
+    ]
+   }
+  ],
+  "2026-12-19": [
+   {
+    "hora": 9,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "57569545151",
+      "nome": "Kit 1/2/3/4/5 ALTOMEX Cabo de Carregamento Rápido 1.8m 4 em 1 USB-A USB-C Lightning com Adaptador Duplo, Até 65W/27W",
+      "preco": 23.9,
+      "preco_antigo": 40.51,
+      "desconto": 41,
+      "nota": 4.9,
+      "vendas": 755,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mun68dzwdkap80",
+      "nicho": "tecnologia",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "kit-1-2-3-4-5-altomex-cabo-de-carregamento-rapido-1-8m-4-em-1-usb-a-us-57569545151",
+      "link": "https://s.shopee.com.br/2LaiXyOc33",
+      "n": 109,
+      "curto": "Cabo Carregamento Rápido"
+     }
+    ]
+   },
+   {
+    "hora": 12,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "23094422763",
+      "nome": "Arvore De Natal Tradicional Imperial 1.80cm 2.10cm 1150 a 2450 Galhos Cheia Grande",
+      "preco": 76.25,
+      "preco_antigo": 185.98,
+      "desconto": 59,
+      "nota": 4.9,
+      "vendas": 1480,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mv68gj0xtlogb9",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "arvore-de-natal-tradicional-imperial-1-80cm-2-10cm-1150-a-2450-galhos-23094422763",
+      "link": "https://s.shopee.com.br/9pgifeATR9",
+      "n": 110,
+      "curto": "Árvore de Natal Tradicional"
+     },
+     {
+      "id": "53318329230",
+      "nome": "Kit 101 Bolas de Natal Dourado, Vermelho ou Meio a Meio – Enfeites 3 4 6cm Glitter Fosco Liso + Ponteira Estrela",
+      "preco": 41.76,
+      "preco_antigo": 116.0,
+      "desconto": 64,
+      "nota": 4.9,
+      "vendas": 521,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82594-mth5xg3tx4w6fe",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "kit-101-bolas-de-natal-dourado-vermelho-ou-meio-a-meio-enfeites-3-4-6c-53318329230",
+      "link": "https://s.shopee.com.br/20xs8ggVIs",
+      "n": 111,
+      "curto": "Bolas de Natal"
+     },
+     {
+      "id": "22599666024",
+      "nome": "10 Lembrancinhas Centro de Mesa Urso na Lua MDF Decoração Festa Infantil Unissex Enfeite de Mesa Batizado",
+      "preco": 14.99,
+      "preco_antigo": 33.31,
+      "desconto": 55,
+      "nota": 4.9,
+      "vendas": 361,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258v-mrky52c6zchx7e",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "10-lembrancinhas-centro-de-mesa-urso-na-lua-mdf-decoracao-festa-infant-22599666024",
+      "link": "https://s.shopee.com.br/7fc8ww2RRL",
+      "n": 112,
+      "curto": "Lembrancinha Urso na Lua"
+     },
+     {
+      "id": "23694189901",
+      "nome": "Árvore De Natal Pinheiro 1.2m/1.5m/1.8m/2.1m 577 Galhos Verde Pontas Nevada Luxo Decoração LuvinCo",
+      "preco": 199.9,
+      "preco_antigo": 350.7,
+      "desconto": 43,
+      "nota": 5.0,
+      "vendas": 395,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mswy0rh4cj5x6a",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "arvore-de-natal-pinheiro-1-2m-1-5m-1-8m-2-1m-577-galhos-verde-pontas-n-23694189901",
+      "link": "https://s.shopee.com.br/4B2M8sSfph",
+      "n": 113,
+      "curto": "Árvore de Natal Pinheiro"
+     }
+    ],
+    "nicho": "natal"
+   },
+   {
+    "hora": 15,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "58263936087",
+      "nome": "Liquidificador Britânia 600W 2,1L 3 Velocidades BLQ900A",
+      "preco": 69.9,
+      "preco_antigo": 170.49,
+      "desconto": 59,
+      "nota": 4.9,
+      "vendas": 5852,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258m-muw5n5hfueit58",
+      "nicho": "moveis",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "liquidificador-britania-600w-2-1l-3-velocidades-blq900a-58263936087",
+      "link": "https://s.shopee.com.br/5VXjVWDPbk",
+      "n": 114,
+      "curto": "Liquidificador 3 Velocidades"
+     }
+    ]
+   },
+   {
+    "hora": 18,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "20900552089",
+      "nome": "Cabine LED UV Sun 5 48W Bivolt com Timer Digital e Sensor para Unha em Gel",
+      "preco": 31.89,
+      "preco_antigo": 69.33,
+      "desconto": 54,
+      "nota": 4.9,
+      "vendas": 1153,
+      "imagem": "https://cf.shopee.com.br/file/b7ac10b4ff9e72e864ea414168d6a3b4",
+      "nicho": "beleza",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "cabine-led-uv-sun-5-48w-bivolt-com-timer-digital-e-sensor-para-unha-em-20900552089",
+      "link": "https://s.shopee.com.br/8poBhGc65N",
+      "n": 115,
+      "curto": "Cabine LED UV Unha"
+     }
+    ]
+   },
+   {
+    "hora": 20,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "23398198346",
+      "nome": "Tênis Sapatilha Slip on Masculina Naútica Seca Rápido Praia Pesca",
+      "preco": 54.89,
+      "preco_antigo": 140.74,
+      "desconto": 61,
+      "nota": 4.9,
+      "vendas": 109,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m65hhlagb87k47",
+      "nicho": "esporte",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "tenis-sapatilha-slip-on-masculina-nautica-seca-rapido-praia-pesca-23398198346",
+      "link": "https://s.shopee.com.br/5VXjv71VTg",
+      "n": 116,
+      "curto": "Tênis Slip On Masculino"
+     },
+     {
+      "id": "19903708103",
+      "nome": "Tênis Feminino Trop F1  / Casual Confortável Academia SUPER PROMOÇÃO!!",
+      "preco": 39.99,
+      "preco_antigo": 72.71,
+      "desconto": 45,
+      "nota": 4.9,
+      "vendas": 1015,
+      "imagem": "https://cf.shopee.com.br/file/a121cf1b5f62b471a28943959954b12b",
+      "nicho": "esporte",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "tenis-feminino-trop-f1-casual-confortavel-academia-super-promocao-19903708103",
+      "link": "https://s.shopee.com.br/8VBL55eJ8d",
+      "n": 117,
+      "curto": "Tênis Feminino Casual"
+     },
+     {
+      "id": "20599846985",
+      "nome": "Regata Cropped Feminina Dry Fit Fitness Tecnologia Academia Corrida Ciclista",
+      "preco": 30.6,
+      "preco_antigo": 60.0,
+      "desconto": 49,
+      "nota": 4.9,
+      "vendas": 204,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc6wgrg1929347",
+      "nicho": "esporte",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "regata-cropped-feminina-dry-fit-fitness-tecnologia-academia-corrida-ci-20599846985",
+      "link": "https://s.shopee.com.br/5LEJvkC8n2",
+      "n": 118,
+      "curto": "Regata Cropped Feminina"
+     },
+     {
+      "id": "22094265135",
+      "nome": "Sit-Up de chão, equipamento de exercício de abdômen, com ventosa poderosa-V2--1951",
+      "preco": 34.99,
+      "preco_antigo": 89.72,
+      "desconto": 61,
+      "nota": 4.9,
+      "vendas": 275,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvg-mcj82rnmpob8a3",
+      "nicho": "esporte",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "sit-up-de-chao-equipamento-de-exercicio-de-abdomen-com-ventosa-poderos-22094265135",
+      "link": "https://s.shopee.com.br/2gDYLxuVFq",
+      "n": 119,
+      "curto": "Sit-Up de Chão"
+     }
+    ],
+    "nicho": "esporte"
+   },
+   {
+    "hora": 22,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "19799591732",
+      "nome": "Gaveteiro Organizador Grande Com Gavetas Escritório Banheiro Com Rodas De Chão Plástico Multiuso",
+      "preco": 69.99,
+      "preco_antigo": 199.97,
+      "desconto": 65,
+      "nota": 4.8,
+      "vendas": 602,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mvon7d9s5q81c0",
+      "nicho": "casa",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "gaveteiro-organizador-grande-com-gavetas-escritorio-banheiro-com-rodas-19799591732",
+      "link": "https://s.shopee.com.br/7AfyVDvZ8N",
+      "n": 120,
+      "curto": "Gaveteiro Organizador Grande"
      }
     ]
    }
