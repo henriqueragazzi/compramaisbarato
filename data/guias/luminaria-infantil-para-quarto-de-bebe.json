@@ -1,58 +1,52 @@
 {
- "titulo": "Luminária infantil para quarto de bebê em 2026: 4 opções para escolher",
- "resposta_curta": "Para o quarto de bebê, a Luminária Capivara LED Infantil é a opção mais barata, por R$ 22,90, e a Luminária de Unicórnio de Silicone com sensor touch, por R$ 33,96, combina material de silicone com acionamento por toque. Entre as opções desta lista, os preços vão de R$ 22,90 a R$ 33,96.",
- "intro": "Uma luz noturna suave ajuda a deixar o quarto do bebê mais tranquilo para a troca de fralda e as mamadas da madrugada. Abaixo estão quatro opções com perfis diferentes de preço e uso. Os dados vêm das notas e vendas dos anúncios e do que cada nome descreve.",
+ "titulo": "Luminária infantil para quarto de bebê: 4 opções em 2026",
+ "resposta_curta": "Para o quarto de bebê, o projetor de estrelas Galaxy USB Portátil (R$ 28,55, nota 4.8 e 899 vendidos) é a escolha mais popular e a mais barata da lista. Se quiser algo com cara de decoração, a luminária de borboleta com nome personalizado (R$ 57,19) é uma boa opção. A faixa vai de R$ 28,55 a R$ 69,90.",
+ "intro": "Luminárias infantis para bebê costumam ter luz suave e decoração lúdica. Abaixo estão opções de perfis diferentes, com preço, nota e vendas informados na listagem. Vale comparar o modelo de fixação e o tamanho antes de comprar.",
  "escolhas": [
   {
-   "id": "58215126231",
-   "rotulo": "Mais barata",
-   "porque": "Por R$ 22,90, é a opção de menor preço desta lista. Tem luz noturna em formato de capivara e funciona com 3 pilhas LR44, nota 4.9.",
-   "ideal_para": "Quem quer uma luz de cabeceira simples gastando pouco."
-  },
-  {
-   "id": "18399869541",
-   "rotulo": "Silicone com sensor touch",
-   "porque": "Por R$ 33,96, é feita em silicone e acende com sensor touch, nota 4.9 e 155 vendas. O nome do anúncio menciona uso com bebê e quarto infantil.",
-   "ideal_para": "Pais que preferem um acionamento por toque e um modelo de material macio."
-  },
-  {
    "id": "58256945357",
-   "rotulo": "Projeção de estrelas",
-   "porque": "Projeta estrelas pelo teto e parede, é portátil e recarregável por USB, por R$ 26,76. Tem nota 4.8 e 568 vendas.",
-   "ideal_para": "Quem quer um ambiente escuro e estrelado sem usar lâmpada no teto."
+   "rotulo": "Mais vendida e mais barata",
+   "porque": "Projetor de estrelas com entrada USB e formato portátil, com nota 4.8 e 899 vendidos. Custa R$ 28,55, o menor preço entre as opções.",
+   "ideal_para": "Quem quer uma luz noturna simples e de baixo custo para o quarto do bebê."
   },
   {
-   "id": "23598219480",
-   "rotulo": "Mais vendida da lista",
-   "porque": "Abajur de cristal acrílico com LED, por R$ 29,90, nota 4.9 e 790 vendas, o maior número de vendas desta lista. Tem formato de lua e flor.",
-   "ideal_para": "Quem quer um abajur decorativo para a cabeceira ou para a mesa de troca."
+   "id": "41111772883",
+   "rotulo": "Personalizada com nome",
+   "porque": "Borboleta com LED de 16 cores e possibilidade de incluir o nome do bebê, nota 4.9. Por R$ 57,19, funciona bem como decoração e como presente de batizado.",
+   "ideal_para": "Quem busca um item personalizado para decorar o quarto ou presentear."
+  },
+  {
+   "id": "20045666194",
+   "rotulo": "Decoração de teto",
+   "porque": "Luminária pendente em formato de borboleta, na cor branca, com nota 4.9 e 334 vendidos. Custa R$ 69,90 e é a opção mais vendida da lista.",
+   "ideal_para": "Quem quer um item decorativo de teto para o quarto de bebê e não se incomoda com a instalação."
   }
  ],
  "como_escolher": [
-  "Confira se o acionamento (botão, toque ou USB) é fácil de usar no escuro, sem ter de procurar o interruptor.",
-  "Prefira luz de baixa intensidade e cor quente ou suave para não atrapalhar o sono.",
-  "Posicione a luminária fora do alcance do bebê, com fio e pilhas inacessíveis.",
-  "Veja se a fonte de energia (pilhas ou USB) combina com a rotina da casa para não ficar sem luz no meio da noite.",
-  "Em modelos com pilhas pequenas, como a LR44, troque-as com frequência e guarde-as longe de crianças."
+  "Prefira luz suave e de baixa intensidade para não atrapalhar o sono do bebê.",
+  "Posicione a luminária fora do alcance das mãos e longe de cabos ou fios.",
+  "Projetores de estrelas são práticos para mudar de lugar, mas exigem superfície plana e parede livre.",
+  "Luminárias pendentes de teto exigem fixação; confirme se o local permite a instalação.",
+  "Se o bebê for crescer no mesmo quarto, pense em peças que sirvam também para a fase infantil."
  ],
  "faq": [
   {
-   "q": "Pilhas de luminária infantil são perigosas para bebês?",
-   "a": "Pilhas tipo botão, como a LR44, podem ser engolidas e causar sérios danos. Mantenha o compartimento fechado com fita ou parafuso e guarde pilhas reservas fora do alcance do bebê."
+   "q": "Qual luminária é melhor para o quarto de bebê?",
+   "a": "Depende do uso. Para uma luz noturna simples, o projetor de estrelas por R$ 28,55 é uma boa opção. Para decoração, a borboleta personalizada (R$ 57,19) ou a pendente (R$ 69,90) atendem melhor."
   },
   {
-   "q": "Qual luz é melhor para o quarto de bebê à noite?",
-   "a": "Em geral, luzes fracas e de cor quente ou suave são mais confortáveis para a madrugada do que luzes brancas e fortes. Vale testar a intensidade no próprio quarto antes de decidir."
+   "q": "Vale a pena comprar luminária personalizada com nome?",
+   "a": "Se a ideia é presentear ou decorar com o nome do bebê, sim. Confirme na descrição do anúncio como o nome é feito antes de comprar."
   },
   {
-   "q": "Luminária de projeção serve como luz principal do quarto?",
-   "a": "Não costuma ser. Modelos de projeção criam pontos de luz no teto e nas paredes, o que ajuda como luz de apoio. Para trocar fraldas, ter uma luz de cabeceira ou de mesa costuma ser mais prático."
+   "q": "Onde posicionar a luminária no quarto do bebê?",
+   "a": "Coloque em local seguro, fora do alcance do bebê, longe de cortinas e de cabos soltos. Luz de mesa ou cabeceira funciona para iluminar sem ofuscar."
   }
  ],
- "descricao_meta": "Luminárias infantis para quarto de bebê: opções de R$ 22,90 a R$ 33,96 com silicone, sensor touch e projeção de estrelas. Veja como escolher.",
+ "descricao_meta": "Luminárias infantis para quarto de bebê: projetor de estrelas a partir de R$ 28,55, borboleta personalizada e opções de mesa e teto.",
  "slug": "luminaria-infantil-para-quarto-de-bebe",
  "pergunta": "Luminária infantil para quarto de bebê",
  "nicho": "bebe",
- "escrito_em": 1796726264,
+ "escrito_em": 1797631554,
  "criado_em": 1796726264
 }
