@@ -1,5 +1,5 @@
 {
- "proximo": 133,
+ "proximo": 145,
  "dias": {
   "2026-12-10": [
    {
@@ -2687,6 +2687,250 @@
       "link": "https://s.shopee.com.br/5qAcvFxyWX",
       "n": 132,
       "curto": "Carregador Tipo C Turbo"
+     }
+    ]
+   }
+  ],
+  "2026-12-21": [
+   {
+    "hora": 9,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "41050642856",
+      "nome": "Cortina Blackout em Tecido Corta Luz Blecaute Grosso",
+      "preco": 72.1,
+      "preco_antigo": 212.06,
+      "desconto": 66,
+      "nota": 4.8,
+      "vendas": 831,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mqrlgqrx8vsxa5",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "cortina-blackout-em-tecido-corta-luz-blecaute-grosso-41050642856",
+      "link": "https://s.shopee.com.br/8AYWHzQKYX",
+      "n": 133,
+      "curto": "Cortina Blackout"
+     }
+    ]
+   },
+   {
+    "hora": 12,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "58265636617",
+      "nome": "Avental Personalizado com Logo Um ou mais Unidades  Empresas Restaurantes Buffet e Eventos",
+      "preco": 31.9,
+      "preco_antigo": 79.75,
+      "desconto": 60,
+      "nota": 4.8,
+      "vendas": 174,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mswprsw6h69x80",
+      "nicho": "presentes",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "avental-personalizado-com-logo-um-ou-mais-unidades-empresas-restaurant-58265636617",
+      "link": "https://s.shopee.com.br/9V3sH0PL28",
+      "n": 134,
+      "curto": "Avental Personalizado"
+     },
+     {
+      "id": "58269401423",
+      "nome": "Conjunto 6 Taças Base Esfera Sphere Let's Eat It Vinho Champagne",
+      "preco": 158.9,
+      "preco_antigo": 269.32,
+      "desconto": 41,
+      "nota": 4.9,
+      "vendas": 802,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mvai5mo2qcjk27",
+      "nicho": "presentes",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "conjunto-6-tacas-base-esfera-sphere-let-s-eat-it-vinho-champagne-58269401423",
+      "link": "https://s.shopee.com.br/7VIntJK9je",
+      "n": 135,
+      "curto": "Conjunto Taças Esfera"
+     },
+     {
+      "id": "21699558302",
+      "nome": "Jogo 15 Caneca Porcelana Frases Gratidao Xícara Chá Personalizada 120ml",
+      "preco": 125.44,
+      "preco_antigo": 256.0,
+      "desconto": 51,
+      "nota": 4.9,
+      "vendas": 226,
+      "imagem": "https://cf.shopee.com.br/file/br-11134211-7r98o-m5wrzi4zzwxxa9",
+      "nicho": "presentes",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "jogo-15-caneca-porcelana-frases-gratidao-xicara-cha-personalizada-120m-21699558302",
+      "link": "https://s.shopee.com.br/2LahjLuLtn",
+      "n": 136,
+      "curto": "Caneca Porcelana Frases"
+     },
+     {
+      "id": "51201924159",
+      "nome": "Caixa de Som Amplificada 2000W Philco PCX10101 Flash Lights e Full Led",
+      "preco": 989.0,
+      "preco_antigo": 1798.18,
+      "desconto": 45,
+      "nota": 4.9,
+      "vendas": 110,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhclrutjxipx10",
+      "nicho": "presentes",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "caixa-de-som-amplificada-2000w-philco-pcx10101-flash-lights-e-full-led-51201924159",
+      "link": "https://s.shopee.com.br/7fcEVFOoxy",
+      "n": 137,
+      "curto": "Caixa de Som Amplificada"
+     }
+    ],
+    "nicho": "presentes"
+   },
+   {
+    "hora": 15,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "58211442575",
+      "nome": "Deo Colônia Kaiak Miniatura Masculino 25ml",
+      "preco": 33.1,
+      "preco_antigo": 66.2,
+      "desconto": 50,
+      "nota": 5.0,
+      "vendas": 1561,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pk-mopv3g8qnk7h17",
+      "nicho": "beleza",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "deo-colonia-kaiak-miniatura-masculino-25ml-58211442575",
+      "link": "https://s.shopee.com.br/4fye6yIzyM",
+      "n": 138,
+      "curto": "Deo Colônia Masculino"
+     }
+    ]
+   },
+   {
+    "hora": 18,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "58265431253",
+      "nome": "KIT 5 TOP REGATA SEM BOJO POLIAMIDA FITNESS CONFORTAVEL SUTIÃ SEM COSTURA",
+      "preco": 27.34,
+      "preco_antigo": 55.8,
+      "desconto": 51,
+      "nota": 4.7,
+      "vendas": 194,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mwubh4ui1ddsc9",
+      "nicho": "esporte",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "kit-5-top-feminino-alca-reforcada-sem-costura-poliamida-academia-top-n-58265431253",
+      "link": "https://s.shopee.com.br/8fUlHOUWxq",
+      "n": 139,
+      "curto": "Top Regata Fitness"
+     }
+    ]
+   },
+   {
+    "hora": 20,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "40660405291",
+      "nome": "Bebê Pano Macio Livro De Alto Contraste Preto & Branco Do Sensorial Barriga Tempo Brinquedos Para Crianças Infantis",
+      "preco": 12.97,
+      "preco_antigo": 36.03,
+      "desconto": 64,
+      "nota": 5.0,
+      "vendas": 529,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134301-7rdvu-ly39fqgs83sy74",
+      "nicho": "bebe",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "bebe-pano-macio-livro-de-alto-contraste-preto-branco-do-sensorial-barr-40660405291",
+      "link": "https://s.shopee.com.br/4LLm7W5Q0Z",
+      "n": 140,
+      "curto": "Livro Sensorial Bebê"
+     },
+     {
+      "id": "22598216101",
+      "nome": "3 pçs Kit Prato com Talher Silicone Introdução Alimentar Bebê",
+      "preco": 28.99,
+      "preco_antigo": 63.02,
+      "desconto": 54,
+      "nota": 4.9,
+      "vendas": 297,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rceq-m6e9v7cyt6nv06",
+      "nicho": "bebe",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "3-pcs-kit-prato-com-talher-silicone-introducao-alimentar-bebe-22598216101",
+      "link": "https://s.shopee.com.br/3g65KIcp2x",
+      "n": 141,
+      "curto": "Prato com Talher Silicone"
+     },
+     {
+      "id": "58221120545",
+      "nome": "Garrafa Térmica De Água infantil 350/800 ML com Alça Copo em aço inox Mantém Gelado 24 Horas/NÃO PERSONALIZA",
+      "preco": 38.98,
+      "preco_antigo": 79.55,
+      "desconto": 51,
+      "nota": 4.8,
+      "vendas": 353,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mumad35n2oldb0",
+      "nicho": "bebe",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "garrafa-termica-de-agua-infantil-350-800-ml-com-alca-copo-em-aco-inox-58221120545",
+      "link": "https://s.shopee.com.br/3Vmh8U1Bkg",
+      "n": 142,
+      "curto": "Garrafa Térmica Infantil"
+     },
+     {
+      "id": "23399669193",
+      "nome": "Kit 20x Moldes de Desenho Montessori Stencils Madeira Mdf para Pintura Infantil",
+      "preco": 15.9,
+      "preco_antigo": 30.0,
+      "desconto": 47,
+      "nota": 4.9,
+      "vendas": 275,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mscuw6bfe8zqce",
+      "nicho": "bebe",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "kit-20x-moldes-de-desenho-montessori-stencils-madeira-mdf-para-pintura-23399669193",
+      "link": "https://s.shopee.com.br/W93m6dS5F",
+      "n": 143,
+      "curto": "Moldes de Desenho Montessori"
+     }
+    ],
+    "nicho": "bebe"
+   },
+   {
+    "hora": 22,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "58267356859",
+      "nome": "Almofada Pet Impermeavel Acquablock Bicho com Luxo | KARSTEN DECOR",
+      "preco": 56.0,
+      "preco_antigo": 112.0,
+      "desconto": 50,
+      "nota": 5.0,
+      "vendas": 206,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mvrmnhlnvawx40",
+      "nicho": "pet",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "almofada-pet-impermeavel-acquablock-bicho-com-luxo-karsten-decor-58267356859",
+      "link": "https://s.shopee.com.br/80F8I47lcA",
+      "n": 144,
+      "curto": "Almofada Pet Impermeável"
      }
     ]
    }
