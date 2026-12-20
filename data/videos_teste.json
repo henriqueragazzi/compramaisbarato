@@ -322,5 +322,23 @@
   "id": "58206612939",
   "nome": "Body Splash Ameixa Negra",
   "variante": "musica"
+ },
+ {
+  "data": "2026-12-20",
+  "id": "22194260861",
+  "nome": "Cortina Blackout",
+  "variante": "narracao"
+ },
+ {
+  "data": "2026-12-20",
+  "id": "23398554550",
+  "nome": "Lanterna de Emergência",
+  "variante": "narracao"
+ },
+ {
+  "data": "2026-12-20",
+  "id": "43466532593",
+  "nome": "Espelho Quadrado LED",
+  "variante": "musica"
  }
 ]
