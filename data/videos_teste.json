@@ -358,5 +358,23 @@
   "id": "41050642856",
   "nome": "Cortina Blackout",
   "variante": "musica"
+ },
+ {
+  "data": "2026-12-22",
+  "id": "23194373016",
+  "nome": "Painel Fundo Fotográfico Natal",
+  "variante": "narracao"
+ },
+ {
+  "data": "2026-12-22",
+  "id": "52067735546",
+  "nome": "Balcão de Cozinha",
+  "variante": "narracao"
+ },
+ {
+  "data": "2026-12-22",
+  "id": "58267046460",
+  "nome": "Relógio Inteligente Esportivo",
+  "variante": "musica"
  }
 ]
