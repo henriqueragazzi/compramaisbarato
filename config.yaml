@@ -14,7 +14,7 @@ site:
     Facebook: "https://www.facebook.com/profile.php?id=61597211052753"
     Bluesky: "https://bsky.app/profile/compramaisbarato.bsky.social"
   email_contato: ""    # e-mail público de suporte (exigido pela OpenAI para o app)
-  app_url: "https://compramaisbarato-app.henrique-ragazzi.workers.dev"          # endereço do app (servidor do ChatGPT), preenchido quando ele estiver no ar
+  app_url: "https://app.compramaisbarato.com.br"          # endereço do app (servidor do ChatGPT), preenchido quando ele estiver no ar
   indexnow: "6f6a5c839387da3290c5b73aa7e762bd"   # chave pública do IndexNow (fica visível no site, não é senha)
 
 # Filtros de qualidade do Caçador (produto ruim não entra no site)

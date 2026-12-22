@@ -3,7 +3,7 @@
   "mcpServers": {
     "achados-cmb": {
       "type": "streamable-http",
-      "url": "https://compramaisbarato-app.henrique-ragazzi.workers.dev/achados/mcp"
+      "url": "https://app.compramaisbarato.com.br/achados/mcp"
     }
   }
 }
