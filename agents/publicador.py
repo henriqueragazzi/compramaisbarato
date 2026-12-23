@@ -491,7 +491,7 @@ def rodar(indexnow=False):
         "nichos": {k: {"nome": n["nome"]} for k, n in nichos.items()},
         "produtos": [{"id": p["id"], "nome": p["nome"], "preco": p["preco"], "a_partir": bool(p.get("a_partir")),
                       "nota": p["nota"], "vendas": p["vendas"], "imagem": p["imagem"], "nicho": p["nicho"],
-                      "slug": p["slug"], "link": p["link"], "palavras": " ".join(p.get("palavras", [])),
+                      "slug": p["slug"], "link": p["link"], "link_produto": p.get("link_produto", ""), "palavras": " ".join(p.get("palavras", [])),
                       "score": p["score"]} for p in todos],
         "guias": [{"slug": g["slug"], "titulo": g["titulo"], "pergunta": g["pergunta"], "nicho": g["nicho"],
                    "resposta_curta": g["resposta_curta"],

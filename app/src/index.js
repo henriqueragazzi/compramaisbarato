@@ -440,6 +440,44 @@ function motivoRobo(req, origem) {
 }
 function ehRobo(req, origem) { return motivoRobo(req, origem) !== ""; }
 
+
+// Link curto da Shopee com sub_id = origem do clique (chatgpt, claude, site, instagram...),
+// para a comissão aparecer separada por canal no painel de afiliados. Gerado na hora do
+// clique e guardado em cache por 7 dias por produto+origem; qualquer falha cai no link
+// padrão do catálogo, para nunca travar a ida para a Shopee.
+async function linkComSubId(env, ctx, urlProduto, origem) {
+  const cred = credShopee(env);
+  if (!cred || !urlProduto) return "";
+  const chave = new Request(`https://cache.interno/subid?o=${origem}&u=${encodeURIComponent(urlProduto)}`);
+  try {
+    const c = await caches.default.match(chave);
+    if (c) return (await c.text()) || "";
+  } catch {}
+  try {
+    const corpo = JSON.stringify({
+      query: "mutation($url:String!,$subs:[String!]){generateShortLink(input:{originUrl:$url,subIds:$subs}){shortLink}}",
+      variables: { url: urlProduto, subs: [origem] },
+    });
+    const ts = Math.floor(Date.now() / 1000);
+    const assinatura = await sha256hex(`${cred.id}${ts}${corpo}${cred.secret}`);
+    const r = await fetch("https://open-api.affiliate.shopee.com.br/graphql", {
+      method: "POST", body: corpo, signal: AbortSignal.timeout(4000),
+      headers: { "Content-Type": "application/json", Authorization: `SHA256 Credential=${cred.id}, Timestamp=${ts}, Signature=${assinatura}` },
+    });
+    const d = await r.json();
+    const curto = d?.data?.generateShortLink?.shortLink || "";
+    if (!/^https:\/\/s\.shopee\.com\.br\/[A-Za-z0-9]{4,24}$/.test(curto)) {
+      await anotarDebug(env, `sub_id ${origem}: sem shortLink (${JSON.stringify(d.errors || d).slice(0, 160)})`);
+      return "";
+    }
+    ctx.waitUntil(caches.default.put(chave, new Response(curto, { headers: { "Cache-Control": "max-age=604800" } })).catch(() => {}));
+    return curto;
+  } catch (e) {
+    await anotarDebug(env, `sub_id ${origem}: ${String(e).slice(0, 160)}`);
+    return "";
+  }
+}
+
 // ---------------------------------------------------------------- clique e estatísticas
 async function clique(req, env, ctx, id) {
   const url = new URL(req.url);
@@ -447,19 +485,27 @@ async function clique(req, env, ctx, id) {
   const origem = [...ASSISTENTES, "site", "telegram", "whatsapp", "pinterest", "instagram", "tiktok", "facebook", "email", "bluesky"].includes(o) ? o : "outro";
   // qual parte da página foi clicada (foto, título, preço, nota, botão...), para saber o que vende
   const e = (url.searchParams.get("e") || "").replace(/[^a-z0-9-]/g, "").slice(0, 20);
+  const motivo = motivoRobo(req, origem);
+  const robo = motivo !== "";
   let destino = env.SITE_URL;
   try {
     const cat = await catalogo(env);
     const codigo = (url.searchParams.get("c") || "").match(/^[A-Za-z0-9]{4,24}$/)?.[0];
-    if (id === "cupons") destino = cat.links?.cupons || "https://shopee.com.br/";
-    else if (/^s\d+$/.test(id) && codigo) destino = `https://s.shopee.com.br/${codigo}`; // produto buscado ao vivo
+    if (id === "cupons") {
+      destino = cat.links?.cupons || "https://shopee.com.br/";
+      if (!robo && origem !== "outro") destino = (await linkComSubId(env, ctx, "https://shopee.com.br/", origem)) || destino;
+    } else if (/^s\d+$/.test(id) && codigo) destino = `https://s.shopee.com.br/${codigo}`; // produto buscado ao vivo
     else {
       const p = cat.produtos.find((x) => x.id === id);
-      if (p) destino = p.link;
+      if (p) {
+        destino = p.link;
+        // sub_id por origem: só para clique humano com origem conhecida e URL do produto no catálogo
+        if (!robo && origem !== "outro" && p.link_produto) {
+          destino = (await linkComSubId(env, ctx, p.link_produto, origem)) || destino;
+        }
+      }
     }
   } catch {}
-  const motivo = motivoRobo(req, origem);
-  const robo = motivo !== "";
   await contar(env, ctx, robo ? "clique_robo" : "clique", origem, [id]);
   if (robo) await contar(env, ctx, "robo_motivo", motivo, [origem]);
   if (e && !robo) await contar(env, ctx, "elemento", e, [id]);
