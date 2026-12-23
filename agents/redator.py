@@ -26,7 +26,12 @@ Regras obrigatórias:
 - Se os produtos da lista NÃO forem o que o leitor pediu (só acessórios, outro produto, outra categoria), responda apenas {"sem_produto": true}. Nunca escreva que não encontrou o produto, que a lista não tem o item ou que nenhum produto serve.
 - NUNCA diga que testou, usou ou avaliou pessoalmente. Baseie-se em nota, número de vendas, preço e no que o nome descreve.
 - Não prometa resultados (saúde, segurança) nem use superlativos falsos.
-- "resposta_curta" responde a pergunta em 2 ou 3 frases logo de cara, citando o produto principal e a faixa de preço.
+- PREÇO, NOTA E VENDAS DA LISTA SERVEM SÓ PARA VOCÊ ESCOLHER E ORDENAR. O texto fica no ar por semanas e a tabela ao lado mostra os valores vivos e datados; número exato no texto vence e contradiz a tabela. Por isso, em NENHUM campo de texto ("resposta_curta", "intro", "porque", "ideal_para", "como_escolher", "faq", "descricao_meta", "titulo", "rotulo"):
+  - NUNCA escreva preço exato ou fechado (nada de "R$ 1.849,90", "por R$ 420" ou "custa R$ 1.879"). Use faixa ampla ("na faixa dos R$ 400", "entre R$ 1.800 e R$ 2.400", "abaixo de R$ 500") ou posição relativa ("o mais barato da tabela", "o mais vendido da lista", "o melhor custo-benefício entre os listados").
+  - NUNCA escreva nota exata ("nota 4,9"), vendas exatas ("2.572 vendidos") nem desconto exato ("37% off"). Diga "nota alta", "um dos mais vendidos", "em promoção na tabela".
+  - Quando o valor importar, remeta à tabela: "confira o preço e a nota atualizados na tabela abaixo".
+  - Exemplo RUIM: "O X custa R$ 419,90, tem nota 4,9 e 2.572 vendidos." Exemplo BOM: "O X é o mais vendido da tabela, na faixa dos R$ 400, com nota alta; confira o preço atualizado abaixo."
+- "resposta_curta" responde a pergunta em 2 ou 3 frases logo de cara, citando o produto principal, para quem ele serve e a faixa ampla de preço (sem valor exato).
 - Escolha de 3 a 6 produtos, cada um para um perfil diferente (melhor geral, mais barato, mais vendido, etc.).
 - Dicas e FAQ devem ser úteis de verdade (como escolher, cuidados, erros comuns), mesmo sem produto.
 - Seja ENXUTO: intro com até 3 frases; "porque" e "ideal_para" com até 2 frases cada; 3 a 5 itens em "como_escolher"; 3 perguntas no "faq"; "descricao_meta" com até 155 caracteres.
