@@ -78,6 +78,10 @@ nichos:
       - umidificador vulcão
       - seladora a vácuo
       - relógio projetor parede
+      - porta filtro 51mm
+      - tira manchas roupa
+      - água sanitária
+      - vaso decorativo cerâmica
   pet:
     nome: "Pet"
     emoji: "🐾"
@@ -140,6 +144,7 @@ nichos:
       - capa de chuva moto
       - pneu carro
       - pneu aro 13
+      - pneu aro 14
   presentes:
     nome: "Presentes"
     emoji: "🎁"
@@ -174,6 +179,7 @@ nichos:
       - violão eletroacústico
       - vestido de noiva
       - sandália rasteira feminina
+      - violão folk elétrico
 
   beleza:
     nome: "Beleza e perfumaria"
