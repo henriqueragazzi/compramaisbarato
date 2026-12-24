@@ -447,11 +447,18 @@ function ehRobo(req, origem) { return motivoRobo(req, origem) !== ""; }
 // padrão do catálogo, para nunca travar a ida para a Shopee.
 async function linkComSubId(env, ctx, urlProduto, origem) {
   const cred = credShopee(env);
-  if (!cred || !urlProduto) return "";
+  if (!cred || !urlProduto) {
+    ctx.waitUntil(anotarDebug(env, `sub_id ${origem}: sem credencial Shopee ou sem URL do produto (fallback link do catálogo)`));
+    return "";
+  }
   const chave = new Request(`https://cache.interno/subid?o=${origem}&u=${encodeURIComponent(urlProduto)}`);
   try {
     const c = await caches.default.match(chave);
-    if (c) return (await c.text()) || "";
+    if (c) {
+      const emCache = (await c.text()) || "";
+      if (emCache) ctx.waitUntil(anotarDebug(env, `sub_id ${origem}: ok (cache)`));
+      return emCache;
+    }
   } catch {}
   try {
     const corpo = JSON.stringify({
@@ -471,6 +478,7 @@ async function linkComSubId(env, ctx, urlProduto, origem) {
       return "";
     }
     ctx.waitUntil(caches.default.put(chave, new Response(curto, { headers: { "Cache-Control": "max-age=604800" } })).catch(() => {}));
+    ctx.waitUntil(anotarDebug(env, `sub_id ${origem}: ok (gerado)`));
     return curto;
   } catch (e) {
     await anotarDebug(env, `sub_id ${origem}: ${String(e).slice(0, 160)}`);
@@ -494,6 +502,7 @@ async function clique(req, env, ctx, id) {
     if (id === "cupons") {
       destino = cat.links?.cupons || "https://shopee.com.br/";
       if (!robo && origem !== "outro") destino = (await linkComSubId(env, ctx, "https://shopee.com.br/", origem)) || destino;
+      else ctx.waitUntil(anotarDebug(env, `sub_id ${origem}: pulado nos cupons (${robo ? "filtro anti-robô: " + motivo : "origem desconhecida"})`));
     } else if (/^s\d+$/.test(id) && codigo) destino = `https://s.shopee.com.br/${codigo}`; // produto buscado ao vivo
     else {
       const p = cat.produtos.find((x) => x.id === id);
@@ -502,6 +511,8 @@ async function clique(req, env, ctx, id) {
         // sub_id por origem: só para clique humano com origem conhecida e URL do produto no catálogo
         if (!robo && origem !== "outro" && p.link_produto) {
           destino = (await linkComSubId(env, ctx, p.link_produto, origem)) || destino;
+        } else {
+          ctx.waitUntil(anotarDebug(env, `sub_id ${origem}: pulado (${robo ? "filtro anti-robô: " + motivo : origem === "outro" ? "origem desconhecida" : "produto sem link_produto no catálogo"})`));
         }
       }
     }
