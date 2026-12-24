@@ -1,9 +1,9 @@
 {
- "rodada": 124,
- "ultima": 1798094278,
- "minutos": 13.0,
+ "rodada": 125,
+ "ultima": 1798107415,
+ "minutos": 21.3,
  "chamadas": 680,
- "erros": 5,
+ "erros": 37,
  "puladas": 0,
  "categorias": {
   "casa": [
@@ -19,8 +19,8 @@
   "moveis": [
    100181,
    101173,
-   101169,
    101170,
+   101169,
    101174,
    101156,
    101219,
