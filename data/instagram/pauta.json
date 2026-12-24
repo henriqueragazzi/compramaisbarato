@@ -1,5 +1,5 @@
 {
- "proximo": 181,
+ "proximo": 193,
  "dias": {
   "2026-12-10": [
    {
@@ -3663,6 +3663,250 @@
       "link": "https://s.shopee.com.br/9fNNzrcnSz",
       "n": 180,
       "curto": "Power Bank com Tela LED"
+     }
+    ]
+   }
+  ],
+  "2026-12-25": [
+   {
+    "hora": 9,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "23715973541",
+      "nome": "Kit de Cabeceira Completa Estofada Auto Colante Para Cama de Solteiro Casal Queen e King",
+      "preco": 28.6,
+      "preco_antigo": 89.38,
+      "desconto": 68,
+      "nota": 4.8,
+      "vendas": 514,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwct0pwh7ed253",
+      "nicho": "moveis",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "kit-de-cabeceira-completa-estofada-auto-colante-para-cama-de-solteiro-23715973541",
+      "link": "https://s.shopee.com.br/3g6FyxZX0a",
+      "n": 181,
+      "curto": "Cabeceira Estofada"
+     }
+    ]
+   },
+   {
+    "hora": 12,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "58208579082",
+      "nome": "Kit Coração 3D  – Decoração Romântica Minimalista e Moderna, Enfeite para Quarto e Sala para seu lar",
+      "preco": 19.99,
+      "preco_antigo": 60.58,
+      "desconto": 67,
+      "nota": 4.8,
+      "vendas": 471,
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820mf-mr6e6mvponwn65",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "kit-coracao-3d-decoracao-romantica-minimalista-e-moderna-enfeite-para-58208579082",
+      "link": "https://s.shopee.com.br/3LTN4fbYEl",
+      "n": 182,
+      "curto": "Coração 3D Decorativo"
+     },
+     {
+      "id": "20599232271",
+      "nome": "Kit com 2/5/10/20/30 Fios de Fada 2 Metros Led Para Decoração Festa Arte Presente  Ambiente Decorado Charme Baterias",
+      "preco": 10.0,
+      "preco_antigo": 20.83,
+      "desconto": 52,
+      "nota": 4.9,
+      "vendas": 6948,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcf2-lt32i7gyviteb9",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "kit-com-2-5-10-20-30-fios-de-fada-2-metros-led-para-decoracao-festa-ar-20599232271",
+      "link": "https://s.shopee.com.br/2VuIAUGuoi",
+      "n": 183,
+      "curto": "Fios de Fada LED"
+     },
+     {
+      "id": "27086374886",
+      "nome": "Cortina Blackout em Tecido Premium Corta Luz Para Sala e Quarto",
+      "preco": 72.1,
+      "preco_antigo": 184.87,
+      "desconto": 61,
+      "nota": 4.8,
+      "vendas": 591,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mqvrouv5qux294",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "cortina-blackout-em-tecido-premium-corta-luz-para-sala-e-quarto-27086374886",
+      "link": "https://s.shopee.com.br/7VIw3gN1Xm",
+      "n": 184,
+      "curto": "Cortina Blackout"
+     },
+     {
+      "id": "58271211613",
+      "nome": "Cortina De Luz Led Cascata Estrelas Pisca Pisca Decoração Natal Para Árvore Janela Sala Festa 110V 220V",
+      "preco": 69.99,
+      "preco_antigo": 189.16,
+      "desconto": 63,
+      "nota": 4.8,
+      "vendas": 2232,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-muxcmyfan5z7e1",
+      "nicho": "natal",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "cortina-de-luz-led-cascata-estrelas-pisca-pisca-decoracao-natal-para-a-58271211613",
+      "link": "https://s.shopee.com.br/7VIyaCIw2J",
+      "n": 185,
+      "curto": "Cortina de Luz LED"
+     }
+    ],
+    "nicho": "natal"
+   },
+   {
+    "hora": 15,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "53206723410",
+      "nome": "Novos Sapatos Esportivos Casuais De Placa De Carbono Com Almofada Macia E Tênis De Corrida off-road Antiderrapantes Ao A",
+      "preco": 89.9,
+      "preco_antigo": 280.94,
+      "desconto": 68,
+      "nota": 4.9,
+      "vendas": 107,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262w-mlc0phancfeq61",
+      "nicho": "esporte",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "novos-sapatos-esportivos-casuais-de-placa-de-carbono-com-almofada-maci-53206723410",
+      "link": "https://s.shopee.com.br/9ARCZjmn84",
+      "n": 186,
+      "curto": "Tênis Esportivo Casual"
+     }
+    ]
+   },
+   {
+    "hora": 18,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "18998192991",
+      "nome": "KIT COPO TRANSIÇÂO PARA BEBÊ + BICO REFIL - ANTIVAZAMENTO - ANTI-ENGASGO ANTI-RESPINGO MENINA MENINO",
+      "preco": 27.99,
+      "preco_antigo": 60.85,
+      "desconto": 54,
+      "nota": 4.9,
+      "vendas": 155,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-maw12vl5wakv67",
+      "nicho": "bebe",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "kit-copo-transicao-para-bebe-bico-refil-antivazamento-anti-engasgo-ant-18998192991",
+      "link": "https://s.shopee.com.br/3Vmq9CUHQ7",
+      "n": 187,
+      "curto": "Copo de Transição Bebê"
+     }
+    ]
+   },
+   {
+    "hora": 20,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "22593524285",
+      "nome": "Jogo De Cama Lençol Casal 4 Peças 150 Fios Antialérgico Camesa - Emcompre",
+      "preco": 49.9,
+      "preco_antigo": 108.48,
+      "desconto": 54,
+      "nota": 4.7,
+      "vendas": 467,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mwzu4bfmi3gja2",
+      "nicho": "casa",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "jogo-de-cama-lencol-casal-4-pecas-150-fios-antialergico-camesa-emcompr-22593524285",
+      "link": "https://s.shopee.com.br/9KkaDQHB1U",
+      "n": 188,
+      "curto": "Jogo de Cama Casal"
+     },
+     {
+      "id": "52202523071",
+      "nome": "Kit 10 Marmitas 900ml com Travas Potes Herméticos - Livres de BPA para Alimentos organiza congelador",
+      "preco": 36.9,
+      "preco_antigo": 80.22,
+      "desconto": 54,
+      "nota": 4.9,
+      "vendas": 2735,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-ms4svnxflfd31d",
+      "nicho": "casa",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "kit-10-marmitas-900ml-com-travas-potes-hermeticos-livres-de-bpa-para-a-52202523071",
+      "link": "https://s.shopee.com.br/4VfMXMuNUk",
+      "n": 189,
+      "curto": "Marmitas Herméticas"
+     },
+     {
+      "id": "23197893784",
+      "nome": "Cabo Mop Giratório Completo Com 140 Cm - CH",
+      "preco": 32.9,
+      "preco_antigo": 62.08,
+      "desconto": 47,
+      "nota": 4.8,
+      "vendas": 902,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mp1alitygem8b3",
+      "nicho": "casa",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "cabo-mop-giratorio-completo-com-140-cm-ch-23197893784",
+      "link": "https://s.shopee.com.br/6VQRMVKJnd",
+      "n": 190,
+      "curto": "Cabo Mop Giratório"
+     },
+     {
+      "id": "22897616985",
+      "nome": "Espelho Lopazzi Retangular Retrô Com Moldura em Alumínio 70cmX50cm Para Sala Quarto Banheiro",
+      "preco": 139.9,
+      "preco_antigo": 285.51,
+      "desconto": 51,
+      "nota": 4.9,
+      "vendas": 209,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-muaq8809179c7c",
+      "nicho": "casa",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "espelho-lopazzi-retangular-retro-com-moldura-em-aluminio-70cmx50cm-par-22897616985",
+      "link": "https://s.shopee.com.br/8VBW5w0ctO",
+      "n": 191,
+      "curto": "Espelho Retrô"
+     }
+    ],
+    "nicho": "casa"
+   },
+   {
+    "hora": 22,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "40278657861",
+      "nome": "Comedouro Com Bebedouro Automático Cachorro Gato Pote Ração Pet",
+      "preco": 6.99,
+      "preco_antigo": 17.92,
+      "desconto": 61,
+      "nota": 4.9,
+      "vendas": 368,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-msrbp8fv4gli85",
+      "nicho": "pet",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "comedouro-com-bebedouro-automatico-cachorro-gato-pote-racao-pet-40278657861",
+      "link": "https://s.shopee.com.br/AUwa86h1ng",
+      "n": 192,
+      "curto": "Comedouro Automático Pet"
      }
     ]
    }
