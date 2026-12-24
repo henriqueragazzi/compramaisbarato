@@ -11,6 +11,10 @@
   "para": "/n/beleza/",
   "motivo": "o texto admite que não achou o produto"
  },
+ "qual-a-melhor-air-fryer-custo-beneficio": {
+  "para": "/guia/air-fryer-boa-e-barata-qual-comprar/",
+  "motivo": "duplicado de air-fryer-boa-e-barata-qual-comprar"
+ },
  "papai-noel-decorativo-bonito-e-barato": {
   "para": "/guia/papai-noel-decorativo-qual-comprar/",
   "motivo": "duplicado de papai-noel-decorativo-qual-comprar"
@@ -22,10 +26,6 @@
  "carregador-veicular-turbo-qual-comprar": {
   "para": "/guia/carregador-veicular-turbo-bom-e-barato/",
   "motivo": "duplicado de carregador-veicular-turbo-bom-e-barato"
- },
- "qual-a-melhor-air-fryer-custo-beneficio": {
-  "para": "/guia/air-fryer-boa-e-barata-qual-comprar/",
-  "motivo": "duplicado de air-fryer-boa-e-barata-qual-comprar"
  },
  "qual-o-melhor-mop-giratorio-para-comprar": {
   "para": "/guia/mop-giratorio-bom-e-barato/",
