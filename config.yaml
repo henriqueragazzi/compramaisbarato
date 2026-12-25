@@ -28,6 +28,19 @@ filtros:
     moveis: { vendas_minimas: 20, nota_minima: 4.5 }   # itens caros vendem menos unidades, mas pagam mais comissão
     natal: { vendas_minimas: 50, nota_minima: 4.5 }
     bebe: { vendas_minimas: 50, nota_minima: 4.6 }
+  por_palavra:          # eletro grande: piso de preço barra acessório disfarçado; excluir barra balcão/suporte/capa
+    maquina de lavar roupa: { preco_minimo: 700, excluir: [saco, capa, suporte, organizador, peca, reposicao] }
+    lavadora de roupas:     { preco_minimo: 700, excluir: [saco, capa, suporte, organizador, peca, reposicao] }
+    geladeira frost free:   { preco_minimo: 1200, excluir: [portatil, mini, organizador, adesivo, capa, peca, reposicao] }
+    refrigerador frost free: { preco_minimo: 1200, excluir: [portatil, mini, organizador, adesivo, capa, peca, reposicao] }
+    fogao cooktop:          { preco_minimo: 250, excluir: [balcao, gabinete, armario, suporte, capa, peca, reposicao] }
+    cooktop 4 bocas:        { preco_minimo: 250, excluir: [balcao, gabinete, armario, suporte, capa, peca, reposicao] }
+    smart tv 50 polegadas:  { preco_minimo: 1200, excluir: [suporte, capa, controle, antena, tv box] }
+    tv 50 4k:               { preco_minimo: 1200, excluir: [suporte, capa, controle, antena, tv box] }
+    notebook:               { preco_minimo: 900, vendas_minimas: 50, excluir: [suporte, mochila, capa, base, cooler, teclado, mouse] }
+    laptop:                 { preco_minimo: 900, vendas_minimas: 50, excluir: [suporte, mochila, capa, base, cooler, teclado, mouse] }
+    smartphone:             { preco_minimo: 400, preco_maximo: 1800, vendas_minimas: 50, excluir: [capa, capinha, pelicula, suporte, carregador] }
+    celular 128gb:          { preco_minimo: 400, preco_maximo: 1800, vendas_minimas: 50, excluir: [capa, capinha, pelicula, suporte, carregador] }
 
 # Caçador: busca por palavra e por categoria da Shopee (productCatId), com teto de tempo e de chamadas
 cacador:
@@ -238,6 +251,14 @@ nichos:
       - batedeira planetária
       - ventilador de teto
       - geladeira portátil
+      - maquina de lavar roupa
+      - lavadora de roupas
+      - geladeira frost free
+      - refrigerador frost free
+      - fogao cooktop
+      - cooktop 4 bocas
+      - smart tv 50 polegadas
+      - tv 50 4k
       - colchão solteiro
   natal:
     nome: "Natal e decoração"
@@ -277,6 +298,10 @@ nichos:
       - pen drive
       - tablet
       - console retrô
+      - notebook
+      - laptop
+      - smartphone
+      - celular 128gb
   esporte:
     nome: "Esporte e lazer"
     curto: "Esporte"

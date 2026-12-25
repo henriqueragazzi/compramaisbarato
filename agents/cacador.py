@@ -60,8 +60,23 @@ def normalizar(n, nicho, palavra):
     }
 
 
+def sem_acento(t):
+    return unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
+
 def passa_filtro(p, f):
     f = {**f, **f.get("por_nicho", {}).get(p["nicho"], {})}
+    # regras por palavra (eletro grande): piso/teto de preço e termos de acessório
+    # valem para qualquer palavra do produto que tenha regra em filtros.por_palavra
+    nome = sem_acento(p["nome"])
+    for palavra in p.get("palavras", []):
+        r = f.get("por_palavra", {}).get(sem_acento(palavra))
+        if not r:
+            continue
+        if p["preco"] < r.get("preco_minimo", 0) or p["preco"] > r.get("preco_maximo", float("inf")):
+            return False
+        if any(sem_acento(t) in nome for t in r.get("excluir", [])):
+            return False
+        f = {**f, **{k: v for k, v in r.items() if k in ("nota_minima", "vendas_minimas", "comissao_minima")}}
     return (
         p["nota"] >= f["nota_minima"]
         and p["vendas"] >= f["vendas_minimas"]
@@ -71,8 +86,6 @@ def passa_filtro(p, f):
     )
 
 
-def sem_acento(t):
-    return unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
 
 
 class Orcamento:

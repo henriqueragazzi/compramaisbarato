@@ -95,6 +95,10 @@ moveis:
   - {pergunta: "Panela elétrica de arroz: qual comprar?", busca: ["panela elétrica", "panela de arroz", "arrozeira"]}
   - {pergunta: "Qual a melhor batedeira planetária?", busca: ["batedeira planetária"]}
 
+  - {pergunta: "Máquina de lavar 12 kg custo-benefício: qual comprar?", busca: [maquina de lavar roupa, lavadora de roupas]}
+  - {pergunta: "Geladeira frost free barata e boa: qual comprar?", busca: [geladeira frost free, refrigerador frost free]}
+  - {pergunta: "Fogão cooktop 4 bocas custo-benefício: qual comprar?", busca: [fogao cooktop, cooktop 4 bocas]}
+  - {pergunta: "TV 50 polegadas 4K custo-benefício: qual comprar?", busca: [smart tv 50 polegadas, tv 50 4k]}
 casa:
   - {pergunta: "Qual o melhor mop giratório para comprar?", busca: [mop]}
   - {pergunta: "Como tirar mofo do guarda-roupa de vez?", busca: [mofo, antimofo, desumidificador]}
@@ -225,6 +229,8 @@ tecnologia:
   - {pergunta: "Tablet barato que vale a pena", busca: ["tablet"], ate: 800}
   - {pergunta: "Console retrô vale a pena?", busca: ["console", "videogame", "retrô"]}
 
+  - {pergunta: "Notebook bom e barato para trabalho: qual comprar?", busca: [notebook, laptop]}
+  - {pergunta: "Celular até 1.500 reais custo-benefício: qual comprar?", busca: [smartphone, celular 128gb], ate: 1500}
 esporte:
   - {pergunta: "O que comprar para treinar em casa?", busca: [halteres, elástico, tapete de yoga, corda de pular]}
   - {pergunta: "Qual o melhor tapete de yoga barato?", busca: [tapete de yoga, tapete yoga]}
