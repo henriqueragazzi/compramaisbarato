@@ -1,5 +1,5 @@
 {
- "proximo": 193,
+ "proximo": 205,
  "dias": {
   "2026-12-10": [
    {
@@ -3907,6 +3907,250 @@
       "link": "https://s.shopee.com.br/AUwa86h1ng",
       "n": 192,
       "curto": "Comedouro Automático Pet"
+     }
+    ]
+   }
+  ],
+  "2026-12-26": [
+   {
+    "hora": 9,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "20097787969",
+      "nome": "Capa de Porta Decorativa Tecido Efeito Sublimado Realista Natal 0,85x2,10",
+      "preco": 24.9,
+      "preco_antigo": 77.81,
+      "desconto": 68,
+      "nota": 4.9,
+      "vendas": 303,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mr5o4hxfd69y44",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "capa-de-porta-decorativa-tecido-efeito-sublimado-realista-natal-0-85x2-20097787969",
+      "link": "https://s.shopee.com.br/3qPgsaalGf",
+      "n": 193,
+      "curto": "Capa de Porta Natalina"
+     }
+    ]
+   },
+   {
+    "hora": 12,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "58268820780",
+      "nome": "Jornal Pet para Cachorro e Gato Tapete Higiênico Absorvente Xixi Alta Absorção 100 200 300 400 500 Folhas",
+      "preco": 16.9,
+      "preco_antigo": 45.68,
+      "desconto": 63,
+      "nota": 4.8,
+      "vendas": 524,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-muuohl8k9hc21d",
+      "nicho": "pet",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "jornal-pet-para-cachorro-e-gato-tapete-higienico-absorvente-xixi-alta-58268820780",
+      "link": "https://s.shopee.com.br/2gDkImtv5E",
+      "n": 194,
+      "curto": "Tapete Higiênico para Pet"
+     },
+     {
+      "id": "22097434402",
+      "nome": "Placa de Identificação Pet Inox com Coleira Pingente Pet personalizado Cachorro Gato",
+      "preco": 8.7,
+      "preco_antigo": 19.77,
+      "desconto": 56,
+      "nota": 4.9,
+      "vendas": 423,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mtfteh7d3x8gc1",
+      "nicho": "pet",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "placa-de-identificacao-pet-inox-com-coleira-pingente-pet-personalizado-22097434402",
+      "link": "https://s.shopee.com.br/4VfOrY4JzN",
+      "n": 195,
+      "curto": "Placa de Identificação Pet"
+     },
+     {
+      "id": "19399031891",
+      "nome": "Plaquinha de Identificação Pet Pingente Cachorro Gato Personalizado",
+      "preco": 8.7,
+      "preco_antigo": 15.82,
+      "desconto": 45,
+      "nota": 4.9,
+      "vendas": 1852,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsqcibxf8soreb",
+      "nicho": "pet",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "plaquinha-de-identificacao-pet-pingente-cachorro-gato-personalizado-19399031891",
+      "link": "https://s.shopee.com.br/4qIE3fuL7M",
+      "n": 196,
+      "curto": "Plaquinha Pet Personalizada"
+     },
+     {
+      "id": "19099031883",
+      "nome": "Pingente Pet Personalizado Coleira para Cachorro Gato Gravação Permanente",
+      "preco": 8.7,
+      "preco_antigo": 15.82,
+      "desconto": 45,
+      "nota": 4.8,
+      "vendas": 900,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mtft6pds5n2a31",
+      "nicho": "pet",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "pingente-pet-personalizado-coleira-para-cachorro-gato-gravacao-permane-19099031883",
+      "link": "https://s.shopee.com.br/qm5IK9ZEi",
+      "n": 197,
+      "curto": "Pingente Pet Personalizado"
+     }
+    ],
+    "nicho": "pet"
+   },
+   {
+    "hora": 15,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "23998736793",
+      "nome": "Kit Jogo Lençol Cama Box Solteiro Casal Queen King 400 fios Micropercal 3 Peças Ponto Palito",
+      "preco": 29.89,
+      "preco_antigo": 80.78,
+      "desconto": 63,
+      "nota": 4.9,
+      "vendas": 2429,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mtdsbuq7liir8c",
+      "nicho": "casa",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "kit-jogo-lencol-cama-box-solteiro-casal-queen-king-400-fios-microperca-23998736793",
+      "link": "https://s.shopee.com.br/3BA0bbsUGT",
+      "n": 198,
+      "curto": "Jogo de Lençol Microfibra"
+     }
+    ]
+   },
+   {
+    "hora": 18,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "47962821192",
+      "nome": "Tênis De Corrida Malha Respirável Absorção De Choque Unissex Treinamento Profissional",
+      "preco": 114.54,
+      "preco_antigo": 249.0,
+      "desconto": 54,
+      "nota": 4.9,
+      "vendas": 141,
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwl1y5jz5mgxc8",
+      "nicho": "esporte",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "tenis-de-corrida-malha-respiravel-absorcao-de-choque-unissex-treinamen-47962821192",
+      "link": "https://s.shopee.com.br/qm5pcc61Y",
+      "n": 199,
+      "curto": "Tênis de Corrida Unissex"
+     }
+    ]
+   },
+   {
+    "hora": 20,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "22594636052",
+      "nome": "Desodorante Natural Cristal Stick 60g Sem Alumínio Herbia",
+      "preco": 25.9,
+      "preco_antigo": 61.67,
+      "desconto": 58,
+      "nota": 4.9,
+      "vendas": 264,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mx0l5odqanlt50",
+      "nicho": "beleza",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "desodorante-natural-cristal-stick-60g-sem-aluminio-herbia-22594636052",
+      "link": "https://s.shopee.com.br/4B2Y5OwFEy",
+      "n": 200,
+      "curto": "Desodorante Natural Stick"
+     },
+     {
+      "id": "58203705577",
+      "nome": "PROTETOR SOLAR 150ML FATOR 70, ANTIOLEOSIDADE, RÁPIDA ABSORÇÃO, ROSTO E CORPO",
+      "preco": 19.9,
+      "preco_antigo": 49.75,
+      "desconto": 60,
+      "nota": 4.8,
+      "vendas": 203,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mqqfwx5bruv63f",
+      "nicho": "beleza",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "protetor-solar-150ml-fator-70-antioleosidade-rapida-absorcao-rosto-e-c-58203705577",
+      "link": "https://s.shopee.com.br/8poO1OHanv",
+      "n": 201,
+      "curto": "Protetor Solar Facial e Corporal"
+     },
+     {
+      "id": "18699585582",
+      "nome": "Canetas Óleo Hidratante Cutículas Revitalizador De Unha Sabor Fragrância Flores e Frutas Unhas",
+      "preco": 7.39,
+      "preco_antigo": 12.96,
+      "desconto": 43,
+      "nota": 4.9,
+      "vendas": 1385,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258x-mwkl6w23r5l120",
+      "nicho": "beleza",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "canetas-oleo-hidratante-cuticulas-revitalizador-de-unha-sabor-fragranc-18699585582",
+      "link": "https://s.shopee.com.br/5LEUf9MYvR",
+      "n": 202,
+      "curto": "Óleo Hidratante de Cutículas"
+     },
+     {
+      "id": "25659127695",
+      "nome": "[OFFICIAL] COSRX The 6 Peptide Skin Booster Serum 30ml, 50ml, 150ml",
+      "preco": 37.38,
+      "preco_antigo": 49.18,
+      "desconto": 24,
+      "nota": 5.0,
+      "vendas": 108,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134207-8258l-mwf9d1qoz2mobf",
+      "nicho": "beleza",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "official-cosrx-the-6-peptide-skin-booster-serum-30ml-50ml-150ml-25659127695",
+      "link": "https://s.shopee.com.br/9KkecIpI8l",
+      "n": 203,
+      "curto": "Sérum Peptídeos Skin Booster"
+     }
+    ],
+    "nicho": "beleza"
+   },
+   {
+    "hora": 22,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "58200785772",
+      "nome": "Kit 10 / 15 / 20 / 30 / 50 Suportes Porta Retrato Foto Polaroid Madeira Pinus Decoração Presente",
+      "preco": 12.12,
+      "preco_antigo": 24.24,
+      "desconto": 50,
+      "nota": 5.0,
+      "vendas": 346,
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lh-muk4vzzsuyv4c1",
+      "nicho": "moveis",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "kit-10-15-20-30-50-suportes-porta-retrato-foto-polaroid-madeira-pinus-58200785772",
+      "link": "https://s.shopee.com.br/7Ag9elBH5W",
+      "n": 204,
+      "curto": "Suporte Porta Retrato de Madeira"
      }
     ]
    }
