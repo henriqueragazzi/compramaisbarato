@@ -430,5 +430,23 @@
   "id": "23892413591",
   "nome": "Chapinha Cerâmica",
   "variante": "musica"
+ },
+ {
+  "data": "2026-12-26",
+  "id": "21198500201",
+  "nome": "Cortina Blackout",
+  "variante": "narracao"
+ },
+ {
+  "data": "2026-12-26",
+  "id": "58206817126",
+  "nome": "Comedouro Elevado Pet",
+  "variante": "narracao"
+ },
+ {
+  "data": "2026-12-26",
+  "id": "23998736793",
+  "nome": "Jogo de Lençol",
+  "variante": "musica"
  }
 ]
