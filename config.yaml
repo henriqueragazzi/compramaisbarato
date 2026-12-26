@@ -102,6 +102,7 @@ nichos:
       - Dissolmix
       - Zip Clean
       - bico de alta pressão para mangueira
+      - portafiltro cafeteira expresso
   pet:
     nome: "Pet"
     emoji: "🐾"
@@ -200,6 +201,7 @@ nichos:
       - vestido de noiva
       - sandália rasteira feminina
       - violão folk elétrico
+      - vestido midi feminino
 
   beleza:
     nome: "Beleza e perfumaria"
@@ -285,6 +287,7 @@ nichos:
       - toalha de mesa natal
       - papai noel decorativo
       - luz de fada led
+      - pinha natural natal
   tecnologia:
     nome: "Tecnologia e celular"
     curto: "Tecnologia"
