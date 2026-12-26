@@ -41,6 +41,9 @@ filtros:
     laptop:                 { preco_minimo: 900, vendas_minimas: 50, excluir: [suporte, mochila, capa, base, cooler, teclado, mouse] }
     smartphone:             { preco_minimo: 400, preco_maximo: 1800, vendas_minimas: 50, excluir: [capa, capinha, pelicula, suporte, carregador] }
     celular 128gb:          { preco_minimo: 400, preco_maximo: 1800, vendas_minimas: 50, excluir: [capa, capinha, pelicula, suporte, carregador] }
+    colchao casal:          { preco_minimo: 500, excluir: [inflavel, capa, protetor, pillow, estrado, cabeceira, lencol] }
+    cama box casal:         { preco_minimo: 500, excluir: [inflavel, capa, protetor, pillow, estrado, cabeceira, lencol, saia] }
+    fogao de piso 4 bocas:  { preco_minimo: 600, excluir: [cooktop, balcao, gabinete, armario, suporte, capa, peca, reposicao] }
 
 # Caçador: busca por palavra e por categoria da Shopee (productCatId), com teto de tempo e de chamadas
 cacador:
@@ -95,6 +98,10 @@ nichos:
       - tira manchas roupa
       - água sanitária
       - vaso decorativo cerâmica
+      - vedação de porta
+      - Dissolmix
+      - Zip Clean
+      - bico de alta pressão para mangueira
   pet:
     nome: "Pet"
     emoji: "🐾"
@@ -218,6 +225,7 @@ nichos:
       - esmalte em gel kit
       - perfume feminino importado
       - perfume masculino
+      - máscara Desmaia Fios
 
   moveis:
     nome: "Móveis e eletrodomésticos"
@@ -260,6 +268,8 @@ nichos:
       - smart tv 50 polegadas
       - tv 50 4k
       - colchão solteiro
+      - cama box casal
+      - fogao de piso 4 bocas
   natal:
     nome: "Natal e decoração"
     curto: "Natal"
@@ -302,6 +312,7 @@ nichos:
       - laptop
       - smartphone
       - celular 128gb
+      - interruptor sem fio controle remoto
   esporte:
     nome: "Esporte e lazer"
     curto: "Esporte"
