@@ -1,7 +1,7 @@
 {
- "titulo": "Celular até R$ 1.500 com melhor custo-benefício em 2026: qual comprar",
- "resposta_curta": "Para até R$ 1.500, o Motorola Moto G37 5G é a escolha mais equilibrada da lista: tem 5G, tela de 120Hz, bateria de 5200 mAh e NFC, na faixa dos R$ 1.000. Se o foco é gastar menos, o HOTWAV é o mais barato da tabela, e o Moto G17 é o mais vendido entre os listados. Confira preços e notas atualizados na tabela abaixo.",
- "intro": "Os celulares desta faixa de preço costumam oferecer bateria grande, tela fluida e memória de 128 GB, então a diferença está mais em marca, desempenho e suporte do que em especificações isoladas. Abaixo estão quatro opções para perfis diferentes. Os valores e avaliações mudam com frequência, por isso vale conferir a tabela antes de decidir.",
+ "titulo": "Celular até R$ 1.500 com melhor custo-benefício em 2026: 5 opções",
+ "resposta_curta": "Para até R$ 1.500, o Motorola Moto G37 5G é a escolha mais equilibrada da lista: tem 5G, tela de 120Hz, bateria de 5200 mAh e NFC, na faixa dos R$ 1.000. Se o foco é gastar menos, o HOTWAV é o mais barato da tabela; o Moto G17 é o mais vendido entre os listados. Confira preços e notas atualizados na tabela abaixo.",
+ "intro": "Os celulares desta faixa de preço costumam oferecer bateria grande, tela fluida e memória de 128 GB, então a diferença está mais em marca, desempenho e suporte do que em especificações isoladas. Abaixo estão cinco opções para perfis diferentes. Os valores e avaliações mudam com frequência, por isso vale conferir a tabela datada antes de decidir.",
  "escolhas": [
   {
    "id": "58269018802",
@@ -26,6 +26,12 @@
    "rotulo": "Marca Samsung com boa avaliação",
    "porque": "Traz a marca Samsung, 128 GB de armazenamento e 4 GB de RAM, com nota alta e muitas vendas. Está um pouco acima do preço do HOTWAV, mas costuma ter uma experiência de uso mais conhecida.",
    "ideal_para": "Quem prefere uma marca tradicional com bom histórico de vendas e não se importa em pagar um pouco mais."
+  },
+  {
+   "id": "58208171189",
+   "rotulo": "Xiaomi com 128 GB",
+   "porque": "O Poco C71 da Xiaomi traz 128 GB de armazenamento e dual chip, bem avaliado e com boas vendas, abaixo da faixa de preço dos Motorola desta lista. Confira a versão exata no anúncio antes de fechar.",
+   "ideal_para": "Quem quer um Xiaomi com bastante armazenamento gastando menos que os modelos mais vendidos da lista."
   }
  ],
  "como_escolher": [
@@ -47,12 +53,16 @@
   {
    "q": "Preciso de 5G agora?",
    "a": "Depende da cobertura da sua operadora na sua cidade. Se o 5G estiver disponível, ele ajuda em velocidade, mas o 4G continua atendendo bem a navegação, mensagens e aplicativos comuns."
+  },
+  {
+   "q": "Qual celular vale a pena com orçamento de até R$ 1.000?",
+   "a": "Nesse orçamento ficam o HOTWAV, o mais barato da tabela, e o Poco C71 da Xiaomi. Um pouco acima, na faixa dos R$ 1.000, entram o Galaxy A07 e os Motorola. Confira o preço exato e a data na tabela."
   }
  ],
  "descricao_meta": "Celular até R$ 1.500 com melhor custo-benefício: veja opções para cada perfil, do mais barato ao mais vendido, com preços na tabela.",
  "slug": "celular-ate-1-500-reais-custo-beneficio-qual-comprar",
  "pergunta": "Celular até 1.500 reais custo-benefício: qual comprar?",
  "nicho": "tecnologia",
- "escrito_em": 1798210924,
+ "escrito_em": 1798372800,
  "criado_em": 1798210924
 }
