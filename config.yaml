@@ -44,6 +44,9 @@ filtros:
     colchao casal:          { preco_minimo: 500, excluir: [inflavel, capa, protetor, pillow, estrado, cabeceira, lencol] }
     cama box casal:         { preco_minimo: 500, excluir: [inflavel, capa, protetor, pillow, estrado, cabeceira, lencol, saia] }
     fogao de piso 4 bocas:  { preco_minimo: 600, excluir: [cooktop, balcao, gabinete, armario, suporte, capa, peca, reposicao] }
+    fogao 4 bocas com forno: { preco_minimo: 600, excluir: [cooktop, balcao, gabinete, armario, suporte, capa, peca, reposicao] }
+    ssd nvme:               { preco_minimo: 200, vendas_minimas: 50, excluir: [notebook, laptop, computador, pc gamer, case, adaptador] }
+    bicicleta eletrica:     { preco_minimo: 1500, vendas_minimas: 50, excluir: [bateria, kit, acessorio, suporte, capa, carregador, pneu] }
 
 # Caçador: busca por palavra e por categoria da Shopee (productCatId), com teto de tempo e de chamadas
 cacador:
@@ -273,6 +276,7 @@ nichos:
       - colchão solteiro
       - cama box casal
       - fogao de piso 4 bocas
+      - fogao 4 bocas com forno
   natal:
     nome: "Natal e decoração"
     curto: "Natal"
@@ -317,6 +321,7 @@ nichos:
       - smartphone
       - celular 128gb
       - interruptor sem fio controle remoto
+      - ssd nvme
   esporte:
     nome: "Esporte e lazer"
     curto: "Esporte"
@@ -336,6 +341,7 @@ nichos:
       - tênis de corrida
       - vara de pesca carretilha
       - tênis puma masculino
+      - bicicleta eletrica
   bebe:
     nome: "Bebê e criança"
     curto: "Bebê"
