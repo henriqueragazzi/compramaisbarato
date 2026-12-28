@@ -11,6 +11,10 @@
   "para": "/n/beleza/",
   "motivo": "o texto admite que não achou o produto"
  },
+ "qual-a-melhor-fonte-de-agua-para-gato": {
+  "para": "/guia/fonte-de-agua-para-gato-vale-a-pena/",
+  "motivo": "duplicado de fonte-de-agua-para-gato-vale-a-pena"
+ },
  "qual-a-melhor-air-fryer-custo-beneficio": {
   "para": "/guia/air-fryer-boa-e-barata-qual-comprar/",
   "motivo": "duplicado de air-fryer-boa-e-barata-qual-comprar"
@@ -54,10 +58,6 @@
  "central-multimidia-com-carplay-barata-vale-a-pena": {
   "para": "/guia/central-multimidia-com-carplay-qual-comprar/",
   "motivo": "duplicado de central-multimidia-com-carplay-qual-comprar"
- },
- "qual-a-melhor-fonte-de-agua-para-gato": {
-  "para": "/guia/fonte-de-agua-para-gato-vale-a-pena/",
-  "motivo": "duplicado de fonte-de-agua-para-gato-vale-a-pena"
  },
  "cabide-de-veludo-vale-a-pena": {
   "para": "/guia/cabide-de-veludo-bom-e-barato/",
