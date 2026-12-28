@@ -1483,7 +1483,7 @@
   "https://www.compramaisbarato.com.br/guia/console-retro-vale-a-pena/ate-200-reais/": "2026-12-23",
   "https://www.compramaisbarato.com.br/guia/qual-a-melhor-prancha-de-cabelo/ate-200-reais/": "2026-12-23",
   "https://www.compramaisbarato.com.br/guia/qual-a-melhor-prancha-de-cabelo/ate-300-reais/": "2026-12-23",
-  "https://www.compramaisbarato.com.br/guia/adaptador-carplay-sem-fio-funciona/ate-150-reais/": "2026-12-14",
+  "https://www.compramaisbarato.com.br/guia/adaptador-carplay-sem-fio-funciona/ate-150-reais/": "2026-12-28",
   "https://www.compramaisbarato.com.br/guia/central-multimidia-com-carplay-qual-comprar/ate-1000-reais/": "2026-12-23",
   "https://www.compramaisbarato.com.br/guia/capacete-de-moto-bom-e-barato/ate-300-reais/": "2026-12-23",
   "https://www.compramaisbarato.com.br/guia/compressor-de-ar-portatil-para-carro-vale-a-pena/ate-200-reais/": "2026-12-23",
@@ -1572,7 +1572,8 @@
   "https://www.compramaisbarato.com.br/guia/compressor-de-ar-portatil-para-pneu-vale-a-pena/ate-300-reais/": "2026-12-28",
   "https://www.compramaisbarato.com.br/guia/compressor-de-ar-portatil-para-carro-vale-a-pena/ate-300-reais/": "2026-12-28",
   "https://www.compramaisbarato.com.br/guia/como-tirar-mofo-do-guarda-roupa-de-vez/": "2026-12-28",
-  "https://www.compramaisbarato.com.br/guia/tv-50-polegadas-4k-custo-beneficio-qual-comprar/": "2026-12-28"
+  "https://www.compramaisbarato.com.br/guia/tv-50-polegadas-4k-custo-beneficio-qual-comprar/": "2026-12-28",
+  "https://www.compramaisbarato.com.br/c/caixa-organizadora-empilhavel/": "2026-12-28"
  },
  "resumo": [
   {
@@ -1735,6 +1736,15 @@
    "enviadas_google": 0,
    "enviadas_indexnow": 14,
    "obs": "Rodada agendada (prevista para 27/12, rodou 28/12 11:15 UTC): Bing e Google não feitos, nenhum 'Browser 2' conectado; só havia o 'Browser 1' (deviceId c38872de-9402-47c2-855a-9b8827d1d389). IndexNow: 14 URLs (11 novas no sitemap + 3 com envio há 7+ dias), HTTP 200, sem filtrar as já indexadas no Bing, pois o painel não foi consultado. Sitemap: 874 páginas importantes."
+  },
+  {
+   "data": "2026-12-28",
+   "bing_indexadas": null,
+   "google_indexadas": null,
+   "enviadas_bing": 0,
+   "enviadas_google": 0,
+   "enviadas_indexnow": 2,
+   "obs": "Rodada agendada das 13:30 (rodou 15:22 UTC): Bing e Google não feitos, nenhum 'Browser 2' conectado; só havia o 'Browser 1' (deviceId c38872de-9402-47c2-855a-9b8827d1d389). IndexNow: 2 URLs (1 nova no sitemap + 1 com envio há 7+ dias), HTTP 200, sem filtrar as já indexadas no Bing. Sitemap: 873 páginas importantes."
   }
  ]
 }
