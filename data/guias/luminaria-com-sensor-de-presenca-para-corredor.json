@@ -1,52 +1,58 @@
 {
- "titulo": "Luminária com sensor de presença para corredor em 2026: 3 opções",
- "resposta_curta": "Para corredor, a melhor opção da lista é a Luminária LED USB 3 cores regulável e recarregável com sensor de movimento de 60cm, por R$ 33,99, com nota 4.9 e mais de 1.300 vendidas. Se quiser gastar menos, a barra de 60cm recarregável com sensor de movimento sai por R$ 21,99. A faixa dos modelos internos da lista vai de R$ 21,99 a R$ 34,99.",
- "intro": "Luminárias com sensor para corredor funcionam melhor em ambientes internos, acendendo quando alguém passa e apagando depois de um tempo. Entre os produtos disponíveis, os modelos de barra LED recarregável com sensor de movimento são os que se encaixam nesse uso. As opções de parede solar são para área externa e não são indicadas para corredor interno.",
+ "titulo": "Luminária com sensor de presença para corredor: 4 opções de 2026",
+ "resposta_curta": "Para um corredor interno, a melhor opção da lista é a barra LED de 60cm recarregável com sensor de movimento e 3 cores, que acende ao detectar passagem. Ela fica na faixa de preço mais baixa da tabela. Se o corredor for externo, há luminárias solares com sensor de presença à prova d'água, em kits de várias unidades. Confira o preço e a nota atualizados na tabela abaixo.",
+ "intro": "Luminárias com sensor de presença evitam que você precise procurar o interruptor no escuro. Entre os produtos listados, há dois tipos principais: barras LED para ambientes internos e luminárias solares para áreas externas. Abaixo estão as opções mais adequadas ao seu caso.",
  "escolhas": [
   {
    "id": "23097971890",
-   "rotulo": "Melhor escolha geral",
-   "porque": "Tem sensor de movimento, 3 cores, regulagem de intensidade e é recarregável, o que facilita a instalação sem fiação. Com nota 4.9 e 1.384 vendidas, é a opção mais bem avaliada entre as barras de 60cm.",
-   "ideal_para": "Quem quer iluminar um corredor com luz automática e ajustar a cor e o brilho conforme o horário."
-  },
-  {
-   "id": "23793405864",
-   "rotulo": "Alternativa parecida",
-   "porque": "Também tem 60cm, 3 cores rereguláveis, USB recarregável e sensor de movimento, com nota 4.9 e 1.007 vendidas. Custa R$ 1,00 a mais que a opção principal, então a diferença de preço é pequena.",
-   "ideal_para": "Quem quer um modelo com o mesmo tipo de uso e prefere comparar as descrições dos dois anúncios antes de decidir."
+   "rotulo": "Melhor para corredor interno",
+   "porque": "Barra LED de 60cm com sensor de movimento, 3 cores, regulagem de intensidade e recarga por USB. É uma das mais vendidas entre as barras da lista, com nota alta.",
+   "ideal_para": "Corredores internos e passagens curtas, onde você quer luz automática sem fiação. Confira o preço atualizado na tabela."
   },
   {
    "id": "22594751357",
-   "rotulo": "Mais barata",
-   "porque": "Barra de 60cm recarregável com sensor de movimento e 3 cores, com nota 4.9 e preço de R$ 21,99. O anúncio cita uso em armário e guarda-roupa, então confirme na descrição se ela atende o espaço do corredor.",
-   "ideal_para": "Quem tem um corredor curto ou quer testar a iluminação automática gastando pouco."
+   "rotulo": "Mais barata da tabela",
+   "porque": "Barra LED recarregável de 60cm com sensor de movimento e 3 cores, com o menor preço da lista. O anúncio indica uso em armário e guarda-roupa, então vale considerar essa finalidade.",
+   "ideal_para": "Quem quer testar a iluminação automática em um corredor pequeno ou gastar pouco. Compare o preço atualizado na tabela."
+  },
+  {
+   "id": "19596951313",
+   "rotulo": "Kit externo para corredor de quintal",
+   "porque": "Kit com 2, 4 ou 6 luminárias solares de parede com sensor, indicadas para áreas externas e à prova d'água. Tem nota alta e está na faixa de preço intermediária da tabela.",
+   "ideal_para": "Corredores externos, laterais de casa e entradas de quintal. Escolha a quantidade de peças conforme a extensão do trajeto."
+  },
+  {
+   "id": "18156482798",
+   "rotulo": "Refletor solar com 3 funções",
+   "porque": "Refletor solar de 100 LEDs com sensor de presença e prova d'água, vendido em kits de 4, 6 ou 8 peças. Está entre os produtos solares de faixa de preço mais alta da tabela.",
+   "ideal_para": "Áreas externas maiores, que precisam de mais iluminação e de várias unidades. Verifique o preço atualizado na tabela antes de decidir."
   }
  ],
  "como_escolher": [
-  "Confirme no anúncio se o sensor é de movimento ou de presença e qual é o alcance de detecção, já que o nome do produto não traz esse dado.",
-  "Meça o comprimento do corredor. Uma barra de 60cm cobre trechos curtos; em corredores longos, pode ser preciso usar mais de uma unidade.",
-  "Prefira modelos recarregáveis por USB se não quiser passar fiação até uma tomada; veja na descrição como é feita a fixação.",
-  "Escolha a cor de luz com calma: luz mais quente costuma incomodar menos em uso noturno, e modelos com 3 cores permitem trocar conforme o horário.",
-  "Antes de comprar, leia a nota e o número de vendas, mas também as avaliações sobre o sensor, que é o item que mais afeta o uso no dia a dia."
+  "Defina primeiro se o corredor é interno ou externo. Barras LED são para dentro de casa; luminárias solares são para áreas externas.",
+  "Meça o comprimento do corredor. A barra de 60cm cobre trechos curtos; em corredores longos, use mais de uma unidade.",
+  "Verifique se o sensor é de movimento ou de presença. Nos anúncios de luminárias solares, o sensor fica na própria luminária, então posicione-a onde haja passagem.",
+  "Para uso externo, confirme se o produto é à prova d'água, como indicam os anúncios de solares da lista.",
+  "Para uso interno, prefira produtos recarregáveis ou com USB, que dispensam tomada próxima ao corredor."
  ],
  "faq": [
   {
-   "q": "Posso usar uma luminária solar de parede no corredor?",
-   "a": "Não é a melhor escolha. Os modelos solares da lista são feitos para área externa, dependem de luz do sol para carregar e não são pensados para ambientes internos."
+   "q": "Luminária solar funciona em corredor coberto?",
+   "a": "Funciona, desde que receba luz solar para carregar a bateria durante o dia. Em corredores sem sol direto, a barra recarregável por USB costuma ser mais prática."
   },
   {
-   "q": "Sensor de movimento e sensor de presença são a mesma coisa?",
-   "a": "Não exatamente. O sensor de movimento detecta quando algo se mexe no campo de alcance, enquanto o de presença costuma manter a luz acesa enquanto a pessoa permanece no local. Para corredor, em geral basta o de movimento, mas verifique a descrição do produto."
+   "q": "Como evitar que a luz acenda sem necessidade?",
+   "a": "Posicione o sensor longe de janelas e de locais com muito movimento de fundo, como cortinas ou plantas agitadas pelo vento. Assim a luz acende só quando há passagem real."
   },
   {
-   "q": "Como saber se a luminária vai iluminar bem o corredor?",
-   "a": "Compare o comprimento do produto com o do corredor e observe se o anúncio informa o ângulo de iluminação. Em trechos longos, o uso de mais de uma unidade costuma dar uma distribuição de luz mais uniforme."
+   "q": "Quantas luminárias preciso para um corredor?",
+   "a": "Depende do comprimento. Para trechos curtos, uma unidade costuma bastar. Em corredores longos, distribua duas ou mais de modo que a passagem fique sempre iluminada."
   }
  ],
- "descricao_meta": "Luminária com sensor para corredor em 2026: veja 3 opções de barra LED recarregável com sensor de movimento, de R$ 21,99 a R$ 34,99.",
+ "descricao_meta": "Luminária com sensor de presença para corredor: barras LED recarregáveis e solares à prova d'água. Compare opções e preços atualizados.",
  "slug": "luminaria-com-sensor-de-presenca-para-corredor",
  "pergunta": "Luminária com sensor de presença para corredor",
  "nicho": "casa",
- "escrito_em": 1796660780,
+ "escrito_em": 1798498039,
  "criado_em": 1795547530
 }
