@@ -1,64 +1,58 @@
 {
- "titulo": "Mini projetor vale a pena em 2026? Veja o que considerar antes de comprar",
- "resposta_curta": "Vale a pena se você quer assistir filmes e jogos em uma parede ou ligar em TV box e videogame, e a melhor opção da lista nessa linha é o Projetor HY300 Portátil, por R$ 219,99, com nota 4.9. Para luz decorativa de quarto, há modelos a partir de R$ 37,99. Antes de comprar, confirme o uso que você tem em mente, porque a palavra \"projetor\" aparece em produtos bem diferentes.",
- "intro": "O termo \"mini projetor\" cobre desde aparelhos que projetam imagem de filmes até luzes decorativas e lâmpadas de farol de carro. Por isso, a melhor escolha depende do que você pretende fazer. Abaixo estão opções de cada perfil, com preços de R$ 37,99 a R$ 259,99.",
+ "titulo": "Mini projetor vale a pena? Guia de compra 2026",
+ "resposta_curta": "Vale a pena para quem quer assistir filmes, séries ou jogos em uma tela grande, sem comprar uma TV maior, e para quem usa o aparelho à noite em ambiente escuro. Os modelos de cinema da lista ficam na faixa dos R$ 200 a R$ 300. Se a ideia for só decorar o quarto, há opções bem mais baratas na mesma lista.",
+ "intro": "Mini projetor é uma alternativa prática para ver conteúdo em tamanho grande sem ocupar espaço com uma TV. O resultado depende muito do ambiente, do brilho e da conexão. Veja abaixo as opções da tabela e o que pesar antes de comprar.",
  "escolhas": [
   {
-   "id": "22598872171",
-   "rotulo": "Melhor avaliado para cinema em casa",
-   "porque": "Tem nota 4.9 e 891 vendidos. O anúncio descreve Android 11, Wi-Fi, Bluetooth e HDMI, o que permite conectar TV box, Xbox ou PS.",
-   "ideal_para": "Quem quer assistir filmes, séries e jogos projetados na parede. Custa R$ 219,99."
+   "id": "22799530552",
+   "rotulo": "Mais completo da lista",
+   "porque": "Pelo nome, traz Android 14, Wi-Fi 6, Bluetooth 5.4 e controle por voz, com brilho de 290 ANSI. Tem nota alta e está entre os mais caros dos projetores de cinema listados.",
+   "ideal_para": "Quem quer o modelo com mais recursos e aceita pagar mais por isso."
   },
   {
    "id": "23597840528",
-   "rotulo": "Mais vendido na categoria de cinema portátil",
-   "porque": "Tem 1.690 vendidos e nota 4.8, com Wi-Fi e Bluetooth no anúncio. O nome cita 4K e Full HD 1280x720, então confira a resolução na descrição antes de comprar.",
-   "ideal_para": "Quem prefere o modelo com mais avaliações de compradores e aceita pagar R$ 259,99."
+   "rotulo": "O mais vendido da lista",
+   "porque": "É o projetor de cinema mais vendido da tabela e fica entre os mais baratos dos modelos Android. Atenção: o nome cita 4K e também 1280x720, então confira a resolução real na ficha técnica antes de comprar.",
+   "ideal_para": "Quem quer um primeiro projetor portátil com boa procura e preço mais baixo."
   },
   {
-   "id": "22897389357",
-   "rotulo": "Mais vendido da lista",
-   "porque": "Tem 4.260 vendidos e nota 4.8. Por R$ 42,99, é um projetor de luz com 16 padrões de tema natalino e movimento.",
-   "ideal_para": "Quem quer decorar a casa na época de Natal, sem buscar projeção de filmes."
+   "id": "20897683919",
+   "rotulo": "Meio-termo com Wi-Fi e Bluetooth",
+   "porque": "Vem com Wi-Fi, Bluetooth e controle remoto, na faixa dos R$ 200 a R$ 300, e tem nota alta. Fica entre o modelo básico e o mais completo da tabela.",
+   "ideal_para": "Quem quer conectar o celular e assistir filmes em casa sem precisar de recursos extras."
   },
   {
    "id": "22897433377",
-   "rotulo": "Mais barato e para decoração",
-   "porque": "Custa R$ 37,99, tem nota 4.9 e 2.505 vendidos. Projeta efeito de céu estrelado e galáxia, como uma luz noturna.",
-   "ideal_para": "Quem quer uma luz ambiente para o quarto ou para crianças dormirem melhor. Não serve para assistir filmes."
-  },
-  {
-   "id": "58212489293",
-   "rotulo": "Para farol de carro ou moto (não é projetor de imagem)",
-   "porque": "Custa R$ 48,00, tem nota 4.8 e 1.093 vendidos. É uma lâmpada H4 com lente, pensada para o farol, e não projeta imagem.",
-   "ideal_para": "Quem quer trocar a lâmpada do farol do carro ou da moto. Não use para projetar filmes."
+   "rotulo": "Para decorar o quarto",
+   "porque": "Não é um projetor de cinema: projeta um céu estrelado de galáxia para decoração noturna. É um dos mais vendidos da lista e está entre os mais baratos.",
+   "ideal_para": "Quem quer um efeito de céu estrelado no quarto, e não uma tela para filmes."
   }
  ],
  "como_escolher": [
-  "Defina primeiro o uso: filmes, decoração ou farol. Cada um pede um tipo de produto diferente.",
-  "Confira a conexão disponível (HDMI, Wi-Fi, Bluetooth) se for usar com TV box ou videogame.",
-  "Leia a resolução na descrição do anúncio, já que nomes de produtos às vezes trazem informações pouco claras.",
-  "Prefira ambiente escuro para projetar imagens, pois a luz do ambiente reduz a qualidade da projeção.",
-  "Compare nota e número de vendas, mas valorize também as avaliações recentes e a política de devolução da loja."
+  "Defina o uso principal: filmes, jogos, apresentações ou só decoração. Isso decide se vale a pena um modelo de cinema ou um projetor de luz.",
+  "Confira a resolução real na ficha técnica. Nomes com \"4K\" nem sempre batem com a resolução nativa do aparelho.",
+  "Observe o brilho em lúmens: ambientes claros pedem mais brilho, e um quarto escuro rende imagens melhores com menos potência.",
+  "Veja as conexões disponíveis, como Wi-Fi, Bluetooth, HDMI ou USB, para usar com TV box, notebook ou celular.",
+  "Verifique a fonte de energia e a autonomia da bateria, se houver, para saber se o aparelho serve ao uso que você imagina."
  ],
  "faq": [
   {
-   "q": "Mini projetor serve para assistir filme em casa?",
-   "a": "Sim, desde que o modelo tenha conexão adequada e você use em ambiente escuro. Modelos como o HY300 e o HY 320 da lista são voltados a esse uso, conforme o anúncio."
+   "q": "Mini projetor substitui a TV?",
+   "a": "Para filmes à noite, em ambiente escuro, muita gente usa como alternativa. Em salas claras a imagem perde contraste e fica menos nítida."
   },
   {
-   "q": "Projetor de farol de carro é o mesmo que mini projetor de imagem?",
-   "a": "Não. Os produtos \"H4 LED Projetor Farol\" são lâmpadas para o farol, com lente, e não projetam filmes ou fotos. Para projeção de imagem, procure modelos com entrada de vídeo e conexão sem fio."
+   "q": "Preciso de tela de projeção?",
+   "a": "Não é obrigatório, mas uma parede lisa e de cor clara ajuda bastante. Uma tela própria costuma dar imagem mais uniforme e com mais brilho."
   },
   {
-   "q": "Vale a pena comprar um modelo barato de projetor?",
-   "a": "Depende do uso. Para decoração ou luz noturna, modelos baratos atendem bem. Para filmes, a diferença de conexão e resolução costuma aparecer no preço, então compare as especificações no anúncio antes de decidir."
+   "q": "Qual a diferença entre projetor de cinema e projetor de luz decorativa?",
+   "a": "O de cinema exibe vídeos, filmes e apps. O decorativo projeta padrões de luz, como estrelas ou temas natalinos, e não serve para assistir conteúdo."
   }
  ],
- "descricao_meta": "Mini projetor vale a pena? Veja opções de R$ 37,99 a R$ 259,99 para cinema, decoração e farol, com dicas de escolha.",
+ "descricao_meta": "Mini projetor vale a pena? Veja para quem serve, os modelos da tabela e o que checar antes de comprar.",
  "slug": "mini-projetor-vale-a-pena",
  "pergunta": "Mini projetor vale a pena?",
  "nicho": "presentes",
- "escrito_em": 1796684196,
+ "escrito_em": 1798500189,
  "criado_em": 1796684196
 }

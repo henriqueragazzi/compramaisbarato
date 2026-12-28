@@ -1,58 +1,63 @@
 {
- "titulo": "Melhor guarda-roupa de solteiro até R$ 800 em 2026",
- "resposta_curta": "O melhor equilíbrio da lista é o Guarda-Roupa Solteiro Madesa Denver 2 Portas de Correr com Espelho, por R$ 699,99, com nota 4,9 e 488 vendidos. Se o foco é preço baixo, o Capri da Poquema sai por R$ 539,90 e é o fixo mais vendido da lista. Para quem não quer móvel fixo, há opções portáteis por cerca de R$ 90 a R$ 140.",
- "intro": "Para um guarda-roupa de solteiro com até R$ 800, há modelos fixos de duas ou seis portas e opções dobráveis bem mais baratas. Abaixo estão as escolhas por perfil, com base em nota, número de vendas e no que o nome do produto descreve. Confira medidas e fotos antes de comprar.",
+ "titulo": "Guarda-roupa solteiro bom e barato: 5 opções até R$ 800",
+ "resposta_curta": "Para um guarda-roupa solteiro bom e barato dentro de R$ 800, o Milano Branco Madesa de 2 portas de correr é a escolha mais equilibrada: fica na faixa dos R$ 600 e tem nota alta entre os listados. Se o orçamento for mais apertado, o Guarda Roupa Dobrável Organizador Armário Grande, abaixo de R$ 150, atende quem precisa de espaço extra com pouco gasto. Confira os valores atualizados na tabela abaixo.",
+ "intro": "Guarda-roupas solteiro em MDP costumam ficar entre R$ 600 e R$ 800, enquanto organizadores dobráveis custam bem menos. Abaixo, reunimos opções de móvel fixo e de armário dobrável, cada uma para um tipo de necessidade. Preço e nota mudam com frequência, então veja os valores atuais na tabela.",
  "escolhas": [
   {
+   "id": "22793269270",
+   "rotulo": "Melhor custo-benefício",
+   "porque": "Guarda-roupa solteiro de 2 portas de correr na cor branca, na faixa dos R$ 600, com nota alta entre os listados. Confira o preço atualizado na tabela abaixo.",
+   "ideal_para": "Quem quer um modelo simples e dentro do orçamento para um quarto pequeno."
+  },
+  {
    "id": "22593925633",
-   "rotulo": "Melhor avaliação entre os fixos",
-   "porque": "Nota 4,9 com 488 vendidos, por R$ 699,99 (26% de desconto). Tem espelho e duas portas de correr, o que ajuda a aproveitar melhor um quarto pequeno.",
-   "ideal_para": "Quem quer um modelo bem avaliado com espelho e aceita pagar um pouco mais perto do limite."
+   "rotulo": "Com espelho e mais vendido",
+   "porque": "Versão com espelho do Denver de 2 portas de correr, perto do teto de R$ 800. É o guarda-roupa solteiro mais vendido da lista.",
+   "ideal_para": "Quem quer espelho na porta e aceita gastar mais perto do limite do orçamento."
   },
   {
-   "id": "23793491071",
-   "rotulo": "Mais barato e mais vendido entre os fixos",
-   "porque": "Por R$ 539,90 (40% de desconto), é o menor preço entre os guarda-roupas de solteiro fixos da lista e tem 714 vendidos. Traz seis portas e duas gavetas, além de pés.",
-   "ideal_para": "Quem quer o menor gasto possível sem abrir mão de um móvel fixo com gavetas."
+   "id": "22936367344",
+   "rotulo": "Mais barato da tabela",
+   "porque": "Armário dobrável de tamanho grande, o item de menor preço da tabela, abaixo de R$ 150, com boa quantidade de vendas.",
+   "ideal_para": "Quem precisa de espaço extra para roupas com o menor gasto possível."
   },
   {
-   "id": "19060743730",
-   "rotulo": "Com gavetas para itens menores",
-   "porque": "Tem duas portas de correr e duas gavetas, na cor branca, com nota 4,8. Custa R$ 789,99, quase no limite do orçamento.",
-   "ideal_para": "Quem precisa de gavetas para roupas dobradas ou acessórios e pode usar quase todo o orçamento."
+   "id": "23798567021",
+   "rotulo": "Com gavetas",
+   "porque": "Closet modulado de 2 gavetas, na faixa dos R$ 600, disponível em acabamento rustic ou preto.",
+   "ideal_para": "Quem quer guardar roupas e também itens menores em gavetas."
   },
   {
-   "id": "58269668929",
-   "rotulo": "Portátil e mais vendido da lista",
-   "porque": "Nota 4,9 e 5.325 vendidos, por R$ 89,91. É um guarda-roupa portátil com oito prateleiras, sem a necessidade de um móvel fixo.",
-   "ideal_para": "Quem mora de aluguel, muda com frequência ou quer uma solução simples e barata para o quarto."
+   "id": "58264759897",
+   "rotulo": "Mais vendido da lista",
+   "porque": "Guarda-roupa dobrável multiuso com cabideiro e sapateira, abaixo de R$ 150. É o produto de maior volume de vendas da tabela.",
+   "ideal_para": "Quem quer organizar roupas e calçados de forma provisória ou em um espaço alugado."
   }
  ],
  "como_escolher": [
-  "Meça o espaço disponível na parede e a passagem até o móvel antes de comprar, principalmente se for de correr.",
-  "Considere quantas peças você guarda: cabides longos pedem mais altura, enquanto dobradas cabem em prateleiras e gavetas.",
-  "Compare o que está incluído no anúncio, como espelho, gavetas e pés, porque isso muda o preço final.",
-  "Para modelos portáteis, verifique se a capa e as prateleiras aguentam o peso das roupas que você pretende guardar.",
-  "Confira o prazo de entrega e a política de troca, pois móveis grandes costumam ter frete e regras próprias."
+  "Meça o espaço disponível na parede e a altura do teto antes de escolher a largura e a altura do modelo.",
+  "Modelos de 2 portas de correr economizam espaço, pois as portas não abrem para fora e não precisam de folga na frente.",
+  "Considere se você precisa de gavetas, prateleiras ou cabideiro: nem todo modelo tem os três.",
+  "Prefira móveis fixos quando o quarto for definitivo e armários dobráveis para espaços provisórios ou para complementar o guarda-roupa."
  ],
  "faq": [
   {
-   "q": "Vale mais a pena um guarda-roupa fixo ou um portátil?",
-   "a": "Depende da rotina. O fixo costuma ser mais estável e organizado para uso de longo prazo. O portátil é mais barato, fácil de mover e sem montagem fixa, por isso serve bem para quem muda de casa ou tem pouco espaço."
+   "q": "Vale mais a pena um guarda-roupa fixo ou um dobrável?",
+   "a": "Depende do uso. O fixo costuma ser mais estável e organizado para um quarto definitivo, enquanto o dobrável custa bem menos e serve bem para espaços provisórios ou como complemento."
   },
   {
-   "q": "Guarda-roupa de correr é melhor que o de abrir?",
-   "a": "Portas de correr economizam espaço, pois não precisam de área livre para abrir. Já as portas de abrir dão acesso mais amplo ao interior. Avalie o espaço do quarto antes de decidir."
+   "q": "Quais cuidados ter com guarda-roupas de MDP?",
+   "a": "Evite umidade excessiva e não sobrecarregue as prateleiras, pois o MDP pode ceder com peso concentrado. Limpe com pano levemente úmido e seque logo em seguida."
   },
   {
-   "q": "Como evitar erro ao escolher pelo preço?",
-   "a": "Não compare só o valor. Veja medidas, o que vem incluído e a nota dos compradores. Um modelo um pouco mais caro pode caber melhor no seu quarto e evitar devolução ou frete extra."
+   "q": "Qual erro comum ao comprar um guarda-roupa solteiro?",
+   "a": "Comprar sem medir o quarto. Confira a área livre para abrir gavetas ou portas e a distância até a cama ou a porta antes de fechar a compra."
   }
  ],
- "descricao_meta": "Guia de guarda-roupa de solteiro até R$ 800 em 2026: fixos e portáteis, com preços, notas e vendas para escolher melhor.",
+ "descricao_meta": "Guarda-roupa solteiro bom e barato até R$ 800: opções de 2 portas, com gavetas e dobráveis, com dicas para escolher o melhor para seu quarto.",
  "slug": "guarda-roupa-de-solteiro-bom-e-barato",
  "pergunta": "Guarda-roupa de solteiro bom e barato",
  "nicho": "moveis",
- "escrito_em": 1796684287,
+ "escrito_em": 1798500247,
  "criado_em": 1796684287
 }
