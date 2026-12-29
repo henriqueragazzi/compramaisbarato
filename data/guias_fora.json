@@ -11,6 +11,14 @@
   "para": "/n/beleza/",
   "motivo": "o texto admite que não achou o produto"
  },
+ "cabide-de-veludo-vale-a-pena": {
+  "para": "/guia/cabide-de-veludo-bom-e-barato/",
+  "motivo": "duplicado de cabide-de-veludo-bom-e-barato"
+ },
+ "qual-o-melhor-jogo-de-lencol-casal-custo-beneficio": {
+  "para": "/guia/qual-o-melhor-jogo-de-lencol-casal/",
+  "motivo": "duplicado de qual-o-melhor-jogo-de-lencol-casal"
+ },
  "qual-a-melhor-fonte-de-agua-para-gato": {
   "para": "/guia/fonte-de-agua-para-gato-vale-a-pena/",
   "motivo": "duplicado de fonte-de-agua-para-gato-vale-a-pena"
@@ -58,13 +66,5 @@
  "central-multimidia-com-carplay-barata-vale-a-pena": {
   "para": "/guia/central-multimidia-com-carplay-qual-comprar/",
   "motivo": "duplicado de central-multimidia-com-carplay-qual-comprar"
- },
- "cabide-de-veludo-vale-a-pena": {
-  "para": "/guia/cabide-de-veludo-bom-e-barato/",
-  "motivo": "duplicado de cabide-de-veludo-bom-e-barato"
- },
- "qual-o-melhor-jogo-de-lencol-casal-custo-beneficio": {
-  "para": "/guia/qual-o-melhor-jogo-de-lencol-casal/",
-  "motivo": "duplicado de qual-o-melhor-jogo-de-lencol-casal"
  }
 }

@@ -1,5 +1,5 @@
 {
- "proximo": 241,
+ "proximo": 253,
  "dias": {
   "2026-12-10": [
    {
@@ -4883,6 +4883,250 @@
       "link": "https://s.shopee.com.br/AAJq44O4GE",
       "n": 240,
       "curto": "Dispenser Automático de Sabão"
+     }
+    ]
+   }
+  ],
+  "2026-12-30": [
+   {
+    "hora": 9,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "49905629901",
+      "nome": "Haruharu Wonder Black Rice Probiotics Barrier Essence 120ml, 30ml",
+      "preco": 46.92,
+      "preco_antigo": 50.45,
+      "desconto": 7,
+      "nota": 5.0,
+      "vendas": 186,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134207-81ztp-mn2ildhqgfeu81",
+      "nicho": "beleza",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "haruharu-wonder-black-rice-probiotics-barrier-essence-120ml-30ml-49905629901",
+      "link": "https://s.shopee.com.br/3g6OYOLT8s",
+      "n": 241,
+      "curto": "Essência Clareadora Black Rice"
+     }
+    ]
+   },
+   {
+    "hora": 12,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "58220553867",
+      "nome": "Carregador Veicular Turbo 120w 4 Em 1 Tipo-c + 2 Cabos 1 Met",
+      "preco": 39.99,
+      "preco_antigo": 129.0,
+      "desconto": 69,
+      "nota": 4.9,
+      "vendas": 514,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257u-much5vl5wni861",
+      "nicho": "carro",
+      "a_partir": false,
+      "menor_30d": false,
+      "slug": "carregador-veicular-turbo-120w-4-em-1-tipo-c-2-cabos-1-met-58220553867",
+      "link": "https://s.shopee.com.br/3LTXl7bc1v",
+      "n": 242,
+      "curto": "Carregador Veicular Turbo"
+     },
+     {
+      "id": "47365517301",
+      "nome": "Bico Inflador de Pneus com Trava e Engate Rápido para Compressor Carro Moto e Bicicleta",
+      "preco": 14.99,
+      "preco_antigo": 36.56,
+      "desconto": 59,
+      "nota": 4.9,
+      "vendas": 214,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82586-mriyryputvr84f",
+      "nicho": "carro",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "bico-inflador-de-pneus-com-trava-e-engate-rapido-para-compressor-carro-47365517301",
+      "link": "https://s.shopee.com.br/70Mnrh1St7",
+      "n": 243,
+      "curto": "Bico Inflador de Pneus"
+     },
+     {
+      "id": "22999142010",
+      "nome": "Suporte magnético universal adesivo para painel de carro para celular e mini tablet Fast Swift-Snap",
+      "preco": 14.98,
+      "preco_antigo": 30.57,
+      "desconto": 51,
+      "nota": 4.9,
+      "vendas": 211,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgfxsaz0464g14",
+      "nicho": "carro",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "suporte-magnetico-universal-adesivo-para-painel-de-carro-para-celular-22999142010",
+      "link": "https://s.shopee.com.br/20yAAf7yKJ",
+      "n": 244,
+      "curto": "Suporte Magnético de Celular"
+     },
+     {
+      "id": "23893859412",
+      "nome": "Suporte de Celular Veicular Para Painel Carro Trava Ventosa Vidro 360º Graus Ajustavel Hmaston CJ-10",
+      "preco": 18.87,
+      "preco_antigo": 46.02,
+      "desconto": 59,
+      "nota": 4.9,
+      "vendas": 371,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825al-mfyd3d2pdaml59",
+      "nicho": "carro",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "suporte-de-celular-veicular-para-painel-carro-trava-ventosa-vidro-360o-23893859412",
+      "link": "https://s.shopee.com.br/5frSXOu0sf",
+      "n": 245,
+      "curto": "Suporte de Celular Veicular"
+     }
+    ],
+    "nicho": "carro"
+   },
+   {
+    "hora": 15,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "43979462223",
+      "nome": "Torneira de cozinha purificadora, água fria, bica móvel, duas saídas, cores preto e cromado",
+      "preco": 59.99,
+      "preco_antigo": 142.83,
+      "desconto": 58,
+      "nota": 4.9,
+      "vendas": 1556,
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvd191w5nxtxf6",
+      "nicho": "moveis",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "torneira-de-cozinha-purificadora-agua-fria-bica-movel-duas-saidas-core-43979462223",
+      "link": "https://s.shopee.com.br/30qga5okjN",
+      "n": 246,
+      "curto": "Torneira Purificadora"
+     }
+    ]
+   },
+   {
+    "hora": 18,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "19798672115",
+      "nome": "IWO X8 Smartwatch Bluetooth Masculino Feminino Esporte À Prova D'água Relógio Inteligente Digital",
+      "preco": 35.88,
+      "preco_antigo": 99.67,
+      "desconto": 64,
+      "nota": 4.7,
+      "vendas": 128,
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m4eciuy6s6xz96",
+      "nicho": "presentes",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "iwo-x8-smartwatch-bluetooth-masculino-feminino-esporte-a-prova-d-agua-19798672115",
+      "link": "https://s.shopee.com.br/1W1tyY4QYO",
+      "n": 247,
+      "curto": "Smartwatch Esportivo"
+     }
+    ]
+   },
+   {
+    "hora": 20,
+    "formato": "carrossel",
+    "itens": [
+     {
+      "id": "21934793724",
+      "nome": "Toalha de Mesa Quadrada 8 Lugares Lisa Texturatta 2,10x2,10m Toalha de Mesa Festa Elegante Cozzilar",
+      "preco": 68.9,
+      "preco_antigo": 127.59,
+      "desconto": 46,
+      "nota": 4.9,
+      "vendas": 891,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpjenxdtdjb460",
+      "nicho": "natal",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "toalha-de-mesa-quadrada-8-lugares-lisa-texturatta-2-10x2-10m-toalha-de-21934793724",
+      "link": "https://s.shopee.com.br/9pgxRO2oTI",
+      "n": 248,
+      "curto": "Toalha de Mesa Quadrada"
+     },
+     {
+      "id": "55568849809",
+      "nome": "Kit 9 Ramos de Bolinhas de Natal 3cm ou 4cm Enfeite Decorativo Natalino Vermelho e Dourado",
+      "preco": 37.95,
+      "preco_antigo": 94.88,
+      "desconto": 60,
+      "nota": 4.9,
+      "vendas": 202,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mu0s4x37gc1s12",
+      "nicho": "natal",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "kit-9-ramos-de-bolinhas-de-natal-3cm-ou-4cm-enfeite-decorativo-natalin-55568849809",
+      "link": "https://s.shopee.com.br/AAJnpzO5F1",
+      "n": 249,
+      "curto": "Ramos de Bolinhas de Natal"
+     },
+     {
+      "id": "45469714013",
+      "nome": "110V-220V Grande árvore de Natal de luxo de pinheiro 1.8/1.5m,1600/1100 galhos metros,com 100 LED,verde premium",
+      "preco": 99.99,
+      "preco_antigo": 256.38,
+      "desconto": 61,
+      "nota": 4.9,
+      "vendas": 186,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mvy9gscio8ow52",
+      "nicho": "natal",
+      "a_partir": false,
+      "menor_30d": true,
+      "slug": "110v-220v-grande-arvore-de-natal-de-luxo-de-pinheiro-1-8-1-5m-1600-110-45469714013",
+      "link": "https://s.shopee.com.br/1W1llYAcSU",
+      "n": 250,
+      "curto": "Árvore de Natal Luxo"
+     },
+     {
+      "id": "44269596004",
+      "nome": "Kit 2 ate 6 Enchimento Refil Almofada Decorativa 45x45 Espuma D22 Premium Alta Maciez",
+      "preco": 17.99,
+      "preco_antigo": 35.27,
+      "desconto": 49,
+      "nota": 4.8,
+      "vendas": 1406,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mwlk00351c0060",
+      "nicho": "natal",
+      "a_partir": true,
+      "menor_30d": true,
+      "slug": "kit-ate-6-enchimento-refil-almofada-decorativa-45x45-espuma-d22-premiu-44269596004",
+      "link": "https://s.shopee.com.br/6L73iF5IcW",
+      "n": 251,
+      "curto": "Refil de Almofada Decorativa"
+     }
+    ],
+    "nicho": "natal"
+   },
+   {
+    "hora": 22,
+    "formato": "reels",
+    "itens": [
+     {
+      "id": "21298105119",
+      "nome": "Hiper Kit 3 Cropped Top Feminino Canelado Com 2 Alças",
+      "preco": 37.99,
+      "preco_antigo": 90.45,
+      "desconto": 58,
+      "nota": 4.8,
+      "vendas": 214,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m85c2d5893w1d6",
+      "nicho": "esporte",
+      "a_partir": true,
+      "menor_30d": false,
+      "slug": "hiper-kit-3-cropped-top-feminino-canelado-com-2-alcas-21298105119",
+      "link": "https://s.shopee.com.br/7KzfknboIa",
+      "n": 252,
+      "curto": "Cropped Canelado Feminino"
      }
     ]
    }
