@@ -31,7 +31,7 @@ jobs:
           if not r: print(''); raise SystemExit
           idade = (d.datetime.now(d.timezone.utc) - d.datetime.fromisoformat(r['createdAt'].replace('Z', '+00:00'))).total_seconds() / 3600
           falhou = r['status'] == 'completed' and r['conclusion'] in ('startup_failure', 'failure') and r['event'] != 'workflow_dispatch'
-          atrasou = r['status'] == 'completed' and idade > 4
+          atrasou = r['status'] == 'completed' and idade > 26   # rodada diaria: so redispara se passar de 26h sem rodar
           print('disparar' if falhou or atrasou else '')
           ")
           rm -f ult.json
