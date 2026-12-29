@@ -1,58 +1,64 @@
 {
- "titulo": "Hub USB-C: qual comprar em 2026",
- "resposta_curta": "Para a maioria das pessoas, o melhor equilíbrio é o hub USB-C 8 em 1 com HDMI 4K, USB 3.0, RJ45, leitor de cartão e carregamento PD 100W, que custa R$ 49,80. Se o orçamento for menor, os modelos USB-C entre R$ 20 e R$ 40 atendem bem o uso básico. A escolha certa depende das portas que você usa no dia a dia.",
- "intro": "Hubs USB-C aumentam as conexões de um notebook com portas extras, como HDMI, rede, cartão de memória e pendrives. Os modelos desta lista variam de R$ 20,14 a R$ 49,80 e a diferença está principalmente no número e no tipo de portas. Veja abaixo as opções mais indicadas para cada necessidade.",
+ "titulo": "Hub USB-C em 2026: qual comprar e para quê",
+ "resposta_curta": "Para a maioria das pessoas, um hub USB-C 8 em 1 com HDMI, leitor de cartão e entradas USB é a escolha mais prática. Se você só precisa de leitor de cartão ou uma porta extra, existem opções mais simples e mais baratas na lista. Confira o preço e a nota atualizados na tabela abaixo antes de decidir.",
+ "intro": "Hub USB-C serve para ligar pendrive, cartão de memória, monitor e outros periféricos em um notebook ou celular que tem poucas portas. A lista tem desde adaptadores enxutos até estações com muitas saídas. Veja abaixo como escolher conforme o seu uso.",
  "escolhas": [
   {
    "id": "58263751179",
-   "rotulo": "Melhor geral",
-   "porque": "Reúne HDMI 4K, USB 3.0, RJ45, leitor SD/TF e carregamento PD 100W, segundo o nome do anúncio. Tem nota 4.9 e 517 vendidos, por R$ 49,80.",
-   "ideal_para": "Quem quer um hub completo para mesa de trabalho, com monitor externo e rede cabeada."
+   "rotulo": "Melhor opção completa",
+   "porque": "É a mais completa da lista: HDMI 4K, USB 3.0, RJ45 para rede cabeada, leitor SD/TF e carregamento PD de 100W. É a opção mais cara da tabela, mas concentra mais recursos.",
+   "ideal_para": "Quem usa home office ou trabalha com monitor externo, rede cabeada e carregamento do notebook pela mesma porta."
   },
   {
    "id": "58202588593",
-   "rotulo": "Mais vendido",
-   "porque": "É o modelo mais vendido da lista, com 1.132 unidades, nota 4.9 e preço de R$ 35,90. Traz entrada HD e leitor de cartão SD, conforme o nome.",
-   "ideal_para": "Quem busca um hub multifuncional com boa relação entre preço e número de portas."
+   "rotulo": "Mais vendido entre os 8 em 1",
+   "porque": "Está entre os hubs mais vendidos da lista e oferece várias portas de transferência, leitor de cartão e saída de vídeo. Tem nota alta e boa relação entre recursos e preço.",
+   "ideal_para": "Quem quer uma estação de acoplamento confiável para uso diário sem gastar com recursos que não vai usar."
   },
   {
-   "id": "58267862362",
-   "rotulo": "Com RJ45 e HDMI",
-   "porque": "Tem 8 portas, incluindo RJ45 e adaptador HDMI, com nota 4.9 e 533 vendidos. Custa R$ 39,90.",
-   "ideal_para": "Quem precisa de internet por cabo e de saída de vídeo ao mesmo tempo."
+   "id": "58271772175",
+   "rotulo": "Melhor custo-benefício entre os 8 em 1",
+   "porque": "É o de menor preço entre os hubs de 8 portas listados e também está entre os mais vendidos da tabela, com nota alta. Inclui leitor de cartão SD/TF, portas USB e saída de áudio de 3,5mm.",
+   "ideal_para": "Quem quer muitas portas e leitor de cartão gastando pouco."
   },
   {
-   "id": "42424992636",
-   "rotulo": "Mais barato",
-   "porque": "É o hub USB-C mais barato da lista, a R$ 20,14, com 5 portas e corpo de alumínio, segundo o anúncio. Tem nota 5.0, mas ainda com 170 vendas.",
-   "ideal_para": "Quem precisa só de algumas portas extras para pendrive e transferência de dados, com orçamento curto."
+   "id": "58272218651",
+   "rotulo": "Opção enxuta com HDMI e carregamento",
+   "porque": "Tem menos portas que os 8 em 1, mas traz HDMI 4K, USB 3.0 e carregamento PD de 100W. Fica entre as opções intermediárias de preço da lista.",
+   "ideal_para": "Quem precisa ligar uma TV ou monitor e carregar o notebook, sem precisar de leitor de cartão ou rede."
+  },
+  {
+   "id": "23094696654",
+   "rotulo": "Adaptador simples com leitor de cartão",
+   "porque": "É um dos mais baratos da tabela e combina conexão USB-C, leitor de cartão SD e TF e entrada OTG. Tem poucas portas, mas cobre o básico.",
+   "ideal_para": "Quem só quer ler cartão de memória ou conectar um pendrive ao celular ou tablet."
   }
  ],
  "como_escolher": [
-  "Liste as portas que você usa de verdade (HDMI, RJ45, cartão SD, pendrive, áudio) e escolha o hub que tenha essas opções, sem pagar por portas que não vai usar.",
-  "Confirme se o hub é USB-C e se o seu notebook tem essa entrada. Hubs com conector retangular precisam de porta USB-A.",
-  "Se pretende carregar o notebook pelo hub, veja se ele informa potência de carregamento (PD 100W, no caso de um dos modelos) e se é compatível com o carregador do seu aparelho.",
-  "Considere a nota e o número de vendas como indicadores, mas leia a descrição para checar as portas antes de comprar.",
-  "Prefira um modelo com mais portas se for usar monitor e periféricos ao mesmo tempo, pois hubs menores podem não dar conta de todas as conexões."
+  "Liste as portas que você usa de verdade, como HDMI para monitor, leitor SD/TF para câmera, USB para pendrive e RJ45 para rede, e compre o hub que cobre só isso.",
+  "Confira se o hub tem carregamento PD (Power Delivery). Se você quer carregar o notebook pela mesma porta, o carregamento precisa estar explícito na descrição.",
+  "Veja a versão da USB. USB 3.0 transfere arquivos grandes mais rápido que USB 2.0, então vale priorizar essa versão para pendrive e HD externo.",
+  "Compare o número de portas com a sua necessidade real. Mais portas nem sempre significam melhor uso, e um hub maior ocupa mais espaço na mesa e pesa mais.",
+  "Antes de comprar, verifique se o seu aparelho tem USB-C de fato. Alguns modelos antigos usam outro tipo de conector e precisarão de outro acessório."
  ],
  "faq": [
   {
-   "q": "Preciso de um hub com 8 portas?",
-   "a": "Nem sempre. Se você usa só um pendrive e um cartão de memória, um hub de 4 ou 5 portas basta. Já para monitor, rede e periféricos juntos, os modelos de 8 portas costumam ser mais práticos."
+   "q": "Hub USB-C com carregamento estraga a bateria do notebook?",
+   "a": "Não, desde que o carregador e o hub sejam compatíveis com a potência do notebook. O hub apenas repassa a energia de um carregador USB-C adequado, então confira se o notebook suporta carregamento por USB-C antes de comprar."
   },
   {
-   "q": "Qual a diferença entre hub USB-C e hub USB-A?",
-   "a": "O hub USB-C se conecta à entrada USB-C do notebook. O hub USB-A usa o conector retangular tradicional. Os modelos desta lista são de USB-C, então confirme qual entrada seu aparelho tem antes de comprar."
+   "q": "Preciso de hub se meu notebook já tem várias portas?",
+   "a": "Nem sempre. Um hub ajuda quando você precisa de portas que não existem no aparelho, como HDMI ou leitor de cartão, ou quando usa muitos periféricos ao mesmo tempo."
   },
   {
-   "q": "Um hub com carregamento serve para qualquer notebook?",
-   "a": "Não necessariamente. Verifique se o hub é compatível com o seu aparelho e se a potência de carregamento informada atende ao carregador do notebook. O valor de PD 100W indicado no anúncio é o limite do próprio hub, não uma garantia de carga máxima para qualquer modelo."
+   "q": "Como evitar hubs ruins?",
+   "a": "Desconfie de preços muito abaixo da média sem descrição clara das portas e da versão USB. Prefira produtos com nota alta, muitas avaliações e especificações detalhadas no anúncio."
   }
  ],
- "descricao_meta": "Hub USB-C: compare modelos de R$ 20 a R$ 50 com HDMI, RJ45, leitor SD e carregamento. Veja qual escolher para seu uso e suas portas.",
+ "descricao_meta": "Hub USB-C em 2026: veja qual comprar conforme seu uso, com opções 8 em 1, HDMI, leitor de cartão e carregamento PD. Compare na tabela.",
  "slug": "hub-usb-c-qual-comprar",
  "pergunta": "Hub USB-C: qual comprar?",
  "nicho": "tecnologia",
- "escrito_em": 1796715746,
+ "escrito_em": 1798550637,
  "criado_em": 1796715746
 }

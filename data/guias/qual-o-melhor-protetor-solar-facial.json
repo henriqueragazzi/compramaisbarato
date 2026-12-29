@@ -1,64 +1,70 @@
 {
- "titulo": "Melhor protetor solar facial em 2026: 5 opções e como escolher",
- "resposta_curta": "O protetor solar facial mais equilibrado da lista é o L'Oréal Paris Solar Expertise Efeito Make-Up FPS 70 (30 g), por R$ 48,90, com nota 4,9 e mais de 12 mil vendas. Se o orçamento for menor, o Hidrabene FPS 70 custa R$ 39,90 e é o mais vendido da lista. As opções vão de R$ 39,90 a R$ 139,00, conforme o tipo de pele e o uso.",
- "intro": "Protetor solar facial deve ser usado todos os dias, inclusive em dias nublados. A escolha certa depende do tipo de pele, do acabamento que você prefere e do quanto quer gastar. Abaixo estão opções de perfis diferentes, com base em nota, vendas, preço e no que o nome do produto descreve.",
+ "titulo": "Melhor protetor solar facial em 2026: 6 opções por perfil de pele",
+ "resposta_curta": "Para a maioria das peles, o protetor solar facial Hidrabene FPS 70 Toque Seco é a escolha mais segura: é o mais vendido da lista, tem nota alta e fica abaixo de R$ 50. Se a pele é oleosa, os Anasol são as melhores alternativas, também na faixa dos R$ 40. Confira o preço e a nota atualizados na tabela abaixo.",
+ "intro": "Não existe um protetor solar único para todo mundo. O ideal depende do tipo de pele, de a pele ser oleosa ou seca e de você querer ou não maquiagem por cima. Abaixo estão opções da lista, separadas por perfil.",
  "escolhas": [
   {
-   "id": "22999553517",
-   "rotulo": "Melhor geral",
-   "porque": "Tem nota 4,9 e mais de 12 mil vendas, com FPS 70 e acabamento efeito make-up, como indica o nome. Custa R$ 48,90 e é de marca conhecida.",
-   "ideal_para": "Quem quer um protetor facial de marca conhecida para o dia a dia, inclusive por baixo da maquiagem."
+   "id": "58270243088",
+   "rotulo": "Melhor geral e mais vendido",
+   "porque": "É o protetor facial mais vendido da lista, com FPS 70 e acabamento toque seco. Fica abaixo de R$ 50, o que o torna uma boa opção de custo-benefício.",
+   "ideal_para": "Quem quer um protetor facial de uso diário, com boa proteção e preço acessível."
   },
   {
-   "id": "58214668571",
-   "rotulo": "Mais vendido e mais barato",
-   "porque": "É o protetor facial com mais vendas da lista (mais de 29 mil), com FPS 70, nota 4,9 e preço de R$ 39,90. O 'clareador' no nome não garante resultado, então use como protetor.",
-   "ideal_para": "Quem busca custo baixo e um produto que muita gente já comprou."
+   "id": "58219280541",
+   "rotulo": "Pele oleosa",
+   "porque": "Traz FPS 50, fórmula oil free e promete toque seco e controle da oleosidade pelo nome. Está entre os mais baratos da lista e tem nota alta.",
+   "ideal_para": "Quem tem pele oleosa e quer um protetor leve que não deixe o rosto brilhando."
   },
   {
    "id": "58268769932",
-   "rotulo": "Para pele oleosa",
-   "porque": "O nome indica antioleosidade e antibrilho, com FPS 60 em 40 g. Tem nota 5,0 e custa R$ 39,90.",
-   "ideal_para": "Quem tem pele oleosa ou sente brilho no rosto ao longo do dia."
+   "rotulo": "Oleosidade e brilho",
+   "porque": "Combina FPS 60 com ação antioleosidade e antibrilho, segundo o nome. Vem em embalagem de 40g, na faixa dos R$ 40, com nota alta.",
+   "ideal_para": "Quem busca um uso diário para pele mista ou oleosa, com foco em reduzir o brilho ao longo do dia."
   },
   {
-   "id": "54916858731",
-   "rotulo": "Bastão para áreas específicas",
-   "porque": "Está no formato de bastão, com FPS 50 e 12,2 g, nota 5,0 e 986 vendas. Custa R$ 89,90 e tem 18% de desconto.",
-   "ideal_para": "Quem quer aplicar só em áreas pontuais, como testa e nariz, ou retocar o protetor ao longo do dia."
+   "id": "22999553517",
+   "rotulo": "Efeito maquiagem",
+   "porque": "É o protetor facial da L'Oréal com FPS 70 e efeito make-up, que deixa a pele com aspecto mais uniforme. Fica perto dos R$ 50 e está entre os mais vendidos da lista.",
+   "ideal_para": "Quem usa base ou maquiagem e quer um protetor que sirva de primeira camada para a pele ficar mais uniforme."
   },
   {
-   "id": "58208444702",
-   "rotulo": "Dois protetores com escolha de tom",
-   "porque": "O kit traz PS-01 FPS 60 e PS-05 FPS 70, e o nome indica que você escolhe o tom. Custa R$ 75,59, com nota 4,9 e 4.788 vendas.",
-   "ideal_para": "Quem quer ter dois protetores faciais por um preço intermediário e precisa de um tom específico."
+   "id": "58214668571",
+   "rotulo": "Com apelo clareador",
+   "porque": "Tem FPS 70 e, pelo nome, é voltado para quem busca um efeito clareador. Está abaixo de R$ 50 e tem nota alta.",
+   "ideal_para": "Quem quer um protetor facial com FPS alto e está interessado em um produto com apelo clareador. Os resultados variam de pessoa para pessoa."
+  },
+  {
+   "id": "19598142136",
+   "rotulo": "FPS mais alto",
+   "porque": "Tem FPS 95, o maior da lista, e vem em bastão com cor. Custa acima de R$ 100, por isso é a opção mais cara da tabela.",
+   "ideal_para": "Quem quer o FPS mais alto possível e não se importa em pagar mais por um formato em bastão, útil para aplicar em áreas pontuais como o contorno do rosto."
   }
  ],
  "como_escolher": [
-  "Confira o FPS no rótulo. Para uso diário no rosto, FPS 30 é o mínimo usual, e as opções desta lista vão de FPS 50 a FPS 95.",
-  "Verifique se o produto informa proteção UVA e UVB (ou amplo espectro), já que os dois tipos de raio atingem a pele.",
-  "Para pele oleosa, procure termos como antioleosidade ou toque seco. Para pele seca, dê preferência a textura mais hidratante.",
-  "Teste numa pequena área do pescoço ou atrás da orelha antes do uso frequente, para ver se a textura incomoda.",
-  "Protetores faciais costumam ser mais leves que os corporais. Se o corporal pesar no rosto, o facial costuma ser a escolha mais confortável."
+  "Confira o tipo de pele: oleosa pede fórmulas oil free ou matificantes; seca costuma se dar bem com textura mais hidratante.",
+  "FPS 30 ou mais é o mínimo recomendado para uso diário, e a proteção depende de aplicar a quantidade adequada e reaplicar ao longo do dia, principalmente se você ficar exposto ao sol.",
+  "Se você usa maquiagem, prefira um protetor com textura leve e que deixe a base aderir bem, como os de efeito make-up ou toque seco.",
+  "Verifique se o produto é de uso facial. Protetores corporais podem ser mais pesados ou oleosos para o rosto.",
+  "Compare o custo por grama: kits e embalagens maiores podem sair mais baratos, mas só compensam se você vai usar o produto inteiro antes da validade."
  ],
  "faq": [
   {
-   "q": "Preciso usar protetor solar facial dentro de casa?",
-   "a": "Os raios UVA atravessam vidros comuns, então o uso diário é indicado para quem passa tempo perto de janelas, mesmo sem sair de casa."
+   "q": "FPS 70 é melhor que FPS 50 para o rosto?",
+   "a": "Um FPS mais alto oferece uma proteção maior contra UVB, mas a diferença prática depende de como o produto é aplicado e reaplicado. Para uso diário, FPS 30 ou mais já é o recomendado. Escolha pelo conjunto: FPS, textura e se a pele aceita bem o produto."
   },
   {
-   "q": "Qual a diferença entre FPS 50 e FPS 70?",
-   "a": "Quanto maior o FPS, maior a proteção contra UVB, mas nenhum valor dispensa reaplicação. Em geral, reaplique a cada 2 horas e depois de suar ou se molhar."
+   "q": "Preciso de protetor solar facial mesmo em dias nublados?",
+   "a": "Sim. Parte dos raios UV atravessa as nuvens, por isso o uso diário é indicado mesmo quando o tempo não está ensolarado, principalmente se você passa tempo ao ar livre."
   },
   {
-   "q": "Posso usar protetor corporal no rosto?",
-   "a": "Pode, mas protetores faciais costumam ter textura mais leve e são pensados para a área do rosto. Se o corporal incomodar, prefira o facial."
+   "q": "Protetor facial pode ser usado junto com maquiagem?",
+   "a": "Pode. Aplique o protetor e espere a pele absorver antes de passar a base. Protetores com efeito make-up ou toque seco costumam facilitar essa combinação."
   }
  ],
- "descricao_meta": "Guia de protetor solar facial 2026: opções de R$ 39,90 a R$ 139,00, com FPS, tipo de pele e dicas para escolher e usar.",
+ "descricao_meta": "Veja os melhores protetores solares faciais por tipo de pele: toque seco, oil free, efeito make-up e FPS alto. Compare opções e confira preços na tabela.",
  "slug": "qual-o-melhor-protetor-solar-facial",
  "pergunta": "Qual o melhor protetor solar facial?",
  "nicho": "beleza",
- "escrito_em": 1796704345,
+ "escrito_em": 1798550529,
  "criado_em": 1796704345
 }

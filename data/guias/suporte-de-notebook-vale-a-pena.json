@@ -1,58 +1,64 @@
 {
- "titulo": "Suporte para notebook vale a pena? Guia de compra 2026",
- "resposta_curta": "Vale a pena para quem usa o notebook por muitas horas e quer a tela mais alta, na altura dos olhos. O suporte mais vendido da lista é o Suporte Notebook Alumínio Dobrável, por R$ 22,90, com nota 4,9. Há opções de R$ 15,99 a R$ 56,97, e a escolha depende do uso e do orçamento.",
- "intro": "Quem trabalha ou estuda com o notebook sobre a mesa ou a cama costuma sentir o pescoço e os ombros cansados. Um suporte eleva a tela e permite usar teclado e mouse externos, o que costuma deixar a postura mais confortável. A seguir, veja as opções da lista e como escolher a melhor para o seu caso.",
+ "titulo": "Suporte para notebook vale a pena em 2026? Veja quando compensa",
+ "resposta_curta": "Vale a pena para quem usa o notebook por horas, sobretudo em home office, porque elevar a tela ajuda a deixar a postura mais confortável. O suporte dobrável de alumínio é o mais vendido da tabela e fica na faixa dos R$ 20, enquanto modelos com cooler e kits completos custam mais. Confira o preço e a nota atualizados na tabela abaixo.",
+ "intro": "Quem trabalha ou estuda muito tempo com o notebook sobre a mesa costuma sentir o pescoço e os ombros cansados, porque a tela fica baixa. Um suporte eleva a tela até a altura dos olhos e, se o teclado for separado, deixa a digitação mais natural. Abaixo, os suportes e kits da lista, com o perfil de cada um.",
  "escolhas": [
   {
    "id": "58255940256",
    "rotulo": "Melhor custo-benefício e mais vendido",
-   "porque": "Tem nota 4,9 e quase mil unidades vendidas, o que indica boa aceitação dos compradores. Por R$ 22,90, é dobrável e pensado para home office.",
-   "ideal_para": "Quem quer um suporte simples, confiável e fácil de guardar."
-  },
-  {
-   "id": "22693830045",
-   "rotulo": "Mais barato com estojo",
-   "porque": "Custa R$ 15,99 e vem com estojo, além de ser ajustável e fino. A nota é 4,7, um pouco abaixo das outras opções.",
-   "ideal_para": "Quem quer gastar pouco e levar o suporte para viagens ou para o trabalho fora de casa."
+   "porque": "É o suporte de alumínio dobrável mais vendido da lista, com nota alta e preço na faixa dos R$ 20, o menor entre os suportes avulsos. Dobra facilmente para levar na mochila.",
+   "ideal_para": "Quem quer um suporte simples, barato e portátil para usar em casa ou no trabalho."
   },
   {
    "id": "58258453576",
-   "rotulo": "Com cooler para refrigeração",
-   "porque": "Traz ventilador de refrigeração 5V e 1000RPM, segundo o nome do produto. Tem nota 4,9 e custa R$ 56,97.",
-   "ideal_para": "Quem usa o notebook por longos períodos e quer ajudar a dissipar o calor."
+   "rotulo": "Melhor para esquentar menos",
+   "porque": "Traz cooler para auxiliar na refrigeração do notebook e tem design ergonômico, com nota alta. Fica na faixa dos R$ 50, acima dos suportes simples.",
+   "ideal_para": "Quem usa o notebook por longos períodos ou em tarefas pesadas e quer mais ventilação."
   },
   {
    "id": "19897763092",
-   "rotulo": "Base com LED, cooler e suporte para celular",
-   "porque": "Combina base refrigerada, iluminação LED e apoio para celular, com nota 4,9 e 418 vendidos. Custa R$ 42,90.",
-   "ideal_para": "Quem quer um suporte completo para notebook e celular na mesma base."
+   "rotulo": "Base com LED e cooler silencioso",
+   "porque": "Combina base refrigerada com cooler silencioso, iluminação LED e apoio para celular. Tem nota alta e está entre os mais vendidos da lista, na faixa dos R$ 40.",
+   "ideal_para": "Quem trabalha à noite ou em ambientes com pouca luz e quer um suporte com mais recursos."
+  },
+  {
+   "id": "22893899566",
+   "rotulo": "Kit com mouse e mousepad",
+   "porque": "Reúne suporte de alumínio, mouse sem fio recarregável com RGB e mousepad ergonômico, com nota alta. Fica na faixa dos R$ 40, uma forma de montar a mesa de trabalho de uma vez.",
+   "ideal_para": "Quem está montando um home office e quer resolver o suporte e o mouse juntos."
+  },
+  {
+   "id": "20598132068",
+   "rotulo": "Setup completo para home office",
+   "porque": "Inclui teclado e mouse sem fio, suporte para notebook e mousepad, compatível com PC, iPad, tablet e notebook. Fica na faixa dos R$ 60 e tem boa nota.",
+   "ideal_para": "Quem quer separar teclado e tela do notebook e montar uma estação de trabalho completa."
   }
  ],
  "como_escolher": [
-  "Confira o tamanho do notebook: o suporte deve sustentar a máquina com folga e não deixá-la instável.",
-  "Prefira ajuste de altura se você alterna entre trabalhar sentado e em pé ou se divide o uso com outras pessoas.",
-  "Se o notebook esquenta muito ao usar jogos ou programas pesados, um modelo com cooler pode ajudar na ventilação.",
-  "Para uso ocasional em sofá ou cama, um suporte dobrável e leve costuma ser mais prático do que uma base fixa.",
-  "Verifique se o material e o acabamento combinam com o uso diário, já que bases de alumínio tendem a ser mais firmes e duráveis."
+  "Confira a altura: a parte superior da tela deve ficar perto da altura dos olhos, para não precisar inclinar a cabeça para baixo.",
+  "Use teclado e mouse externos com o suporte. Assim a tela fica alta sem que você precise digitar com os braços elevados.",
+  "Verifique a estabilidade e o peso suportado. Suportes dobráveis são leves, mas precisam estar bem apoiados na mesa.",
+  "Prefira modelos com ventilação aberta se o notebook costuma esquentar. Cooler ajuda, mas a base vazada já faz diferença.",
+  "Cuidado com anúncios que misturam suporte de notebook com lupa ou amplificador de tela de celular. São produtos diferentes, então leia a descrição antes de comprar."
  ],
  "faq": [
   {
-   "q": "Suporte para notebook melhora a postura?",
-   "a": "Ele ajuda porque eleva a tela e permite usar teclado e mouse separados, o que tende a reduzir a inclinação do pescoço. Mesmo assim, não substitui pausas, alongamentos e uma cadeira adequada."
+   "q": "Suporte de notebook realmente melhora a postura?",
+   "a": "Ele ajuda a elevar a tela e pode deixar o uso mais confortável, mas não substitui pausas, alongamentos e uma cadeira adequada. O efeito depende do hábito de cada pessoa."
   },
   {
-   "q": "Cooler no suporte é necessário?",
-   "a": "Não é obrigatório. Ele pode ajudar em notebooks que esquentam com facilidade ou em uso prolongado, mas para tarefas leves o suporte simples costuma bastar."
+   "q": "Preciso de teclado externo se usar suporte?",
+   "a": "Não é obrigatório, mas costuma ser recomendado. Com a tela elevada, digitar direto no teclado do notebook fica mais alto, então um teclado e mouse separados tornam o uso mais prático."
   },
   {
-   "q": "Preciso de um suporte com ajuste de altura?",
-   "a": "Se você troca de posição ao longo do dia ou divide o equipamento com outra pessoa, o ajuste faz diferença. Para uso sempre na mesma altura, um modelo fixo pode ser suficiente."
+   "q": "Suporte com cooler vale a pena?",
+   "a": "Vale para quem usa o notebook por muitas horas ou com tarefas pesadas, já que o cooler ajuda na ventilação. Para uso leve e eventual, um suporte simples costuma bastar."
   }
  ],
- "descricao_meta": "Suporte para notebook vale a pena? Veja opções de R$ 15,99 a R$ 56,97, com cooler, dobrável e com ajuste, e saiba como escolher.",
+ "descricao_meta": "Suporte para notebook vale a pena? Veja os modelos da lista por perfil, do mais barato ao kit completo, e dicas para escolher em 2026.",
  "slug": "suporte-de-notebook-vale-a-pena",
  "pergunta": "Suporte de notebook vale a pena?",
  "nicho": "tecnologia",
- "escrito_em": 1796715680,
+ "escrito_em": 1798550576,
  "criado_em": 1796715680
 }

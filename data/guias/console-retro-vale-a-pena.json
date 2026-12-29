@@ -1,64 +1,64 @@
 {
- "titulo": "Console retrô vale a pena? Guia de compra 2026",
- "resposta_curta": "Vale a pena para quem quer nostalgia e jogos simples sem gastar muito. O Mini Game Retrô Portátil com 400 jogos, nota 4.9, custa R$ 51,99, e há opções de R$ 14,59 a R$ 179,99 conforme a quantidade de jogos, o tamanho da tela e a memória.",
- "intro": "Consoles retrô portáteis reúnem jogos clássicos em um aparelho pequeno e barato. A faixa de preço vai de cerca de R$ 15 a quase R$ 180, e a diferença está sobretudo na quantidade de jogos, no tamanho da tela e na memória. Veja as opções abaixo e o que considerar antes de comprar.",
+ "titulo": "Console retrô vale a pena em 2026? Guia rápido de compra",
+ "resposta_curta": "Vale a pena para quem quer relembrar jogos antigos, jogar de forma simples e gastar pouco. O modelo mais indicado para o caso geral é o portátil de tela 5.8\"/4.8\" com cerca de 10 mil jogos e 16GB, na faixa dos R$ 180. Se o objetivo é apenas se divertir sem gastar muito, há opções com 400 jogos clássicos bem mais baratas.",
+ "intro": "Console retrô é um portátil ou mini console com jogos antigos já instalados. Ele costuma custar bem menos que um videogame atual e funciona bem para nostalgia e jogos simples. Confira os preços e as notas atualizados na tabela abaixo.",
  "escolhas": [
   {
-   "id": "40685121486",
-   "rotulo": "Melhor avaliação com bom custo-benefício",
-   "porque": "Tem nota 4.9 e anuncia 400 jogos antigos dos anos 80 por R$ 51,99. É uma escolha equilibrada entre preço e variedade.",
-   "ideal_para": "Quem quer um primeiro console retrô sem gastar muito."
+   "id": "23393338627",
+   "rotulo": "Melhor geral",
+   "porque": "Combina tela dupla de opções (5.8\"/4.8\"), cerca de 10 mil jogos e 16GB, com nota alta e boa quantidade de vendas. Fica na faixa dos R$ 180.",
+   "ideal_para": "Quem quer um portátil com bastante variedade de jogos para usar no dia a dia."
   },
   {
    "id": "58210582561",
-   "rotulo": "Mais vendido na faixa de 400 jogos",
-   "porque": "Com 2259 vendas e nota 4.8, é um dos modelos mais procurados. O anúncio cita 400 jogos antigos dos anos 80 por R$ 56,99.",
-   "ideal_para": "Quem prefere seguir a escolha da maioria dos compradores."
+   "rotulo": "Mais vendido",
+   "porque": "É um dos líderes de vendas da lista, com cerca de 400 jogos antigos dos anos 80 e preço de entrada bem baixo.",
+   "ideal_para": "Quem quer experimentar o formato retrô sem investir muito."
   },
   {
-   "id": "23698342619",
-   "rotulo": "Mais barato",
-   "porque": "Custa R$ 14,59 e tem nota 4.8 com 2532 vendidos. O anúncio fala em 9999 minijogos retrô, mas é um aparelho bem simples.",
-   "ideal_para": "Quem quer apenas experimentar o formato ou presentear sem gastar muito."
+   "id": "19399893994",
+   "rotulo": "Econômico e portátil",
+   "porque": "Tela de 3 polegadas, saída para TV e bateria anunciada de até 6 horas, com preço na faixa de baixo custo da lista.",
+   "ideal_para": "Quem busca um console simples e barato para levar em viagens ou usar por pouco tempo."
   },
   {
-   "id": "23393338627",
+   "id": "23493275893",
+   "rotulo": "Para jogar na TV",
+   "porque": "É um stick com cerca de 20 mil jogos e dois controles sem fio, para ligar direto na televisão. Fica na faixa dos R$ 130.",
+   "ideal_para": "Quem quer jogar em família no sofá, com dois controles incluídos."
+  },
+  {
+   "id": "23793595084",
    "rotulo": "Tela maior e memória expansível",
-   "porque": "O anúncio traz tela de 5.8 polegadas, 16GB e memória expansível, com mais de 10000 jogos retrô. Custa R$ 179,99 e tem nota 4.8.",
-   "ideal_para": "Quem quer jogar por mais tempo e prefere uma tela maior."
-  },
-  {
-   "id": "58267165176",
-   "rotulo": "Bolsa de transporte",
-   "porque": "Tem nota 5.0 e custa R$ 49,99. Segundo o nome, é uma bolsa EVA rígida para modelos como R36S e RG353V, com slot para cartão SD.",
-   "ideal_para": "Quem já tem um desses consoles e quer protegê-lo para levar consigo."
+   "porque": "Tem tela de 4.8/4.3 polegadas, cerca de 10 mil jogos e memória expansível, com preço na faixa dos R$ 180.",
+   "ideal_para": "Quem prefere uma tela maior e quer poder ampliar o armazenamento depois."
   }
  ],
  "como_escolher": [
-  "Confira a lista de jogos antes de comprar: números como 10000 ou 9999 jogos são comuns em anúncios, e o que importa é se os títulos que você quer estão incluídos.",
-  "Considere o tamanho da tela. Telas menores deixam o aparelho mais compacto, mas podem cansar a vista em sessões longas.",
-  "Veja se o modelo aceita cartão de memória expansível, caso queira adicionar jogos depois.",
-  "Compare a autonomia de bateria informada no anúncio, principalmente se for jogar fora de casa.",
-  "Leia as avaliações dos compradores, sobretudo as que comentam sobre a qualidade dos controles e da tela."
+  "Desconfie de números muito altos de jogos: \"10 mil\" ou \"20 mil\" costumam incluir muitas versões parecidas ou de baixa qualidade. Veja mais as categorias e os títulos conhecidos.",
+  "Compare o tamanho da tela: telas de 3 polegadas são mais compactas, mas podem cansar a vista em sessões longas.",
+  "Verifique se há saída para TV, se você pretende jogar no sofá com outras pessoas.",
+  "Confira a bateria anunciada e o tipo de memória. Cartões de memória expansível ajudam a guardar mais jogos.",
+  "Prefira modelos com nota alta e muitas avaliações, para reduzir o risco de produto de qualidade irregular."
  ],
  "faq": [
   {
-   "q": "Console retrô é melhor que um videogame atual?",
-   "a": "Não necessariamente. Consoles retrô são mais baratos e simples, e servem bem para jogos antigos e de partidas rápidas. Quem busca gráficos modernos e títulos recentes deve olhar outras plataformas."
+   "q": "Console retrô vale mais a pena que um videogame atual?",
+   "a": "Depende do que você busca. Para nostalgia, jogos simples e preço baixo, o retrô costuma atender bem. Para gráficos atuais e jogos lançados recentemente, um videogame novo é a escolha mais adequada."
   },
   {
-   "q": "Vale a pena comprar um modelo com milhares de jogos?",
-   "a": "Depende do seu interesse. Muitos jogos em uma mesma máquina podem ser uma boa variedade, mas você provavelmente jogará apenas alguns títulos. Para quem gosta de explorar, a quantidade pesa mais."
+   "q": "Os jogos desses consoles são originais?",
+   "a": "Muitos são emulações ou versões reunidas de jogos antigos. A descrição de cada produto ajuda a entender o que vem instalado. Vale ler com atenção antes de comprar."
   },
   {
-   "q": "Preciso de bolsa para o console?",
-   "a": "Não é obrigatório, mas uma bolsa protege a tela e os botões em transporte. Vale a pena se você levar o aparelho com frequência, como em viagens ou deslocamentos."
+   "q": "Vale comprar um modelo com muitos jogos?",
+   "a": "Quantidade alta não garante qualidade. Escolha pelo conjunto: tela, bateria, nota do produto e os jogos que você realmente quer jogar."
   }
  ],
- "descricao_meta": "Console retrô vale a pena? Veja opções de R$ 14 a R$ 180, com dicas para escolher o modelo certo e evitar erros na compra.",
+ "descricao_meta": "Console retrô vale a pena? Veja o que considerar, os modelos mais vendidos e as faixas de preço atualizadas em 2026.",
  "slug": "console-retro-vale-a-pena",
  "pergunta": "Console retrô vale a pena?",
  "nicho": "tecnologia",
- "escrito_em": 1796715805,
+ "escrito_em": 1798550679,
  "criado_em": 1796715805
 }

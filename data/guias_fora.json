@@ -11,6 +11,10 @@
   "para": "/n/beleza/",
   "motivo": "o texto admite que não achou o produto"
  },
+ "protetor-solar-facial-bom-e-barato": {
+  "para": "/guia/qual-o-melhor-protetor-solar-facial/",
+  "motivo": "duplicado de qual-o-melhor-protetor-solar-facial"
+ },
  "prancha-de-cabelo-boa-e-barata": {
   "para": "/guia/qual-a-melhor-prancha-de-cabelo/",
   "motivo": "duplicado de qual-a-melhor-prancha-de-cabelo"
@@ -62,9 +66,5 @@
  "mochila-escolar-infantil-resistente-e-barata": {
   "para": "/guia/mochila-escolar-infantil-boa-e-barata/",
   "motivo": "duplicado de mochila-escolar-infantil-boa-e-barata"
- },
- "protetor-solar-facial-bom-e-barato": {
-  "para": "/guia/qual-o-melhor-protetor-solar-facial/",
-  "motivo": "duplicado de qual-o-melhor-protetor-solar-facial"
  }
 }
