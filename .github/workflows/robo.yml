@@ -2,8 +2,7 @@ name: Robô do site
 
 on:
   schedule:
-    - cron: "17 */3 * * *"   # a cada 3h: caça ofertas, escreve guias, publica, posta no Telegram
-    - cron: "41 12 * * 1"    # segunda 09:41 (Brasília): monitor de IA + relatório de comissões
+    - cron: "17 6 * * *"     # 1x/dia 03:17 (Brasília): coleta profunda, guias, publica (preço do dia, catálogo maior)
   workflow_dispatch:          # botão "Run workflow" para rodar na mão
 
 permissions:
@@ -18,7 +17,7 @@ concurrency:
 jobs:
   robo:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 120   # rodada diária profunda: coleta ~45 min + guias + publicação
     outputs:
       ok: ${{ steps.check.outputs.ok }}
     env:
@@ -53,7 +52,7 @@ jobs:
 
       - name: Caçador de ofertas
         if: steps.check.outputs.ok == 'true'
-        timeout-minutes: 28
+        timeout-minutes: 60
         run: python agents/cacador.py
 
       - name: Alertas de preço (Telegram)
@@ -99,10 +98,10 @@ jobs:
 
       # Telegram: agora em fila (1 post a cada ~1h30), postado pelo bot.yml
 
-      - name: Monitor de IA e comissões (semanal)
-        if: steps.check.outputs.ok == 'true' && github.event.schedule == '41 12 * * 1'
+      - name: Monitor de IA e comissões (segundas)
+        if: steps.check.outputs.ok == 'true' && github.event_name == 'schedule'
         run: |
-          python agents/analista.py --dias 7 || true
+          if [ "$(TZ=America/Sao_Paulo date +%u)" = "1" ]; then python agents/analista.py --dias 7 || true; fi
 
       - name: Salvar dados
         if: steps.check.outputs.ok == 'true'
