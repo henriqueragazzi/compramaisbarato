@@ -5,7 +5,7 @@ site:
   nome: "Compra Mais Barato"
   url: "https://www.compramaisbarato.com.br"   # sem barra no fim
   slogan: "Diga o que você precisa e a gente acha o melhor preço"
-  descricao: "Guias de compra e ofertas da Shopee para casa, pet, carro, presentes, beleza, tecnologia, esporte e bebê, com preço atualizado várias vezes ao dia."
+  descricao: "Guias de compra e ofertas da Shopee para casa, pet, carro, presentes, beleza, tecnologia, esporte e bebê, com preço atualizado todos os dias."
   telegram: "https://t.me/comprarmaisbarato"   # link do CANAL de ofertas
   telegram_bot: "CompraMaisBaratoBot"      # usuário do BOT de alertas, sem @, ex: CompraMaisBaratoBot
   whatsapp: ""          # link do canal (opcional)
@@ -23,11 +23,19 @@ filtros:
   vendas_minimas: 100
   comissao_minima: 0.03     # 3%
   max_produtos_por_nicho: 2500
-  por_nicho:            # regras próprias de um nicho (sobrepõem as de cima)
-    pet: { vendas_minimas: 50, nota_minima: 4.5 }
-    moveis: { vendas_minimas: 20, nota_minima: 4.5 }   # itens caros vendem menos unidades, mas pagam mais comissão
-    natal: { vendas_minimas: 50, nota_minima: 4.5 }
-    bebe: { vendas_minimas: 50, nota_minima: 4.6 }
+  por_nicho:            # regras próprias de um nicho (sobrepõem as de cima); max_produtos = teto do nicho
+    casa: { max_produtos: 6000 }
+    moveis: { vendas_minimas: 20, nota_minima: 4.5, max_produtos: 6000 }   # itens caros vendem menos unidades, mas pagam mais comissão
+    beleza: { max_produtos: 5000 }
+    tecnologia: { max_produtos: 4000 }
+    carro: { max_produtos: 4000 }
+    presentes: { max_produtos: 4000 }
+    ferramentas: { vendas_minimas: 50, nota_minima: 4.6, max_produtos: 4000 }
+    pet: { vendas_minimas: 50, nota_minima: 4.5, max_produtos: 3500 }
+    esporte: { max_produtos: 3500 }
+    bebe: { vendas_minimas: 50, nota_minima: 4.6, max_produtos: 3500 }
+    jardim: { max_produtos: 2500 }
+    natal: { vendas_minimas: 50, nota_minima: 4.5, max_produtos: 2000 }   # sazonal
   por_palavra:          # eletro grande: piso de preço barra acessório disfarçado; excluir barra balcão/suporte/capa
     maquina de lavar roupa: { preco_minimo: 700, excluir: [saco, capa, suporte, organizador, peca, reposicao] }
     lavadora de roupas:     { preco_minimo: 700, excluir: [saco, capa, suporte, organizador, peca, reposicao] }
@@ -47,15 +55,28 @@ filtros:
     fogao 4 bocas com forno: { preco_minimo: 600, excluir: [cooktop, balcao, gabinete, armario, suporte, capa, peca, reposicao] }
     ssd nvme:               { preco_minimo: 200, vendas_minimas: 50, excluir: [notebook, laptop, computador, pc gamer, case, adaptador] }
     bicicleta eletrica:     { preco_minimo: 1500, vendas_minimas: 50, excluir: [bateria, kit, acessorio, suporte, capa, carregador, pneu] }
+    furadeira parafusadeira: { preco_minimo: 150, excluir: [broca, bit, acessorio, capa, suporte] }
+    esmerilhadeira:         { preco_minimo: 150, excluir: [disco, acessorio, capa] }
+    serra circular:         { preco_minimo: 250, excluir: [lamina, disco, acessorio] }
+    lavadora de alta pressao: { preco_minimo: 300, excluir: [mangueira, bico, acessorio, capa] }
+    martelete:              { preco_minimo: 250, excluir: [broca, acessorio, capa] }
+    lixadeira orbital:      { preco_minimo: 150, excluir: [lixa, disco, acessorio] }
+    compressor de ar:       { preco_minimo: 400, excluir: [mangueira, acessorio, capa] }
+    gerador portatil:       { preco_minimo: 800, excluir: [capa, acessorio] }
+    cortador de grama:      { preco_minimo: 300, excluir: [fio, lamina, acessorio, capa] }
+    motosserra eletrica:    { preco_minimo: 250, excluir: [corrente, acessorio, capa] }
+    rocadeira:              { preco_minimo: 300, excluir: [fio, lamina, acessorio] }
+    esteira:                { preco_minimo: 800, vendas_minimas: 30, excluir: [capa, acessorio, esteira de yoga, tapete] }
+    bicicleta ergometrica:  { preco_minimo: 500, vendas_minimas: 30, excluir: [capa, acessorio] }
 
 # Caçador: busca por palavra e por categoria da Shopee (productCatId), com teto de tempo e de chamadas
 cacador:
-  paginas_por_palavra: 2
-  workers: 3                 # chamadas em paralelo (cada uma leva ~4 s)
-  minutos: 22                # orçamento da coleta; a rodada inteira do robô deve ficar abaixo de ~40 min
-  max_chamadas: 900          # por rodada (a cada 3h)
-  categorias_por_nicho: 8    # categorias-folha mais comuns nos produtos de cada nicho
-  paginas_por_categoria: 3   # por rodada; gira pelas páginas 1 a 15 (cobertura completa a cada 5 rodadas)
+  paginas_por_palavra: 4
+  workers: 4                 # chamadas em paralelo (cada uma leva ~4 s)
+  minutos: 45                # orçamento da coleta da rodada diária profunda (1x/dia de madrugada)
+  max_chamadas: 2200         # por rodada diária (~2.000 previstas; menos chamadas/dia que as 8 rodadas de 3h)
+  categorias_por_nicho: 12   # categorias-folha mais comuns nos produtos de cada nicho
+  paginas_por_categoria: 5   # por rodada; gira pelas páginas 1 a 15 (cobertura completa a cada 3 dias)
   paginas_max_categoria: 15
 
 # Nichos e palavras-chave que o Caçador pesquisa na API da Shopee
@@ -343,6 +364,21 @@ nichos:
       - vara de pesca carretilha
       - tênis puma masculino
       - bicicleta eletrica
+      - esteira
+      - bicicleta ergometrica
+      - elíptico
+      - banco de supino
+      - kit halteres ajustável
+      - barra fixa porta
+      - prancha stand up paddle
+      - caiaque inflável
+      - barraca 4 pessoas
+      - colchão inflável casal
+      - mochila cargueira
+      - garrafa térmica 1 litro
+      - relógio gps corrida
+      - óculos natação
+      - prancha de surf
   bebe:
     nome: "Bebê e criança"
     curto: "Bebê"
@@ -358,6 +394,76 @@ nichos:
       - blocos de montar
       - fantasia infantil
       - luminária infantil
+      - berço
+      - carrinho de bebê
+      - cadeirinha auto bebê
+      - banheira bebê
+      - extrator de leite elétrico
+      - babá eletrônica
+      - kit enxoval bebê
+      - andador bebê
+      - cercadinho bebê
+      - mesa e cadeira infantil
+      - bicicleta infantil
+      - patinete infantil
+      - skate infantil
+      - bola infantil
+      - boneca
+      - carrinho controle remoto
+      - quebra-cabeça infantil
+      - jogo de montar magnético
+      - piscina de bolinhas
+      - escorregador infantil
+  ferramentas:
+    nome: "Ferramentas e melhorias para casa"
+    curto: "Ferramentas"
+    emoji: "🔧"
+    palavras:
+      - furadeira parafusadeira
+      - kit de ferramentas
+      - esmerilhadeira
+      - serra circular
+      - lavadora de alta pressao
+      - escada alumínio
+      - caixa de ferramentas
+      - nível a laser
+      - trena laser
+      - compressor de ar
+      - pistola de pintura
+      - lixadeira orbital
+      - martelete
+      - jogo de chaves
+      - alicate amperímetro
+      - câmera de inspeção
+      - fechadura digital
+      - videoporteiro
+      - sensor de presença
+      - disjuntor
+      - chuveiro elétrico
+      - torneira elétrica
+      - aquecedor de água
+      - bomba d'água
+      - gerador portatil
+  jardim:
+    nome: "Jardim e área externa"
+    curto: "Jardim"
+    emoji: "🌱"
+    palavras:
+      - cortador de grama
+      - aparador de cerca viva
+      - mangueira expansível
+      - irrigação por gotejamento
+      - vaso autoirrigável
+      - rede de descanso
+      - guarda-sol ombrelone
+      - conjunto mesa cadeiras área externa
+      - churrasqueira portátil
+      - piscina inflável grande
+      - bomba filtro piscina
+      - luminária solar jardim
+      - soprador de folhas
+      - motosserra eletrica
+      - rocadeira
 # Robôs de IA e buscadores que PODEM ler o site (é isso que faz o ChatGPT citar você)
 robos_permitidos:
   - OAI-SearchBot

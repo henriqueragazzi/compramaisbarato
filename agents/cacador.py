@@ -222,10 +222,12 @@ def rodar(somente_nicho=None):
         p["queda"] = round((max(anteriores) - p["preco"]) / max(anteriores) * 100) if anteriores and max(anteriores) > p["preco"] else 0
         p["score"] = round(pontuacao(p) + bonus(cliques.get(pid, 0)), 2)
 
-    # limita tamanho por nicho
+    # limita tamanho por nicho (teto próprio em filtros.por_nicho.<nicho>.max_produtos,
+    # com fallback para o teto único filtros.max_produtos_por_nicho)
     for chave in cfg["nichos"]:
+        teto = f.get("por_nicho", {}).get(chave, {}).get("max_produtos", f["max_produtos_por_nicho"])
         do_nicho = sorted((p for p in produtos.values() if p["nicho"] == chave), key=lambda p: -p["score"])
-        for p in do_nicho[f["max_produtos_por_nicho"]:]:
+        for p in do_nicho[teto:]:
             produtos.pop(p["id"], None)
 
     # histórico só dos últimos 90 dias
