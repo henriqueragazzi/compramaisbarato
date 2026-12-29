@@ -1,0 +1,64 @@
+{
+ "como_escolher": [
+  "Autonomia anunciada é em condição ideal: peso do ciclista, subidas e uso só no acelerador reduzem bastante o alcance real. Escolha bateria com folga sobre o seu trajeto diário.",
+  "Confira se o modelo é dobrável e o peso total: isso decide se cabe no elevador, no porta-malas e se dá para subir escada com ela.",
+  "Veja o tipo de bateria no anúncio: lítio costuma ser mais leve e durar mais ciclos que chumbo, mas encarece a troca futura.",
+  "Confira velocidade máxima, freios e se há assistência ou peças no Brasil antes de fechar, porque manutenção é o custo escondido da categoria.",
+  "Compare nota e volume de vendas juntos na tabela: nota alta com muitas unidades vendidas é sinal mais confiável que nota máxima com poucas vendas."
+ ],
+ "criado_em": 1798545804,
+ "descricao_meta": "Bicicleta elétrica boa e barata em 2026: 5 opções da dobrável de entrada às SKYBOARD Cullinan e Basket, com preço conferido na tabela.",
+ "escolhas": [
+  {
+   "id": "58215700342",
+   "ideal_para": "Quem usa todo dia para trabalhar ou estudar e quer autonomia com folga sem ir ao topo de preço.",
+   "porque": "A SKYBOARD Cullinan MAX anuncia a bateria maior e a autonomia mais longa entre as Cullinan da lista, com volume de vendas relevante, na faixa intermediária de preço.",
+   "rotulo": "Melhor custo-benefício (Cullinan MAX)"
+  },
+  {
+   "id": "58217716573",
+   "ideal_para": "Orçamento apertado, pouco espaço em casa ou primeiro teste com bicicleta elétrica.",
+   "porque": "A dobrável para adultos é a mais vendida desta lista e o degrau mais baixo de preço, bem abaixo das demais, pensada para compras e deslocamentos curtos.",
+   "rotulo": "Degrau mais baixo da lista (dobrável)"
+  },
+  {
+   "id": "58265540620",
+   "ideal_para": "Quem quer a linha Cullinan pagando um pouco menos e aceita autonomia menor.",
+   "porque": "A SKYBOARD Cullinan PRO permite escolher o tamanho da bateria no anúncio, um degrau abaixo da MAX em preço, para quem não precisa da autonomia máxima.",
+   "rotulo": "Cullinan PRO com bateria à escolha"
+  },
+  {
+   "id": "58208880170",
+   "ideal_para": "Quem leva outra pessoa ou carga com frequência e precisa de estrutura reforçada.",
+   "porque": "A Cullinan atualizada anuncia dois assentos e capacidade de carga maior, no mesmo degrau de preço da PRO, para levar garupa ou compras pesadas.",
+   "rotulo": "Dois assentos e carga maior"
+  },
+  {
+   "id": "21998198477",
+   "ideal_para": "Quem faz mercado de bicicleta e faz questão da cesta e do quadro estilo retrô.",
+   "porque": "A Basket WX-03, com cesta e bateria de chumbo, é o topo de preço desta lista, voltada a quem prioriza carregar compras e o visual clássico com cesta.",
+   "rotulo": "Basket com cesta (topo da lista)"
+  }
+ ],
+ "escrito_em": 1798545804,
+ "faq": [
+  {
+   "a": "Nesta lista, a dobrável de entrada fica na faixa dos R$ 2.000 e pouco, as Cullinan ficam na casa dos R$ 3.000 e a Basket com cesta passa dos R$ 4.000. Confira o preço exato e a data na tabela, porque os valores mudam a cada rodada.",
+   "q": "Quanto custa uma bicicleta elétrica boa e barata?"
+  },
+  {
+   "a": "Vale para quem tem pouco espaço, usa transporte público em parte do trajeto ou faz percursos curtos. Para trajeto longo todo dia, um modelo de quadro fixo com bateria maior costuma entregar mais autonomia e conforto.",
+   "q": "Bicicleta elétrica dobrável vale a pena?"
+  },
+  {
+   "a": "Depende das características do modelo, como potência e velocidade máxima, e das regras locais. Confira as especificações no anúncio e a regulamentação da sua cidade antes de comprar.",
+   "q": "Precisa de habilitação para bicicleta elétrica?"
+  }
+ ],
+ "intro": "Bicicleta elétrica para deslocamento diário pede atenção a três coisas: autonomia real da bateria, peso para guardar e carregar, e se o modelo é dobrável ou de quadro fixo. Abaixo estão cinco opções reais à venda na Shopee, da dobrável de entrada aos modelos com bateria maior e cesta, com preço, nota e vendas na tabela datada.",
+ "nicho": "esporte",
+ "pergunta": "Qual bicicleta elétrica comprar com bom custo-benefício?",
+ "resposta_curta": "Para a maioria das pessoas, a SKYBOARD Cullinan MAX é a escolha mais equilibrada desta lista: bateria maior, autonomia anunciada mais longa e volume de vendas relevante, na faixa intermediária de preço entre a dobrável de entrada e a Basket de topo. Quem quer gastar o mínimo pode começar pela dobrável, que é a mais vendida da lista e fica bem abaixo das demais. Confira o preço exato e a data na tabela, porque os valores mudam a cada rodada.",
+ "slug": "bicicleta-eletrica-custo-beneficio-qual-comprar",
+ "titulo": "Bicicleta elétrica custo-benefício em 2026: 5 opções para o dia a dia"
+}

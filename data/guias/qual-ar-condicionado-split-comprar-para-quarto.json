@@ -1,57 +1,64 @@
 {
- "titulo": "Qual ar-condicionado split comprar para quarto em 2026",
- "resposta_curta": "Para a maioria dos quartos, o Midea Ecomaster Inverter de 9.000 BTUs é a escolha mais segura: é o split mais vendido da lista, tem nota 4.9 e custa R$ 2.169,00. Se quiser inverter com preço um pouco menor, o Electrolux de 9.000 BTUs sai por R$ 2.129,35. Os splits desta lista ficam entre R$ 2.064,13 e R$ 3.038,04.",
- "intro": "Splits para quarto costumam ficar entre 9.000 e 12.000 BTUs, que atendem bem a ambientes pequenos e médios. Abaixo estão opções com preços, notas e número de vendas da lista. A escolha final depende do tamanho do seu quarto.",
+ "como_escolher": [
+  "Meça o quarto: como referência comum, cerca de 600 BTUs por metro quadrado, aumentando se houver muito sol, telhado sem laje ou mais de duas pessoas dormindo.",
+  "Prefira inverter para uso noturno longo: ele varia a potência em vez de ligar e desligar o compressor, o que costuma reduzir consumo e ruído.",
+  "Confira a voltagem anunciada e se a rede do quarto é compatível antes de comprar; a maioria dos splits desta faixa é 220V.",
+  "Some frete e instalação ao preço: em split, a instalação profissional é cobrada à parte e muda o custo-benefício real.",
+  "Compare nota e volume de vendas juntos na tabela: nota alta com muitas unidades vendidas é sinal mais confiável que nota máxima com poucas vendas."
+ ],
+ "criado_em": 1795570523,
+ "descricao_meta": "Ar-condicionado split para quarto em 2026: 5 opções inverter de 9.000 e 12.000 BTUs, do mais vendido ao LG Dual Inverter, com preço conferido na tabela.",
  "escolhas": [
   {
-   "id": "58220150378",
-   "rotulo": "Melhor geral para quarto",
-   "porque": "É o split de 9.000 BTUs mais vendido da lista, com nota 4.9 e tecnologia inverter. Costuma ser indicado para quartos de tamanho pequeno a médio.",
-   "ideal_para": "Quem quer um modelo popular, com boa avaliação, para quarto de casal ou solteiro."
+   "id": "58214434050",
+   "ideal_para": "Quartos médios ou que pegam sol, de quem quer o modelo mais procurado gastando o mínimo da lista.",
+   "porque": "O Philco Eco Inverter de 12.000 BTUs é o split mais vendido desta lista e fica no degrau mais baixo de preço entre os listados, mesmo com a capacidade maior.",
+   "rotulo": "Melhor custo-benefício (mais vendido, 12.000 BTUs)"
   },
   {
-   "id": "58214792212",
-   "rotulo": "Inverter com preço mais baixo entre os 9.000 BTUs",
-   "porque": "Tem a tecnologia Full Inverter, nota 4.9 e custa R$ 2.129,35, um pouco abaixo do modelo Midea de mesma capacidade.",
-   "ideal_para": "Quem busca economia no preço sem abrir mão da capacidade de 9.000 BTUs."
+   "id": "58211347237",
+   "ideal_para": "Quem quer 12.000 BTUs e prefere comparar outra marca antes de decidir.",
+   "porque": "O Agratto Zen Top inverter de 12.000 BTUs fica um degrau acima do mais vendido em preço, como alternativa de mesma capacidade.",
+   "rotulo": "12.000 BTUs um degrau acima"
   },
   {
-   "id": "58208759657",
-   "rotulo": "Mais barato split da lista",
-   "porque": "Por R$ 2.064,13, é o split de menor preço entre os disponíveis, com capacidade de 12.000 BTUs e nota 4.9.",
-   "ideal_para": "Quem tem quarto maior e quer a capacidade extra gastando o mínimo."
+   "id": "58117240567",
+   "ideal_para": "Quartos pequenos, onde 9.000 BTUs atendem com folga e o Wi-Fi ajuda a programar o uso.",
+   "porque": "O Hisense inverter de 9.000 BTUs com Wi-Fi é a opção de menor capacidade da lista, pensada para quartos pequenos, em preço próximo ao dos modelos de 12.000 BTUs de entrada.",
+   "rotulo": "9.000 BTUs para quarto pequeno"
   },
   {
-   "id": "58218413765",
-   "rotulo": "Nota máxima com 12.000 BTUs",
-   "porque": "Tem nota 5.0, inverter e 12.000 BTUs, por R$ 2.281,52. Fica entre o modelo Midea de 9.000 e o de 12.000 em preço.",
-   "ideal_para": "Quem dá peso à avaliação dos compradores e precisa de capacidade maior para o quarto."
+   "id": "58266067798",
+   "ideal_para": "Quartos pequenos de quem faz questão de uma marca com rede de assistência ampla.",
+   "porque": "O Midea Air Volution inverter de 9.000 BTUs fica um degrau acima do outro modelo de mesma capacidade, para quem prioriza a marca.",
+   "rotulo": "9.000 BTUs de marca conhecida"
+  },
+  {
+   "id": "58265302556",
+   "ideal_para": "Quem aceita pagar o topo da lista pela marca e pela rede de assistência.",
+   "porque": "O LG Dual Inverter de 12.000 BTUs é o topo de preço desta lista, com volume de vendas relevante, para quem prioriza a marca premium.",
+   "rotulo": "Marca premium (LG Dual Inverter 12.000 BTUs)"
   }
  ],
- "como_escolher": [
-  "Meça a área do quarto e use isso como base para escolher entre 9.000 e 12.000 BTUs. Ambientes maiores ou muito ensolarados pedem mais capacidade.",
-  "Prefira o modelo inverter se o aparelho ficará ligado muitas horas por dia, pois ele ajusta a potência em vez de ligar e desligar o tempo todo.",
-  "Confirme a voltagem: todos os modelos desta lista são 220V, então verifique se a tomada do quarto é compatível.",
-  "Antes de comprar, veja se o preço inclui a instalação e se a parede e a rede elétrica do quarto comportam o aparelho."
- ],
+ "escrito_em": 1798545804,
  "faq": [
   {
-   "q": "Split de 9.000 ou 12.000 BTUs é melhor para quarto?",
-   "a": "Depende da área e da exposição ao sol. Quartos pequenos costumam ser atendidos pelo de 9.000 BTUs, e quartos maiores ou muito quentes podem pedir o de 12.000 BTUs."
+   "a": "Nesta lista, os modelos ficam na faixa dos R$ 2.000, com o mais vendido no degrau mais baixo e o premium bem acima dos demais. Some frete e instalação ao orçamento e confira o preço exato e a data na tabela, porque os valores mudam a cada rodada.",
+   "q": "Quanto custa um ar-condicionado split para quarto?"
   },
   {
-   "q": "Vale a pena pagar mais por um split inverter?",
-   "a": "O inverter adapta a potência ao ambiente e tende a fazer menos barulho de ligar e desligar. Se o aparelho ficará ligado por muitas horas, a diferença de preço pode compensar no uso diário."
+   "a": "Depende do tamanho e do sol: quartos pequenos costumam ser atendidos pelo de 9.000 BTUs, enquanto quartos médios, muito quentes ou com duas pessoas pedem o de 12.000 BTUs.",
+   "q": "Split de 9.000 ou 12.000 BTUs é melhor para quarto?"
   },
   {
-   "q": "Quais cuidados ajudam o split a durar mais?",
-   "a": "Limpe os filtros periodicamente, mantenha a unidade externa desobstruída e, se possível, faça manutenção profissional de tempos em tempos. Isso ajuda no desempenho e na conservação do aparelho."
+   "a": "Para quarto, em geral sim: ligado a noite toda, o inverter tende a consumir menos e fazer menos barulho de liga e desliga que o modelo convencional.",
+   "q": "Vale a pena pagar mais por um split inverter?"
   }
  ],
- "descricao_meta": "Qual split comprar para quarto em 2026? Veja opções de 9.000 e 12.000 BTUs inverter, com preços, notas e dicas para escolher.",
- "slug": "qual-ar-condicionado-split-comprar-para-quarto",
- "pergunta": "Qual ar-condicionado split comprar para quarto",
+ "intro": "Quarto pede split silencioso e econômico para a noite toda, por isso esta lista reúne só modelos inverter de 9.000 e 12.000 BTUs reais à venda na Shopee. A capacidade certa depende do tamanho do quarto e do sol que ele recebe; abaixo estão cinco opções com preço, nota e vendas na tabela datada.",
  "nicho": "moveis",
- "escrito_em": 1797385415,
- "criado_em": 1795570523
+ "pergunta": "Qual ar-condicionado split comprar para quarto",
+ "resposta_curta": "Para a maioria dos quartos, o Philco Eco Inverter de 12.000 BTUs é a escolha mais segura desta lista: é o split mais vendido aqui e, mesmo sendo de 12.000 BTUs, fica no degrau mais baixo de preço entre os listados. Quartos pequenos podem descer para os modelos de 9.000 BTUs da lista, e quem faz questão de marca premium encontra o LG Dual Inverter no topo. Confira o preço exato e a data na tabela.",
+ "slug": "qual-ar-condicionado-split-comprar-para-quarto",
+ "titulo": "Qual ar-condicionado split comprar para quarto em 2026: 5 opções inverter"
 }
