@@ -1,0 +1,33 @@
+# Perguntas achadas pelos agentes de pesquisa (agents/pesquisador.py). Pode apagar as ruins.
+jardim:
+- pergunta: Qual a melhor roçadeira para comprar?
+  busca:
+  - roçadeira
+  origem: google
+  de: melhor roçadeira | qual a melhor roçadeira comprar | melhor roçadeira a gasolina e elétrica
+  em: '2026-12-29'
+- pergunta: Qual o melhor soprador de folhas para comprar?
+  busca:
+  - soprador de folhas
+  origem: google
+  de: melhor soprador de folhas a bateria
+  em: '2026-12-29'
+- pergunta: Qual a melhor luminária solar para jardim?
+  busca:
+  - luminária solar
+  origem: google
+  de: melhor luminaria solar jardim
+  em: '2026-12-29'
+- pergunta: Qual a melhor piscina inflável grande?
+  busca:
+  - piscina inflável
+  origem: google
+  de: melhor piscina inflavel grande
+  em: '2026-12-29'
+esporte:
+- pergunta: Qual a melhor rede de descanso para comprar?
+  busca:
+  - rede de descanso
+  origem: google
+  de: melhor rede de descanso do brasil
+  em: '2026-12-29'
