@@ -11,6 +11,18 @@
   "para": "/n/beleza/",
   "motivo": "o texto admite que não achou o produto"
  },
+ "prancha-de-cabelo-boa-e-barata": {
+  "para": "/guia/qual-a-melhor-prancha-de-cabelo/",
+  "motivo": "duplicado de qual-a-melhor-prancha-de-cabelo"
+ },
+ "central-multimidia-com-carplay-barata-vale-a-pena": {
+  "para": "/guia/central-multimidia-com-carplay-qual-comprar/",
+  "motivo": "duplicado de central-multimidia-com-carplay-qual-comprar"
+ },
+ "carregador-veicular-turbo-qual-comprar": {
+  "para": "/guia/carregador-veicular-turbo-bom-e-barato/",
+  "motivo": "duplicado de carregador-veicular-turbo-bom-e-barato"
+ },
  "cabide-de-veludo-vale-a-pena": {
   "para": "/guia/cabide-de-veludo-bom-e-barato/",
   "motivo": "duplicado de cabide-de-veludo-bom-e-barato"
@@ -35,10 +47,6 @@
   "para": "/guia/melhor-umidificador-de-ar-para-quarto/",
   "motivo": "duplicado de melhor-umidificador-de-ar-para-quarto"
  },
- "carregador-veicular-turbo-qual-comprar": {
-  "para": "/guia/carregador-veicular-turbo-bom-e-barato/",
-  "motivo": "duplicado de carregador-veicular-turbo-bom-e-barato"
- },
  "mop-giratorio-bom-e-barato": {
   "para": "/guia/qual-o-melhor-mop-giratorio-para-comprar/",
   "motivo": "duplicado de qual-o-melhor-mop-giratorio-para-comprar"
@@ -58,13 +66,5 @@
  "protetor-solar-facial-bom-e-barato": {
   "para": "/guia/qual-o-melhor-protetor-solar-facial/",
   "motivo": "duplicado de qual-o-melhor-protetor-solar-facial"
- },
- "prancha-de-cabelo-boa-e-barata": {
-  "para": "/guia/qual-a-melhor-prancha-de-cabelo/",
-  "motivo": "duplicado de qual-a-melhor-prancha-de-cabelo"
- },
- "central-multimidia-com-carplay-barata-vale-a-pena": {
-  "para": "/guia/central-multimidia-com-carplay-qual-comprar/",
-  "motivo": "duplicado de central-multimidia-com-carplay-qual-comprar"
  }
 }

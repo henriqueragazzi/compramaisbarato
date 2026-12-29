@@ -1,58 +1,58 @@
 {
- "titulo": "Melhor carregador veicular turbo barato até R$ 80 em 2026",
- "resposta_curta": "O Carregador Veicular Turbo H'maston 67W (Tipo C + USB) tem o melhor custo-benefício da lista, por R$ 26,99, com nota 4.9 e 439 vendidos. Se o orçamento for menor, há modelos de 60W por R$ 19,99. Para quem quer mais portas e voltímetro, a opção de 4 portas PD custa R$ 45,99.",
- "intro": "Para carregar o celular rápido no carro sem gastar muito, vale olhar a potência total, o tipo de porta e se há USB-C com Power Delivery (PD). Reunimos opções entre R$ 19,99 e R$ 45,99, todas dentro do seu limite de R$ 80. A seleção considera nota, número de vendas e o que o nome do produto informa.",
+ "titulo": "Carregador veicular turbo bom e barato em 2026: 4 opções até R$ 80",
+ "resposta_curta": "Para um carregador veicular turbo barato e confiável, a melhor escolha costuma ser um modelo de 120 W com cabos inclusos, na faixa dos R$ 40 a R$ 50, compatível com iPhone e Android. Se o orçamento for o menor possível, o carregador de 60 W com duas portas USB-C fica bem abaixo disso. Confira o preço e a nota atualizados na tabela abaixo.",
+ "intro": "'Turbo' é um termo de marketing usado em muitos modelos, então vale olhar o que realmente importa: tipo de conector, potência total e cabos inclusos. A lista abaixo reúne opções de perfis diferentes, todas abaixo de R$ 80. Preços e notas mudam com o tempo, por isso confira os valores atualizados na tabela.",
  "escolhas": [
   {
-   "id": "22192955685",
-   "rotulo": "Melhor custo-benefício",
-   "porque": "Traz 67W com saídas Tipo-C e USB, nota 4.9 e 439 vendidos. Fica num ponto intermediário de preço, com boa relação entre potência e valor.",
-   "ideal_para": "Quem quer um carregador confiável para o dia a dia sem pagar caro."
+   "id": "20999580796",
+   "rotulo": "Mais vendido da lista",
+   "porque": "Carregador retrátil 4 em 1 com luz LED e potência anunciada de 120 W. É um dos líderes de vendas entre os listados e tem nota alta. Os conectores retráteis reduzem a quantidade de cabos soltos no carro.",
+   "ideal_para": "Quem usa iPhone e Android e quer praticidade, com um único carregador para os dois tipos de aparelho."
   },
   {
-   "id": "20999580796",
-   "rotulo": "Mais vendido",
-   "porque": "É o item mais vendido da lista, com 4.599 unidades e nota 4.9. Tem 120W, cabo retrátil com luz LED e conectores para iPhone e Android.",
-   "ideal_para": "Quem tem celulares de marcas diferentes e prefere não carregar vários cabos."
+   "id": "58270575827",
+   "rotulo": "Melhor custo-benefício com cabos",
+   "porque": "Modelo de 120 W com saída Tipo-C e dois cabos de 1 metro inclusos, o que evita gastar a mais com acessórios. Tem nota alta e volume de vendas considerável na lista.",
+   "ideal_para": "Quem quer um kit completo para carregar mais de um aparelho sem comprar cabos extras."
+  },
+  {
+   "id": "58207551093",
+   "rotulo": "Porta dupla com cabo Lightning",
+   "porque": "Carregador de 60 W com USB e Tipo-C que já vem com cabo Lightning e cabo Tipo-C. Atende bem quem tem iPhone mais antigo e precisa carregar outro aparelho ao mesmo tempo.",
+   "ideal_para": "Quem precisa carregar dois celulares ao mesmo tempo, com cabos prontos e gastando menos."
   },
   {
    "id": "58263100637",
-   "rotulo": "Mais barato",
-   "porque": "Custa R$ 19,99, com 60W e duas portas USB-C com PD, além de nota 4.9. É a opção de menor preço entre as listadas.",
-   "ideal_para": "Quem quer gastar o mínimo e carrega um ou dois celulares por vez."
-  },
-  {
-   "id": "40334974550",
-   "rotulo": "Mais completo",
-   "porque": "Oferece 4 portas com PD, voltímetro e proteção à prova d'água, com nota 5.0 em 185 vendas. Por R$ 45,99, reúne mais recursos que os modelos mais simples.",
-   "ideal_para": "Quem viaja com mais passageiros ou quer monitorar a tensão da bateria pelo próprio carregador."
+   "rotulo": "Mais barato da tabela",
+   "porque": "Carregador de 60 W com duas portas USB-C e suporte a USB-C PD, na faixa mais baixa da lista. Entrega o básico de carregamento rápido sem recursos extras.",
+   "ideal_para": "Quem quer gastar o mínimo e já tem cabos USB-C compatíveis."
   }
  ],
  "como_escolher": [
-  "Confira a potência total do carregador, não só a de uma porta. Em modelos com várias saídas, a potência é dividida quando mais de um aparelho carrega ao mesmo tempo.",
-  "Prefira USB-C com Power Delivery (PD) se o seu celular aceitar esse padrão, pois ele é o que costuma garantir carga mais rápida.",
-  "Verifique o cabo incluído. Se ele for de um tipo diferente do seu aparelho, será preciso comprar outro.",
-  "Observe a tensão de entrada do carro. Carregadores de 12V a 24V são comuns, mas confirme a compatibilidade com o seu veículo.",
-  "Desconfie de potências muito acima do preço médio. Compare nota e número de avaliações antes de comprar."
+  "Confira o conector do seu celular: iPhone mais antigo usa Lightning, e modelos mais novos e a maioria dos Android usam USB-C. Cabo errado limita a velocidade de carga.",
+  "Watts (W) ajudam, mas a velocidade real depende do protocolo que o aparelho aceita, como USB-C PD. Um carregador de 60 W pode carregar bem um celular que não usa mais que isso.",
+  "Termos como 'turbo' e 'ultra rápido' são marketing. Prefira anúncios que listem portas, potência por saída e cabos inclusos.",
+  "Verifique na descrição se o modelo é compatível com a tensão do seu veículo. A maioria dos carros usa 12 V.",
+  "Cabos baratos e mal feitos esquentam e perdem desempenho. Evite dobras fortes e mantenha o conector bem encaixado."
  ],
  "faq": [
   {
-   "q": "Carregador de 60W carrega tão rápido quanto um de 120W?",
-   "a": "Depende do celular e do cabo. Um aparelho só usa a potência que ele suporta, então um carregador de potência maior não garante carga mais rápida se o celular for limitado. Veja a especificação do seu aparelho antes de escolher."
+   "q": "Carregador de 120 W é melhor que o de 60 W?",
+   "a": "Não necessariamente. Mais watts indica maior capacidade de entrega, mas a velocidade real depende do celular e do cabo. Para a maioria dos smartphones, 60 W já atende bem."
   },
   {
-   "q": "Carregador com várias portas atrapalha a carga?",
-   "a": "Pode atrapalhar. Quando mais de um aparelho carrega ao mesmo tempo, a potência total é dividida entre as portas. Se a carga rápida for importante, carregue um aparelho por vez."
+   "q": "Posso deixar o carregador ligado no carro o tempo todo?",
+   "a": "Em geral sim, mas, se o carro ficar desligado por muito tempo, a bateria pode ser drenada. O ideal é desconectar quando não estiver em uso."
   },
   {
-   "q": "Como cuidar do carregador veicular para ele durar mais?",
-   "a": "Evite deixá-lo exposto ao calor excessivo do painel e não o desconecte puxando pelo cabo. Também é bom retirar o carregador da tomada quando o carro estiver desligado, para evitar consumo desnecessário da bateria."
+   "q": "Carregador de carro esquenta?",
+   "a": "Um leve aquecimento é normal durante a carga rápida. Evite deixá-lo exposto ao sol forte e use cabos bem encaixados."
   }
  ],
- "descricao_meta": "Carregadores veiculares turbo até R$ 80: veja opções com boa nota, preço baixo e critérios para escolher o ideal em 2026.",
+ "descricao_meta": "Carregador veicular turbo bom e barato até R$ 80: 4 opções com bom custo-benefício, dicas de conector, potência e cabos. Veja a tabela atualizada.",
  "slug": "carregador-veicular-turbo-bom-e-barato",
  "pergunta": "Carregador veicular turbo bom e barato",
  "nicho": "carro",
- "escrito_em": 1796704109,
+ "escrito_em": 1798528851,
  "criado_em": 1796704109
 }
