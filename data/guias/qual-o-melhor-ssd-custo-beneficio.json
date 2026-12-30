@@ -7,13 +7,13 @@
   "Compare nota e volume de vendas juntos na tabela e desconfie de preço muito abaixo dos demais anúncios do mesmo modelo."
  ],
  "criado_em": 1796715780,
- "descricao_meta": "SSD NVMe bom e barato em 2026: 5 opções reais de 256GB a 1TB, do Patriot de entrada ao Kingston NV3 mais vendido, com preço conferido na tabela.",
+ "descricao_meta": "SSD NVMe bom e barato em 2026: 5 opções reais de 256GB a 1TB, do Patriot de entrada ao Kingston NV3 de 1TB, com preço conferido na tabela.",
  "escolhas": [
   {
-   "id": "58220043404",
+   "id": "23199676668",
    "ideal_para": "Quem quer trocar ou ampliar o armazenamento com espaço de sobra para sistema, programas e jogos.",
-   "porque": "O Kingston NV3 de 1TB é o SSD avulso mais vendido desta lista, com nota alta, formato M.2 2280 e NVMe PCIe 4.0, no topo de preço desta lista, acima dos demais anúncios do mesmo modelo.",
-   "rotulo": "Melhor custo-benefício (NV3 1TB, mais vendido)"
+   "porque": "O Kingston NV3 de 1TB reúne formato M.2 2280 e NVMe PCIe 4.0 num anúncio bem abaixo dos demais do mesmo modelo nesta lista; confira nota e condições do vendedor na tabela antes de fechar.",
+   "rotulo": "Melhor custo-benefício (NV3 1TB)"
   },
   {
    "id": "45471027825",
@@ -22,16 +22,16 @@
    "rotulo": "Degrau mais baixo da lista (256GB)"
   },
   {
-   "id": "58220047860",
-   "ideal_para": "Quem quer velocidade atual sem pagar pela capacidade máxima da lista.",
-   "porque": "O Kingston NV3 de 500GB fica entre o modelo de entrada e os de 1TB em preço, com a mesma interface NVMe PCIe 4.0 da linha.",
-   "rotulo": "Meio-termo de capacidade (NV3 500GB)"
+   "id": "45617843093",
+   "ideal_para": "Quem quer meia capacidade de sobra para sistema e programas pagando menos que nas opções de marca mais conhecida.",
+   "porque": "Este SSD de 512GB em formato M.2 2280 NVMe PCIe 4.0 fica bem abaixo do NV3 de capacidade parecida em preço; compare nota e vendas na tabela, porque é uma marca menos conhecida.",
+   "rotulo": "Alternativa econômica de 512GB"
   },
   {
-   "id": "23199676668",
-   "ideal_para": "Quem já decidiu pelo NV3 de 1TB e quer comparar anúncios do mesmo modelo.",
-   "porque": "Este anúncio do Kingston NV3 de 1TB aparece um degrau abaixo do mais vendido em preço; compare nota, vendas e condições do vendedor na tabela antes de decidir.",
-   "rotulo": "NV3 1TB em anúncio mais barato"
+   "id": "58220047860",
+   "ideal_para": "Quem quer velocidade atual e a marca mais conhecida sem pagar pela capacidade máxima da lista.",
+   "porque": "O Kingston NV3 de 500GB fica entre os modelos de entrada e o de 1TB em preço, com a mesma interface NVMe PCIe 4.0 da linha.",
+   "rotulo": "Meio-termo de capacidade (NV3 500GB)"
   },
   {
    "id": "23998931607",
@@ -40,10 +40,10 @@
    "rotulo": "Anúncio com várias capacidades"
   }
  ],
- "escrito_em": 1798631956,
+ "escrito_em": 1798656680,
  "faq": [
   {
-   "a": "Nesta lista, o modelo de entrada de menor capacidade fica bem abaixo da faixa dos R$ 500, o meio-termo fica bem acima dela e os de 1TB passam dos R$ 1.000. Confira o preço exato e a data na tabela, porque os valores mudam a cada rodada.",
+   "a": "Nesta lista, o modelo de entrada de menor capacidade fica bem abaixo da faixa dos R$ 500, as opções intermediárias ficam acima dela e a de 1TB passa dos R$ 1.000. Confira o preço exato e a data na tabela, porque os valores mudam a cada rodada.",
    "q": "Quanto custa um SSD NVMe bom e barato?"
   },
   {
@@ -55,10 +55,24 @@
    "q": "Preciso formatar o SSD novo antes de usar?"
   }
  ],
- "intro": "Esta lista reúne só SSDs avulsos reais à venda na Shopee, sem notebook nem PC completo no meio: do modelo de entrada de menor capacidade ao NV3 de 1TB mais vendido. A escolha certa depende do slot do seu equipamento e de quanto espaço você realmente usa, então confira compatibilidade antes de fechar.",
+ "intro": "Esta lista reúne só SSDs avulsos reais à venda na Shopee, sem notebook nem PC completo no meio: do modelo de entrada de menor capacidade ao NV3 de 1TB indicado como principal. A escolha certa depende do slot do seu equipamento e de quanto espaço você realmente usa, então confira compatibilidade antes de fechar. Veja também os guias de notebook bom e barato para trabalho, PC gamer completo e cadeira gamer custo-benefício, se estiver montando ou renovando o setup.",
  "nicho": "tecnologia",
  "pergunta": "Qual o melhor SSD custo-benefício?",
- "resposta_curta": "Para a maioria das pessoas, o Kingston NV3 de 1TB é a melhor escolha desta lista: é o SSD avulso mais vendido aqui, com nota alta dos compradores, formato M.2 2280 e interface NVMe PCIe 4.0. Quem quer gastar menos pode descer para as capacidades menores da lista, e quem só precisa reviver um PC antigo encontra um degrau de entrada bem abaixo dos demais. Confira o preço exato e a data na tabela.",
+ "resposta_curta": "Para a maioria das pessoas, o Kingston NV3 de 1TB é a melhor escolha desta lista: formato M.2 2280, interface NVMe PCIe 4.0 e espaço de sobra para sistema, programas e jogos, num anúncio bem abaixo dos demais do mesmo modelo. Quem quer gastar menos pode descer para as capacidades menores da lista, e quem só precisa reviver um PC antigo encontra um degrau de entrada bem abaixo dos demais. Confira o preço exato, a nota e a data na tabela.",
  "slug": "qual-o-melhor-ssd-custo-beneficio",
- "titulo": "Melhor SSD custo-benefício em 2026: 5 opções NVMe por capacidade"
+ "titulo": "Melhor SSD custo-benefício em 2026: 5 opções NVMe por capacidade",
+ "veja_tambem": [
+  {
+   "slug": "notebook-bom-e-barato-para-trabalho-qual-comprar",
+   "titulo": "Notebook bom e barato para trabalho"
+  },
+  {
+   "slug": "pc-gamer-completo-custo-beneficio-qual-comprar",
+   "titulo": "PC gamer completo custo-benefício"
+  },
+  {
+   "slug": "qual-a-melhor-cadeira-gamer-custo-beneficio",
+   "titulo": "Cadeira gamer custo-benefício"
+  }
+ ]
 }
