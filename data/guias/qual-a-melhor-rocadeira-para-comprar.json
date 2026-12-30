@@ -1,0 +1,63 @@
+{
+ "titulo": "Melhor roçadeira a gasolina para comprar em 2026",
+ "resposta_curta": "Para a maioria das pessoas, a melhor escolha é uma roçadeira a gasolina de 75cc com motopoda e cabeçotes extras, que serve para roçar mato alto, podar e aparar grama. Os modelos 75cc da tabela ficam em faixa de preço próxima, e a diferença está nos acessórios. Se o orçamento for mais apertado, a 63cc é uma opção intermediária. Confira o preço e a nota atualizados na tabela abaixo.",
+ "intro": "Roçadeira boa depende do tipo de terreno e do uso que você vai dar. Os modelos desta lista são todos a gasolina, de dois tempos, e variam em cilindrada e em acessórios. Abaixo estão as opções mais indicadas para perfis diferentes, com base em nota, número de vendas e no que cada anúncio descreve.",
+ "escolhas": [
+  {
+   "id": "52817358940",
+   "rotulo": "Melhor geral com motopoda",
+   "porque": "Tem 75cc, motopoda e função de podador de altura, o que cobre roçar, podar e aparar em um único equipamento. Está entre os de nota mais alta da lista.",
+   "ideal_para": "Quem quer uma ferramenta versátil para quintal grande, com podas em altura."
+  },
+  {
+   "id": "50665147904",
+   "rotulo": "Kit mais completo",
+   "porque": "Anuncia 8 funções em um só conjunto, com 75cc e motopoda, e tem nota alta. Costuma ser a opção com mais acessórios entre as de 75cc.",
+   "ideal_para": "Quem prefere pagar um pouco mais por um kit com várias ferramentas inclusas."
+  },
+  {
+   "id": "21599320670",
+   "rotulo": "Mais vendido da tabela",
+   "porque": "É um dos modelos com mais vendas da lista, com nota alta e cilindrada de 63cc. Tem preço abaixo dos modelos de 75cc.",
+   "ideal_para": "Quem quer uma roçadeira confiável para mato e grama sem gastar com a versão de 75cc."
+  },
+  {
+   "id": "47668593902",
+   "rotulo": "Mais barato da tabela",
+   "porque": "É o de menor preço entre os listados, com 75cc e nota alta. Tem a potência de um modelo maior por um valor menor.",
+   "ideal_para": "Quem tem orçamento limitado e quer uma 75cc para uso doméstico."
+  },
+  {
+   "id": "58261441963",
+   "rotulo": "Marca Toyama em kit completo",
+   "porque": "É de outra marca, com nota alta e kit completo para jardinagem. Tem cilindrada menor (52cc) e é o mais caro da tabela.",
+   "ideal_para": "Quem prefere a marca Toyama e uso leve a moderado, como aparar grama e mato baixo."
+  }
+ ],
+ "como_escolher": [
+  "Confira a cilindrada: 75cc costuma dar mais força para mato alto e grosso; 52cc e 63cc atendem bem jardins menores e uso leve a moderado.",
+  "Veja se vem motopoda e cabeçotes extras. Se você poda árvores ou corta cerca viva, esses acessórios fazem diferença no custo final.",
+  "Compare o kit inclusive. Um anúncio com mais acessórios pode sair mais barato no total do que comprar as peças separadas depois.",
+  "Considere a área a ser cuidada. Para terrenos grandes, prefira 75cc; para jardins pequenos, um modelo menor economiza combustível e peso."
+ ],
+ "faq": [
+  {
+   "q": "Roçadeira a gasolina é melhor que a elétrica?",
+   "a": "Depende do uso. A gasolina tem mais potência e não depende de tomada, sendo indicada para terrenos grandes e mato alto. A elétrica é mais silenciosa e leve, adequada para jardins pequenos."
+  },
+  {
+   "q": "O que significa motopoda?",
+   "a": "É um acessório que transforma a roçadeira em podador de altura, com uma haste longa e lâmina na ponta. Serve para podar galhos sem precisar de escada."
+  },
+  {
+   "q": "Preciso de equipamento de proteção ao usar roçadeira?",
+   "a": "Sim. Use óculos de proteção, protetor auricular, calçado fechado e luvas. Mantenha pessoas e animais afastados enquanto a máquina estiver ligada."
+  }
+ ],
+ "descricao_meta": "Veja as melhores roçadeiras a gasolina de 2026: opções com motopoda, kits completos e as mais vendidas, com dicas de como escolher.",
+ "slug": "qual-a-melhor-rocadeira-para-comprar",
+ "pergunta": "Qual a melhor roçadeira para comprar?",
+ "nicho": "jardim",
+ "escrito_em": 1798629995,
+ "criado_em": 1798629995
+}

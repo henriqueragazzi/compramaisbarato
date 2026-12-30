@@ -11,6 +11,10 @@
   "para": "/n/beleza/",
   "motivo": "o texto admite que não achou o produto"
  },
+ "cabide-de-veludo-bom-e-barato": {
+  "para": "/guia/cabide-de-veludo-vale-a-pena/",
+  "motivo": "duplicado de cabide-de-veludo-vale-a-pena"
+ },
  "mochila-escolar-infantil-resistente-e-barata": {
   "para": "/guia/mochila-escolar-infantil-boa-e-barata/",
   "motivo": "duplicado de mochila-escolar-infantil-boa-e-barata"
@@ -30,10 +34,6 @@
  "carregador-veicular-turbo-qual-comprar": {
   "para": "/guia/carregador-veicular-turbo-bom-e-barato/",
   "motivo": "duplicado de carregador-veicular-turbo-bom-e-barato"
- },
- "cabide-de-veludo-bom-e-barato": {
-  "para": "/guia/cabide-de-veludo-vale-a-pena/",
-  "motivo": "duplicado de cabide-de-veludo-vale-a-pena"
  },
  "qual-o-melhor-jogo-de-lencol-casal-custo-beneficio": {
   "para": "/guia/qual-o-melhor-jogo-de-lencol-casal/",

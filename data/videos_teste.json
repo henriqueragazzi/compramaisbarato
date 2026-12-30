@@ -502,5 +502,23 @@
   "id": "58220553867",
   "nome": "Carregador Veicular Turbo",
   "variante": "musica"
+ },
+ {
+  "data": "2026-12-30",
+  "id": "21899188183",
+  "nome": "Vestido de Festa",
+  "variante": "narracao"
+ },
+ {
+  "data": "2026-12-30",
+  "id": "23893607550",
+  "nome": "Areia Biodegradável",
+  "variante": "narracao"
+ },
+ {
+  "data": "2026-12-30",
+  "id": "23997611204",
+  "nome": "Blocos Magnéticos",
+  "variante": "musica"
  }
 ]
