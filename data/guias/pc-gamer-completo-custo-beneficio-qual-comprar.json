@@ -1,0 +1,64 @@
+{
+ "como_escolher": [
+  "Placa de vídeo integrada de Ryzen com Vega joga muito melhor que placa dedicada básica antiga: confira qual dos dois o anúncio traz.",
+  "Memória: o dobro de RAM muda a experiência em multitarefa e em jogos com gráficos integrados, que compartilham a memória do sistema.",
+  "SSD maior evita apagar jogo toda semana; confira a capacidade anunciada e se há espaço para ampliar depois.",
+  "Veja o que está incluso: tamanho do monitor, teclado, mouse e se o sistema operacional vem instalado e ativado.",
+  "Confira garantia e assistência no Brasil: PC completo de loja pequena pede atenção redobrada a prazo e suporte."
+ ],
+ "criado_em": 1798631956,
+ "descricao_meta": "PC gamer completo bom e barato em 2026: 5 opções reais com monitor e periféricos, do degrau de entrada aos Ryzen 5, com preço conferido na tabela.",
+ "escolhas": [
+  {
+   "id": "58215729785",
+   "ideal_para": "Quem quer jogar títulos populares em qualidade moderada sem comprar placa de vídeo separada.",
+   "porque": "O PC Forge com Ryzen 5 3400G e gráficos Vega 11 integrados é o degrau mais equilibrado da lista para jogos, com nota alta e monitor e periféricos inclusos, na faixa intermediária de preço.",
+   "rotulo": "Melhor custo-benefício (Ryzen 5 com Vega)"
+  },
+  {
+   "id": "22395192298",
+   "ideal_para": "Orçamento apertado, jogos leves e uso geral, aceitando desempenho gráfico limitado.",
+   "porque": "O PC completo de entrada, com processador Intel e placa básica, é o degrau mais baixo de preço da lista, pensado para jogos leves, estudo e trabalho.",
+   "rotulo": "Degrau mais baixo da lista (entrada, jogos leves)"
+  },
+  {
+   "id": "23194154229",
+   "ideal_para": "Quem quer o degrau de entrada com folga de memória para multitarefa.",
+   "porque": "Este PC completo de entrada traz mais memória que o degrau mais baixo, um degrau acima em preço, mantendo placa básica para jogos leves.",
+   "rotulo": "Entrada com mais memória"
+  },
+  {
+   "id": "58265892092",
+   "ideal_para": "Quem prioriza memória para trabalho e estudo e joga só títulos leves.",
+   "porque": "O PC Forge de entrada com o dobro de memória do degrau mais baixo fica na faixa intermediária baixa de preço, com volume de vendas relevante.",
+   "rotulo": "Entrada com memória dobrada"
+  },
+  {
+   "id": "22799211300",
+   "ideal_para": "Quem quer o melhor desempenho desta lista e espaço de sobra para jogos e programas.",
+   "porque": "O PC Forge com Ryzen 5, memória dobrada em relação ao equilibrado e SSD maior é o topo de preço desta lista.",
+   "rotulo": "Ryzen 5 com mais memória e SSD maior (topo)"
+  }
+ ],
+ "escrito_em": 1798631956,
+ "faq": [
+  {
+   "a": "Nesta lista, os modelos de entrada ficam na faixa dos R$ 1.000 e pouco, e os com Ryzen 5 e gráficos Vega ficam bem acima, na casa dos R$ 3.000. Confira o preço exato e a data na tabela, porque os valores mudam a cada rodada.",
+   "q": "Quanto custa um PC gamer completo bom e barato?"
+  },
+  {
+   "a": "Os modelos de entrada desta lista servem para jogos leves e antigos; para títulos atuais, o degrau com Ryzen 5 e gráficos Vega é o ponto de partida realista, ajustando a qualidade gráfica.",
+   "q": "PC gamer de entrada roda jogos atuais?"
+  },
+  {
+   "a": "Completo ganha em praticidade e preço fechado com monitor e periféricos; montar por peças ganha em escolha de cada componente e caminho de upgrade. Compare as especificações completas do anúncio com o seu orçamento.",
+   "q": "Vale a pena comprar PC completo ou montar por peças?"
+  }
+ ],
+ "intro": "PC gamer completo junta gabinete, monitor e periféricos num preço só, mas o que decide o desempenho é o processador, a placa de vídeo (dedicada ou integrada), a memória e o SSD. Abaixo estão cinco opções reais à venda na Shopee, do degrau mais baixo ao topo da lista, com preço, nota e vendas na tabela datada.",
+ "nicho": "tecnologia",
+ "pergunta": "Qual PC gamer completo comprar com bom custo-benefício?",
+ "resposta_curta": "Para a maioria das pessoas, o PC gamer completo com Ryzen 5 e gráficos Vega é o degrau mais equilibrado desta lista para jogar de verdade sem placa de vídeo dedicada, na faixa intermediária de preço. Os modelos de entrada com placa básica servem para jogos leves e estudo, e o topo da lista dobra a memória. Confira o preço exato e a data na tabela — e as especificações completas no anúncio.",
+ "slug": "pc-gamer-completo-custo-beneficio-qual-comprar",
+ "titulo": "PC gamer completo custo-benefício em 2026: 5 opções com monitor"
+}
