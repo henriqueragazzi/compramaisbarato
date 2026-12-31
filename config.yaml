@@ -355,6 +355,8 @@ nichos:
       - interruptor sem fio controle remoto
       - ssd nvme
       - jbl tune 510bt
+      - separador de carregamento desconexão automática
+      - desconector automático usb c
   esporte:
     nome: "Esporte e lazer"
     curto: "Esporte"
