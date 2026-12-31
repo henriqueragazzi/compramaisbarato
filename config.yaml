@@ -68,6 +68,10 @@ filtros:
     rocadeira:              { preco_minimo: 300, excluir: [fio, lamina, acessorio] }
     esteira:                { preco_minimo: 800, vendas_minimas: 30, excluir: [capa, acessorio, esteira de yoga, tapete] }
     bicicleta ergometrica:  { preco_minimo: 500, vendas_minimas: 30, excluir: [capa, acessorio] }
+    lava e seca:           { preco_minimo: 1500, vendas_minimas: 20, excluir: [saco, capa, suporte, organizador, peca, reposicao, robo] }
+    panela de pressao eletrica: { preco_minimo: 200, excluir: [anel, borracha, peca, reposicao, tampa avulsa] }
+    freezer horizontal:    { preco_minimo: 1000, vendas_minimas: 20, excluir: [pote, marmita, portatil, mini, adesivo, capa, peca, reposicao] }
+    aspirador de po vertical: { preco_minimo: 100, excluir: [peca, reposicao, bocal] }
 
 # Caçador: busca por palavra e por categoria da Shopee (productCatId), com teto de tempo e de chamadas
 cacador:
@@ -128,6 +132,8 @@ nichos:
       - bico de alta pressão para mangueira
       - portafiltro cafeteira expresso
       - caixa organizadora empilhável
+      - caixa organizadora grande com tampa
+      - aspirador de pó vertical
   pet:
     nome: "Pet"
     emoji: "🐾"
@@ -299,6 +305,10 @@ nichos:
       - fogao de piso 4 bocas
       - fogao 4 bocas com forno
       - air fryer philco 11l
+      - lava e seca front load
+      - lava e seca 11kg
+      - panela de pressão elétrica
+      - freezer horizontal
   natal:
     nome: "Natal e decoração"
     curto: "Natal"
