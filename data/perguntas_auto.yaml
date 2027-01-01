@@ -31,3 +31,52 @@ esporte:
   origem: google
   de: melhor rede de descanso do brasil
   em: '2026-12-29'
+bebe:
+- pergunta: Qual o melhor carrinho de bebê custo-benefício?
+  busca:
+  - carrinho de bebê
+  origem: google
+  de: melhor carrinho de bebê custo benefício
+  em: '2027-01-01'
+- pergunta: Qual o melhor berço portátil para bebê?
+  busca:
+  - berço portátil
+  origem: google
+  de: melhor berço portatil para bebe
+  em: '2027-01-01'
+- pergunta: Qual a melhor babá eletrônica custo-benefício?
+  busca:
+  - babá eletrônica
+  origem: google
+  de: melhor babá eletrônica custo benefício
+  em: '2027-01-01'
+- pergunta: Qual bicicleta infantil comprar por idade e aro?
+  busca:
+  - bicicleta infantil
+  origem: google
+  de: bicicleta infantil qual aro comprar
+  em: '2027-01-01'
+- pergunta: Qual o melhor patinete infantil custo-benefício?
+  busca:
+  - patinete infantil
+  origem: google
+  de: melhor patinete infantil custo beneficio
+  em: '2027-01-01'
+- pergunta: Qual o melhor carrinho de controle remoto 4x4?
+  busca:
+  - carrinho controle remoto 4x4
+  origem: google
+  de: melhor carrinho controle remoto 4x4
+  em: '2027-01-01'
+- pergunta: Qual a melhor banheira de bebê com suporte?
+  busca:
+  - banheira bebê
+  origem: google
+  de: melhor banheira bebe com suporte
+  em: '2027-01-01'
+- pergunta: Qual o melhor andador para bebê?
+  busca:
+  - andador bebê
+  origem: google
+  de: melhor andador bebe
+  em: '2027-01-01'
