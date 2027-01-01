@@ -429,18 +429,19 @@ function motivoRobo(req, origem) {
   if (!ua) return "sem-ua";
   const m = ua.match(UA_ROBO);
   if (m) return "ua-" + m[0].toLowerCase().replace(/[^a-z]/g, "").slice(0, 16);
+  // Navegador interno do Facebook/Threads/Instagram: clique humano de lá não manda
+  // Sec-Fetch-User (e no iPhone pode sair por relay, caindo no filtro de nuvem) — era isso
+  // que fazia o sub_id facebook/threads nunca ser gerado (teste preço x desconto de
+  // 29-31/12/2026: 0/149 cliques legíveis). Robô declarado (UA) já foi filtrado acima;
+  // aqui só passa UA de app interno social.
+  if (/^(facebook|threads|instagram)(-preco|-desconto)?$/.test(origem) &&
+      /FBAN|FBAV|FB_IAB|FBIOS|Instagram|Barcelona/i.test(ua)) return "";
   const org = req.cf?.asOrganization || "";
   const n = org.match(NUVEM);
   // iCloud Private Relay (iPhone) sai por Akamai/Cloudflare/Fastly: fica separado para dar para ver se são pessoas
   if (n) return "nuvem-" + n[0].toLowerCase().replace(/[^a-z]/g, "").slice(0, 16) + (/mobile|iphone|ipad|android/i.test(ua) ? "-cel" : "");
   // O app do ChatGPT abre o link em navegadores internos que nem sempre mandam Sec-Fetch-User.
   if (ASSISTENTES.includes(origem)) return "";
-  // Idem o navegador interno do Facebook/Threads/Instagram: clique humano de lá não manda
-  // Sec-Fetch-User, e era isso que fazia o sub_id facebook/threads nunca ser gerado (teste
-  // preço x desconto de 29-31/12/2026: 0/149 cliques legíveis). Robô declarado (UA) e nuvem
-  // já foram filtrados acima; aqui só passa UA de app interno social.
-  if (/^(facebook|threads|instagram)(-preco|-desconto)?$/.test(origem) &&
-      /FBAN|FBAV|FB_IAB|FBIOS|Instagram|Barcelona/i.test(ua)) return "";
   if (req.headers.get("sec-fetch-user") !== "?1") return "sem-clique" + (/mobile|iphone|ipad|android/i.test(ua) ? "-cel" : "");
   return "";
 }
