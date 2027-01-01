@@ -389,7 +389,7 @@ async function mcp(req, env, ctx) {
 }
 
 // ---------------------------------------------------------------- visitas do site (beacon, sem cookies nem dados pessoais)
-const ORIGENS_OK = ["claude", "grok", "gemini", "copilot", "ia", "chatgpt", "google", "bing", "telegram", "whatsapp", "direto", "outro", "perplexity", "instagram", "facebook", "pinterest", "tiktok", "bluesky"];
+const ORIGENS_OK = ["claude", "grok", "gemini", "copilot", "ia", "chatgpt", "google", "bing", "telegram", "whatsapp", "direto", "outro", "perplexity", "instagram", "facebook", "threads", "facebook-preco", "facebook-desconto", "threads-preco", "threads-desconto", "pinterest", "tiktok", "bluesky"];
 async function visita(req, env, ctx, url) {
   const ua = req.headers.get("user-agent") || "";
   if (ua && !UA_ROBO.test(ua) && !NUVEM.test(req.cf?.asOrganization || "")) {
@@ -435,6 +435,12 @@ function motivoRobo(req, origem) {
   if (n) return "nuvem-" + n[0].toLowerCase().replace(/[^a-z]/g, "").slice(0, 16) + (/mobile|iphone|ipad|android/i.test(ua) ? "-cel" : "");
   // O app do ChatGPT abre o link em navegadores internos que nem sempre mandam Sec-Fetch-User.
   if (ASSISTENTES.includes(origem)) return "";
+  // Idem o navegador interno do Facebook/Threads/Instagram: clique humano de lá não manda
+  // Sec-Fetch-User, e era isso que fazia o sub_id facebook/threads nunca ser gerado (teste
+  // preço x desconto de 29-31/12/2026: 0/149 cliques legíveis). Robô declarado (UA) e nuvem
+  // já foram filtrados acima; aqui só passa UA de app interno social.
+  if (/^(facebook|threads|instagram)(-preco|-desconto)?$/.test(origem) &&
+      /FBAN|FBAV|FB_IAB|FBIOS|Instagram|Barcelona/i.test(ua)) return "";
   if (req.headers.get("sec-fetch-user") !== "?1") return "sem-clique" + (/mobile|iphone|ipad|android/i.test(ua) ? "-cel" : "");
   return "";
 }
@@ -490,7 +496,7 @@ async function linkComSubId(env, ctx, urlProduto, origem) {
 async function clique(req, env, ctx, id) {
   const url = new URL(req.url);
   const o = url.searchParams.get("o");
-  const origem = [...ASSISTENTES, "site", "telegram", "whatsapp", "pinterest", "instagram", "tiktok", "facebook", "email", "bluesky"].includes(o) ? o : "outro";
+  const origem = [...ASSISTENTES, "site", "telegram", "whatsapp", "pinterest", "instagram", "tiktok", "facebook", "threads", "facebook-preco", "facebook-desconto", "threads-preco", "threads-desconto", "email", "bluesky"].includes(o) ? o : "outro";
   // qual parte da página foi clicada (foto, título, preço, nota, botão...), para saber o que vende
   const e = (url.searchParams.get("e") || "").replace(/[^a-z0-9-]/g, "").slice(0, 20);
   const motivo = motivoRobo(req, origem);
