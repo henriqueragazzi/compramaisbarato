@@ -470,7 +470,9 @@ async function linkComSubId(env, ctx, urlProduto, origem) {
   try {
     const corpo = JSON.stringify({
       query: "mutation($url:String!,$subs:[String!]){generateShortLink(input:{originUrl:$url,subIds:$subs}){shortLink}}",
-      variables: { url: urlProduto, subs: [origem] },
+      // Shopee recusa sub_id com hífen ("invalid sub id", conferido 01/01/2027):
+      // facebook-preco vira facebookpreco no painel; a origem interna mantém o hífen.
+      variables: { url: urlProduto, subs: [origem.replace(/-/g, "")] },
     });
     const ts = Math.floor(Date.now() / 1000);
     const assinatura = await sha256hex(`${cred.id}${ts}${corpo}${cred.secret}`);
