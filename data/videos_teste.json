@@ -556,5 +556,23 @@
   "id": "20299550104",
   "nome": "Ventilador de Teto",
   "variante": "musica"
+ },
+ {
+  "data": "2027-01-02",
+  "id": "41931904585",
+  "nome": "Tábua de passar portátil",
+  "variante": "narracao"
+ },
+ {
+  "data": "2027-01-02",
+  "id": "23799345077",
+  "nome": "Chinelo infantil personalizado",
+  "variante": "narracao"
+ },
+ {
+  "data": "2027-01-02",
+  "id": "58259148128",
+  "nome": "Coleira ajustável para cachorro",
+  "variante": "musica"
  }
 ]

@@ -1,0 +1,64 @@
+{
+ "titulo": "Qual bicicleta infantil comprar por idade e aro em 2027",
+ "resposta_curta": "Para crianças pequenas, a melhor escolha costuma ser a bicicleta aro 12, com rodinhas de apoio, ou a de equilíbrio sem pedal para os primeiros anos. Aro 12 fica abaixo de R$ 200, e o modelo sem pedal custa menos de R$ 100. Para crianças maiores, o aro 16 e o aro 20 são os próximos passos, com preços a partir da faixa dos R$ 500. Confira o preço atualizado na tabela abaixo.",
+ "intro": "O aro é o diâmetro da roda e ajuda a escolher o tamanho certo para a criança. Em geral, quanto maior a idade e a altura, maior o aro. A altura da criança importa mais que a idade, então vale conferir a faixa indicada em cada anúncio antes de comprar.",
+ "escolhas": [
+  {
+   "id": "23098050373",
+   "rotulo": "Melhor para começar (sem pedal)",
+   "porque": "É a opção mais barata da lista, abaixo de R$ 100, com quatro rodas para dar estabilidade. Ajuda a criança a aprender equilíbrio antes de usar pedal.",
+   "ideal_para": "Crianças bem pequenas, que estão começando a andar sobre duas rodas."
+  },
+  {
+   "id": "46157232232",
+   "rotulo": "Aro 12 com rodinhas e cestinha",
+   "porque": "Aro 12 com rodinhas de apoio e cestinha, na faixa abaixo de R$ 200. Tem um dos maiores números de vendas da lista e boa avaliação.",
+   "ideal_para": "Crianças que já pedalam e querem uma bicicleta com rodinhas para dar segurança no começo."
+  },
+  {
+   "id": "23793169776",
+   "rotulo": "Mais vendida da lista (aro 12 feminino)",
+   "porque": "É o item mais vendido da tabela, com freio tambor, uma marcha e cestinha. O anúncio indica altura de 90 cm a 1 m.",
+   "ideal_para": "Meninas nessa faixa de altura, que querem uma bicicleta simples e com freio de tambor."
+  },
+  {
+   "id": "23994503597",
+   "rotulo": "Aro 16 em alumínio",
+   "porque": "Aro 16 com quadro de alumínio, na faixa dos R$ 500. É o passo seguinte para crianças que já dominam o aro 12.",
+   "ideal_para": "Crianças maiores, em torno de 4 a 6 anos, que já pedalam com segurança."
+  },
+  {
+   "id": "19299380859",
+   "rotulo": "Aro 20 com cadeirinha e rodinha lateral",
+   "porque": "Aro 20 com cadeirinha e rodinha lateral, na faixa acima de R$ 800. É a opção mais cara da tabela e a de aro maior.",
+   "ideal_para": "Crianças maiores, por volta de 6 a 9 anos, que já têm altura e equilíbrio para o aro 20."
+  }
+ ],
+ "como_escolher": [
+  "Confira a altura da criança e compare com a faixa indicada no anúncio. É mais confiável que a idade.",
+  "Crianças que estão aprendendo a equilibrar costumam se sair melhor com a bicicleta sem pedal antes da versão com pedal.",
+  "Ao sentar no banco, a criança deve conseguir apoiar os pés no chão com facilidade. Prefira banco regulável, se houver.",
+  "Em bicicletas com rodinhas, elas devem ser retiradas quando a criança tiver equilíbrio, para não atrapalhar o aprendizado.",
+  "Se a criança vai crescer rápido, um aro maior pode durar mais, mas nunca compre uma bicicleta grande demais para a altura atual."
+ ],
+ "faq": [
+  {
+   "q": "Qual aro escolher para criança de 3 anos?",
+   "a": "Em geral, o aro 12 é indicado para crianças pequenas, mas o ideal é conferir a altura no anúncio. Para quem ainda está aprendendo a equilibrar, a bicicleta sem pedal costuma ser um bom começo."
+  },
+  {
+   "q": "Bicicleta com rodinhas ajuda a aprender?",
+   "a": "Ajuda a dar estabilidade no início. Depois que a criança pegar o jeito, as rodinhas podem ser retiradas para ela aprender a manter o equilíbrio sozinha."
+  },
+  {
+   "q": "Vale comprar uma bicicleta maior para a criança crescer?",
+   "a": "Pode até parecer econômico, mas uma bicicleta grande demais dificulta o controle e o freio. O mais seguro é escolher o aro compatível com a altura atual da criança."
+  }
+ ],
+ "descricao_meta": "Qual bicicleta infantil comprar por idade e aro em 2027: veja opções sem pedal, aro 12, aro 16 e aro 20, com dicas para escolher o tamanho certo.",
+ "slug": "qual-bicicleta-infantil-comprar-por-idade-e-aro",
+ "pergunta": "Qual bicicleta infantil comprar por idade e aro?",
+ "nicho": "bebe",
+ "escrito_em": 1798872767,
+ "criado_em": 1798872767
+}

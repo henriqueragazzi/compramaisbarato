@@ -1,67 +1,63 @@
 {
- "como_escolher": [
-  "Calcule o BTU pelo tamanho do cômodo: como referência comum, cerca de 600 BTUs por metro quadrado, aumentando se houver muito sol ou muitas pessoas no ambiente.",
-  "Prefira inverter se o aparelho ficar ligado por muitas horas: ele varia a potência em vez de ligar e desligar o compressor, o que costuma reduzir o consumo.",
-  "Confira a tensão antes de comprar: verifique se a rede da sua casa é compatível com a voltagem anunciada no modelo escolhido.",
-  "Some frete e instalação ao preço: em split, a instalação profissional é cobrada à parte e muda o custo-benefício real entre um modelo e outro."
- ],
- "criado_em": 1796684321,
- "descricao_meta": "Ar-condicionado split inverter em 2026: 5 opções de 9.000 e 12.000 BTUs, do menor preço ao LG Dual Inverter, com preço conferido na tabela.",
+ "titulo": "Melhor ar-condicionado split custo-benefício em 2027",
+ "resposta_curta": "Para custo-benefício, o Philco PAC12FC 12.000 BTUs é a escolha mais segura da lista: é o mais vendido entre os splits, com preço na faixa dos R$ 2.000 e opção Eco Inverter. Para um quarto menor, o Hisense 9.000 BTUs inverter com Wi-Fi fica entre os mais baratos dos splits listados. Confira o preço e a nota atualizados na tabela abaixo.",
+ "intro": "Entre os splits desta lista, o custo-benefício depende do tamanho do ambiente e do quanto você quer gastar. Separamos opções em faixas diferentes de preço, com base em nota, número de vendas e no que cada nome descreve. Os valores podem mudar, então vale conferir a tabela antes de comprar.",
  "escolhas": [
   {
-   "id": "23998823865",
-   "ideal_para": "Quem quer 12.000 BTUs gastando o mínimo entre os inverter listados.",
-   "porque": "O HQ Hi Wall Inverter de 12.000 BTUs é o degrau mais baixo de preço entre os de 12.000 BTUs desta lista, com nota alta dos compradores.",
-   "rotulo": "Menor degrau entre os inverter de 12.000 BTUs"
-  },
-  {
    "id": "58214434050",
-   "ideal_para": "Quem prefere o modelo mais procurado e aceita pagar um degrau a mais.",
-   "porque": "O Philco Eco Inverter de 12.000 BTUs é o split mais vendido desta lista, com unidade interna e externa, um degrau acima do mais barato.",
-   "rotulo": "Mais vendido da lista"
+   "rotulo": "Melhor custo-benefício",
+   "porque": "É o split mais vendido da lista, com nota alta e preço na faixa dos R$ 2.000 para 12.000 BTUs. O nome indica tecnologia Eco Inverter e unidades interna e externa inclusas.",
+   "ideal_para": "Salas e quartos maiores que buscam o melhor equilíbrio entre preço e desempenho. Confira o preço atualizado na tabela."
   },
   {
-   "id": "58265302556",
-   "ideal_para": "Quem prioriza marca premium e rede de assistência, aceitando o topo de preço.",
-   "porque": "O LG Dual Inverter de 12.000 BTUs é a opção de marca premium da lista, com volume de vendas relevante e o topo de preço entre os listados.",
-   "rotulo": "Marca premium (LG Dual Inverter 12.000 BTUs)"
+   "id": "58117240567",
+   "rotulo": "Mais barato entre os splits",
+   "porque": "Fica na faixa dos R$ 1.800 e tem tecnologia inverter e Wi-Fi, recursos que costumam ser pagos à parte em modelos de entrada. Tem nota alta e está entre os splits em promoção na tabela.",
+   "ideal_para": "Quartos menores que precisam de um split com bom custo inicial. Compare o desconto atual na tabela."
   },
   {
-   "id": "22094666232",
-   "ideal_para": "Quartos pequenos, onde 9.000 BTUs atendem com folga.",
-   "porque": "O Prime Air inverter de 9.000 BTUs é o degrau mais baixo de preço da lista inteira, pensado para quartos menores.",
-   "rotulo": "Degrau mais baixo para quartos (9.000 BTUs)"
+   "id": "22194359615",
+   "rotulo": "Inverter de 12.000 BTUs em promoção",
+   "porque": "É um split inverter de 12.000 BTUs com preço na faixa dos R$ 2.000 e nota alta. O nome indica a linha Elite, com promoção na tabela.",
+   "ideal_para": "Ambientes médios a grandes que pedem capacidade maior sem gastar muito acima da média da lista."
   },
   {
-   "id": "58215312603",
-   "ideal_para": "Quartos pequenos de quem faz questão da marca premium.",
-   "porque": "O LG Dual Inverter de 9.000 BTUs é a opção premium para quartos, acima do preço de alguns modelos de 12.000 BTUs da lista.",
-   "rotulo": "9.000 BTUs premium (LG Dual Inverter)"
+   "id": "58266067736",
+   "rotulo": "Mais vendido de 12.000 BTUs da linha Midea",
+   "porque": "É a versão Air Volution Lite, com 12.000 BTUs, nota alta e muitas vendas na lista. Fica na faixa dos R$ 4.000, acima dos splits mais baratos.",
+   "ideal_para": "Quem prefere a marca Midea e aceita pagar mais por uma linha muito vendida. Veja o preço atualizado na tabela."
+  },
+  {
+   "id": "58266972913",
+   "rotulo": "Opção com IA e inverter de 9.000 BTUs",
+   "porque": "Traz inverter e o recurso IA no nome, com nota alta na lista. Fica na faixa dos R$ 4.000 para 9.000 BTUs, então o preço por BTU é mais alto que nas opções de 12.000.",
+   "ideal_para": "Quartos pequenos que querem recursos extras de controle. Se o foco for economizar, prefira as opções de 12.000 BTUs."
   }
  ],
- "escrito_em": 1798459334,
+ "como_escolher": [
+  "Dimensione pela área do ambiente: em geral, quartos pequenos pedem 9.000 BTUs e salas ou quartos maiores pedem 12.000 BTUs.",
+  "Prefira modelos inverter se o aparelho ficará ligado muitas horas por dia, pois costumam variar a potência em vez de ligar e desligar o tempo todo.",
+  "Compare o preço de compra com o custo de instalação, que pode pesar no orçamento total do split.",
+  "Verifique a voltagem (220V ou 127V) antes de comprar, porque a tomada do local precisa ser compatível."
+ ],
  "faq": [
   {
-   "a": "Nesta lista, os modelos de 9.000 e 12.000 BTUs ficam na faixa abaixo dos R$ 2.000 no degrau de entrada e sobem para bem acima dos R$ 2.000 nas marcas premium. Some frete e instalação e confira o preço exato e a data na tabela.",
-   "q": "Quanto custa um ar-condicionado split inverter bom e barato?"
+   "q": "Split ou janela vale mais a pena?",
+   "a": "O split costuma ser mais silencioso e ficar melhor instalado, mas exige instalação. O de janela é mais simples, porém ocupa a abertura e tende a fazer mais barulho."
   },
   {
-   "a": "Pela referência de cerca de 600 BTUs por metro quadrado, um quarto de 12 m² pede em torno de 7.200 BTUs, então um inverter de 9.000 BTUs atende com folga. Se o quarto pega sol forte à tarde, considere 12.000 BTUs.",
-   "q": "Quantos BTUs preciso para um quarto de 12 m²?"
+   "q": "Qual a diferença entre inverter e não inverter?",
+   "a": "O inverter ajusta a potência conforme a temperatura desejada, em vez de ligar e desligar o compressor. Isso tende a manter a temperatura mais estável, mas o preço de compra costuma ser maior."
   },
   {
-   "a": "Se o ar fica ligado por várias horas por dia, o inverter costuma compensar pelo menor consumo ao longo dos meses. Para uso esporádico, de poucas horas por semana, a diferença de preço pode não se pagar.",
-   "q": "Split inverter vale a pena ou o convencional é suficiente?"
-  },
-  {
-   "a": "Sim, em geral: o split envolve tubulação, dreno e ligação elétrica, e a instalação correta influencia o funcionamento e a garantia. Confira se a loja oferece o serviço ou indica técnicos na sua cidade.",
-   "q": "Preciso de instalação profissional?"
+   "q": "Preciso de instalação profissional?",
+   "a": "Em geral, sim. A instalação envolve fixação, tubulação e ligação elétrica, e deve ser feita por técnico habilitado para evitar problemas de segurança e garantia."
   }
  ],
- "intro": "Comparamos os splits inverter bem avaliados da Shopee por preço, nota dos compradores e volume de vendas. Abaixo estão cinco modelos de 9.000 e 12.000 BTUs para você escolher pelo tamanho do cômodo e pelo orçamento. Os valores mudam a cada rodada, por isso a tabela datada é quem carrega o preço exato.",
- "nicho": "moveis",
- "pergunta": "Ar-condicionado split custo-benefício",
- "resposta_curta": "Para a maioria dos quartos e salas pequenas, um split inverter de 12.000 BTUs é o ponto de equilíbrio desta lista: o HQ Hi Wall Inverter é o degrau mais baixo entre os de 12.000 BTUs e o Philco Eco Inverter é o mais vendido. Para quartos menores, os de 9.000 BTUs começam um pouco abaixo. Confira o preço exato, a voltagem e a data na tabela.",
+ "descricao_meta": "Veja os melhores ar-condicionados split custo-benefício de 2027, com preço, nota e vendas atualizados na tabela.",
  "slug": "ar-condicionado-split-custo-beneficio",
- "titulo": "Ar-condicionado split inverter custo-benefício em 2026: 5 opções de 9.000 e 12.000 BTUs"
+ "pergunta": "Ar-condicionado split custo-benefício",
+ "nicho": "moveis",
+ "escrito_em": 1798872868,
+ "criado_em": 1796684321
 }
