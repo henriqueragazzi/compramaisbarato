@@ -87,17 +87,32 @@ URLS_POR_SITEMAP = 50000  # limite do protocolo sitemaps.org
 
 
 def escrever_sitemaps(dist, base_url, urls, por_arquivo=URLS_POR_SITEMAP):
-    """sitemap.xml vira um índice que aponta para sitemap-1.xml, sitemap-2.xml... (até 50 mil URLs cada)."""
+    """sitemap.xml vira um índice que aponta para sitemap-1.xml, sitemap-2.xml... (até 50 mil URLs cada).
+
+    sitemap-guias.xml reúne só os guias (/guias/ e /guia/...), para o crawl
+    deles não diluir no meio das dezenas de milhares de páginas de produto
+    e para dar para enviar/acompanhar esse arquivo sozinho no Search
+    Console e no Bing. As URLs dos guias continuam também nos sitemap-N.
+    """
     for velho in dist.glob("sitemap-*.xml"):
         velho.unlink()
     dia = lambda ts: datetime.fromtimestamp(ts, timezone.utc).strftime("%Y-%m-%d")
-    partes = [urls[i:i + por_arquivo] for i in range(0, len(urls), por_arquivo)] or [[]]
-    indice = ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for n, parte in enumerate(partes, 1):
+
+    def urlset(parte):
         sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
         sm += [f"<url><loc>{base_url}{cam}</loc><lastmod>{dia(ts)}</lastmod></url>" for cam, ts in parte]
         sm.append("</urlset>")
-        (dist / f"sitemap-{n}.xml").write_text("\n".join(sm), encoding="utf-8")
+        return "\n".join(sm)
+
+    guias = [(cam, ts) for cam, ts in urls if cam == "/guias/" or cam.startswith("/guia/")]
+    (dist / "sitemap-guias.xml").write_text(urlset(guias), encoding="utf-8")
+    ultimo_guia = max((ts for _, ts in guias), default=time.time())
+
+    partes = [urls[i:i + por_arquivo] for i in range(0, len(urls), por_arquivo)] or [[]]
+    indice = ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    indice.append(f"<sitemap><loc>{base_url}/sitemap-guias.xml</loc><lastmod>{dia(ultimo_guia)}</lastmod></sitemap>")
+    for n, parte in enumerate(partes, 1):
+        (dist / f"sitemap-{n}.xml").write_text(urlset(parte), encoding="utf-8")
         ultimo = max((ts for _, ts in parte), default=time.time())
         indice.append(f"<sitemap><loc>{base_url}/sitemap-{n}.xml</loc><lastmod>{dia(ultimo)}</lastmod></sitemap>")
     indice.append("</sitemapindex>")
@@ -525,6 +540,7 @@ def rodar(indexnow=False):
     robots += [f"User-agent: {b}\nDisallow: /\n" for b in cfg.get("robos_bloqueados", [])]
     robots.append("User-agent: *\nAllow: /\nDisallow: /busca/\nDisallow: /extras/\n")
     robots.append(f"Sitemap: {site['url']}/sitemap.xml")
+    robots.append(f"Sitemap: {site['url']}/sitemap-guias.xml")
     (DIST / "robots.txt").write_text("\n".join(robots), encoding="utf-8")
 
     llms = [f"# {site['nome']}", "", f"> {site['descricao']}", "",

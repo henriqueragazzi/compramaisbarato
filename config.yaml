@@ -24,17 +24,17 @@ filtros:
   comissao_minima: 0.03     # 3%
   max_produtos_por_nicho: 2500
   por_nicho:            # regras próprias de um nicho (sobrepõem as de cima); max_produtos = teto do nicho
-    casa: { max_produtos: 6000 }
-    moveis: { vendas_minimas: 20, nota_minima: 4.5, max_produtos: 6000 }   # itens caros vendem menos unidades, mas pagam mais comissão
-    beleza: { max_produtos: 5000 }
-    tecnologia: { max_produtos: 4000 }
+    casa: { max_produtos: 9000 }
+    moveis: { vendas_minimas: 20, nota_minima: 4.5, max_produtos: 8500 }   # itens caros vendem menos unidades, mas pagam mais comissão
+    beleza: { max_produtos: 6500 }
+    tecnologia: { max_produtos: 7000 }
     carro: { max_produtos: 4000 }
     presentes: { max_produtos: 4000 }
-    ferramentas: { vendas_minimas: 50, nota_minima: 4.6, max_produtos: 4000 }
+    ferramentas: { vendas_minimas: 50, nota_minima: 4.6, max_produtos: 5500 }
     pet: { vendas_minimas: 50, nota_minima: 4.5, max_produtos: 3500 }
     esporte: { max_produtos: 3500 }
     bebe: { vendas_minimas: 50, nota_minima: 4.6, max_produtos: 3500 }
-    jardim: { max_produtos: 2500 }
+    jardim: { max_produtos: 3000 }
     natal: { vendas_minimas: 50, nota_minima: 4.5, max_produtos: 2000 }   # sazonal
   por_palavra:          # eletro grande: piso de preço barra acessório disfarçado; excluir barra balcão/suporte/capa
     maquina de lavar roupa: { preco_minimo: 700, excluir: [saco, capa, suporte, organizador, peca, reposicao] }
@@ -72,13 +72,28 @@ filtros:
     panela de pressao eletrica: { preco_minimo: 200, excluir: [anel, borracha, peca, reposicao, tampa avulsa] }
     freezer horizontal:    { preco_minimo: 1000, vendas_minimas: 20, excluir: [pote, marmita, portatil, mini, adesivo, capa, peca, reposicao] }
     aspirador de po vertical: { preco_minimo: 100, excluir: [peca, reposicao, bocal] }
+    monitor gamer:          { preco_minimo: 600, vendas_minimas: 50, excluir: [suporte, capa, controle] }
+    placa de video:         { preco_minimo: 700, vendas_minimas: 50, excluir: [suporte, capa, mineracao] }
+    fonte pc gamer:         { preco_minimo: 200, excluir: [cabo, capa, acessorio] }
+    gabinete gamer:         { preco_minimo: 150, excluir: [capa, acessorio] }
+    processador amd ryzen:  { preco_minimo: 400, vendas_minimas: 50, excluir: [cooler, placa, capa] }
+    impressora tanque de tinta: { preco_minimo: 600, vendas_minimas: 50, excluir: [tinta, cartucho, capa, suporte] }
+    nobreak:                { preco_minimo: 300, excluir: [bateria, capa, acessorio] }
+    sofa cama:              { preco_minimo: 500, excluir: [capa, protetor, lencol] }
+    poltrona reclinavel:    { preco_minimo: 400, excluir: [capa, protetor] }
+    cadeira de escritorio ergonomica: { preco_minimo: 300, excluir: [capa, almofada, suporte] }
+    forno eletrico:         { preco_minimo: 250, excluir: [forma, capa, peca, reposicao] }
+    cooktop inducao:        { preco_minimo: 300, excluir: [balcao, gabinete, armario, suporte, capa, peca, reposicao] }
+    lava loucas:            { preco_minimo: 1200, vendas_minimas: 20, excluir: [detergente, capa, suporte, peca, reposicao] }
+    secadora de roupas:     { preco_minimo: 800, vendas_minimas: 20, excluir: [saco, capa, suporte, peca, reposicao] }
+    ar condicionado portatil: { preco_minimo: 800, vendas_minimas: 20, excluir: [capa, suporte, peca, reposicao] }
 
 # Caçador: busca por palavra e por categoria da Shopee (productCatId), com teto de tempo e de chamadas
 cacador:
   paginas_por_palavra: 4
   workers: 4                 # chamadas em paralelo (cada uma leva ~4 s)
-  minutos: 45                # orçamento da coleta da rodada diária profunda (1x/dia de madrugada)
-  max_chamadas: 2200         # por rodada diária (~2.000 previstas; menos chamadas/dia que as 8 rodadas de 3h)
+  minutos: 60                # orçamento da coleta da rodada diária profunda (1x/dia de madrugada) — etapa 1 60k: 45→60
+  max_chamadas: 2800         # por rodada diária (~2.280 previstas na etapa 1 60k; teto com folga, voltar se a API reclamar)
   categorias_por_nicho: 12   # categorias-folha mais comuns nos produtos de cada nicho
   paginas_por_categoria: 5   # por rodada; gira pelas páginas 1 a 15 (cobertura completa a cada 3 dias)
   paginas_max_categoria: 15
@@ -134,6 +149,18 @@ nichos:
       - caixa organizadora empilhável
       - caixa organizadora grande com tampa
       - aspirador de pó vertical
+      - mop spray
+      - kit potes herméticos
+      - pano de microfibra
+      - suporte organizador de pia
+      - cortina blackout
+      - jogo de lençol 400 fios
+      - capa de colchão impermeável
+      - purificador de ar
+      - kit marmitas herméticas
+      - porta temperos giratório
+      - saco organizador a vácuo
+      - luminária sensor de movimento
   pet:
     nome: "Pet"
     emoji: "🐾"
@@ -259,6 +286,14 @@ nichos:
       - perfume feminino importado
       - perfume masculino
       - máscara Desmaia Fios
+      - modelador de cachos
+      - escova rotativa
+      - depilador elétrico feminino
+      - massageador facial elétrico
+      - kit unhas em gel
+      - protetor térmico cabelo
+      - óleo capilar
+      - removedor de cravos elétrico
 
   moveis:
     nome: "Móveis e eletrodomésticos"
@@ -311,6 +346,16 @@ nichos:
       - lava e seca 11kg
       - panela de pressão elétrica
       - freezer horizontal
+      - sofá cama
+      - poltrona reclinável
+      - cadeira de escritório ergonômica
+      - mesa de escritório
+      - forno elétrico
+      - cooktop indução
+      - lava louças
+      - secadora de roupas
+      - ar condicionado portátil
+      - estante para livros
   natal:
     nome: "Natal e decoração"
     curto: "Natal"
@@ -359,6 +404,22 @@ nichos:
       - jbl tune 510bt
       - separador de carregamento desconexão automática
       - desconector automático usb c
+      - mouse gamer sem fio
+      - teclado mecânico gamer
+      - headset gamer
+      - monitor gamer
+      - memória ram ddr4
+      - memória ram ddr5
+      - placa de vídeo
+      - fonte pc gamer
+      - gabinete gamer
+      - microfone condensador
+      - controle pc sem fio
+      - roteador wi-fi 6
+      - kit teclado e mouse sem fio
+      - processador amd ryzen
+      - impressora tanque de tinta
+      - nobreak
   esporte:
     nome: "Esporte e lazer"
     curto: "Esporte"
@@ -459,6 +520,12 @@ nichos:
       - aquecedor de água
       - bomba d'água
       - gerador portatil
+      - chave de impacto
+      - parafusadeira de impacto
+      - multímetro digital
+      - escada telescópica
+      - soprador térmico
+      - kit brocas titânio
   jardim:
     nome: "Jardim e área externa"
     curto: "Jardim"
@@ -479,6 +546,10 @@ nichos:
       - soprador de folhas
       - motosserra eletrica
       - rocadeira
+      - roçadeira elétrica
+      - podador de galhos
+      - kit jardinagem
+      - cadeira área externa dobrável
 # Robôs de IA e buscadores que PODEM ler o site (é isso que faz o ChatGPT citar você)
 robos_permitidos:
   - OAI-SearchBot
